@@ -78,6 +78,8 @@ preferredType("foo", "text/plain")
 // "text/plain"
 ```
 
+Tip: Use the `preferredTypes()` function for arrays of file extensions.
+
 ### Determining file extension from MIME type
 
 Reverse lookups are possible too, using `preferredExtension()`
