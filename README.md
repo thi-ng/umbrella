@@ -314,10 +314,11 @@ feature or `develop` branches)
 
 ### Latest updates
 
-As of: 2026-10-29
+As of: 2026-11-09
 
 | Status                                        | Package                             | Version                                                                                                   | Changelog                                  |
 |:----------------------------------------------|:------------------------------------|:----------------------------------------------------------------------------------------------------------|:-------------------------------------------|
+| ![](https://img.shields.io/badge/-feat-green) | [`@thi.ng/mime`](./packages/mime)   | [![version](https://img.shields.io/npm/v/@thi.ng/mime.svg)](https://www.npmjs.com/package/@thi.ng/mime)   | [changelog](./packages/mime/CHANGELOG.md)  |
 | ![](https://img.shields.io/badge/-fix-orange) | [`@thi.ng/paths`](./packages/paths) | [![version](https://img.shields.io/npm/v/@thi.ng/paths.svg)](https://www.npmjs.com/package/@thi.ng/paths) | [changelog](./packages/paths/CHANGELOG.md) |
 
 ### Algorithms & data structures
