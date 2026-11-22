@@ -1,8 +1,9 @@
 // SPDX-License-Identifier: Apache-2.0
 import { reactive, sync } from "@thi.ng/rstream";
+import type { Registry } from "./api.js";
 import { calculator, concentration, result, volume } from "./common.js";
 
-export const solutionAmount = () => {
+export const solutionAmount = (registry: Registry) => {
 	const v = reactive(100);
 	const c = reactive(15);
 	// combine reactive values and compute results
@@ -10,6 +11,7 @@ export const solutionAmount = () => {
 		((c / 100) * v).toFixed(2)
 	);
 	return calculator(
+		registry,
 		{
 			title: "Solution amount",
 			desc:
@@ -17,7 +19,7 @@ export const solutionAmount = () => {
 				"with concentration `C` in total target volume `V`.",
 			formula: `result = (C * V)`,
 		},
-		concentration("C", "Solution concentration (percent)", c),
+		concentration("C", "Solution concentration", c),
 		volume("V", "Target Volume", v),
 		result("Result", "Rounded result", r)
 	);

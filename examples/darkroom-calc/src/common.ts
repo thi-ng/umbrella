@@ -7,13 +7,13 @@ import {
 	custom,
 	group,
 	num,
-	range,
 	selectNum,
 	str,
 	type FormItem,
 } from "@thi.ng/rdom-forms";
 import type { ISubscription } from "@thi.ng/rstream";
 import { range as $range } from "@thi.ng/transducers";
+import type { Registry } from "./api.js";
 
 interface CalculatorOpts {
 	/**
@@ -31,17 +31,22 @@ interface CalculatorOpts {
 }
 
 /**
- * Creates a group of given form field specs and calculator description.
+ * Creates a group of given form field specs and calculator description. Also
+ * adds descriptor to registry (used to build table of contents in main UI)
  *
+ * @param registry
  * @param opts
  * @param items
  */
 export const calculator = (
+	registry: Registry,
 	{ title, desc, formula = "" }: CalculatorOpts,
 	...items: FormItem[]
-) =>
-	group(
-		{ label: title },
+) => {
+	const id = title.replace(/\s+/g, "-").toLowerCase();
+	registry.next([...registry.deref()!, { id, title }]);
+	return group(
+		{ attribs: { id }, label: title },
 		custom(
 			para(
 				{},
@@ -51,6 +56,7 @@ export const calculator = (
 		),
 		...items
 	);
+};
 
 /**
  * Creates a result form field spec.
@@ -87,9 +93,9 @@ export const concentration = (
 	value: ISubscription<number, number>
 ) =>
 	selectNum({
-		items: [...$range(1, 101)],
+		items: [...$range(0.5, 5, 0.5), ...$range(5, 101)],
 		label,
-		desc,
+		desc: desc + " (percent)",
 		value,
 	});
 
@@ -98,12 +104,11 @@ export const dimension = (
 	desc: string,
 	value: ISubscription<number, number>
 ) =>
-	range({
+	num({
 		label,
 		desc,
 		min: 1,
-		max: 30,
+		max: 60,
 		step: 0.5,
-		vlabel: 1,
 		value,
 	});

@@ -1,8 +1,9 @@
 // SPDX-License-Identifier: Apache-2.0
 import { reactive, sync } from "@thi.ng/rstream";
+import type { Registry } from "./api.js";
 import { calculator, concentration, result, volume } from "./common.js";
 
-export const solutionAddition = () => {
+export const solutionAddition = (registry: Registry) => {
 	const v = reactive(16);
 	const c1 = reactive(25);
 	const c2 = reactive(5);
@@ -14,6 +15,7 @@ export const solutionAddition = () => {
 		((c1 * d) / (d + v)).toFixed(2)
 	);
 	return calculator(
+		registry,
 		{
 			title: "Solution addition",
 			desc:
@@ -23,8 +25,8 @@ export const solutionAddition = () => {
 			formula: `result = (C2 * V) / (C1 - C2)`,
 		},
 		volume("V", "Volume of other liquid", v),
-		concentration("C1", "Solution A initial concentration (percent)", c1),
-		concentration("C2", "Solution A target concentration (percent)", c2),
+		concentration("C1", "Solution A initial concentration", c1),
+		concentration("C2", "Solution A target concentration", c2),
 		result("Result", "Amount to add of solution A", d),
 		result("Actual ratio", "Based on rounded result", r)
 	);

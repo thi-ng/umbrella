@@ -1,9 +1,10 @@
 // SPDX-License-Identifier: Apache-2.0
 import { selectNum } from "@thi.ng/rdom-forms";
 import { reactive, sync } from "@thi.ng/rstream";
+import type { Registry } from "./api.js";
 import { calculator, result, volume } from "./common.js";
 
-export const twoPartSolutionRatio = () => {
+export const twoPartSolutionRatio = (registry: Registry) => {
 	const v = reactive(16);
 	const k = reactive(1);
 	// combine reactive values and compute results
@@ -13,6 +14,7 @@ export const twoPartSolutionRatio = () => {
 	const a = sync({ src: { v, b } }).map(({ v, b }) => v - b);
 	const r = sync({ src: { a, b } }).map(({ a, b }) => (a / b).toFixed(2));
 	return calculator(
+		registry,
 		{
 			title: "Two-part solution ratio",
 			desc:

@@ -1,8 +1,9 @@
 // SPDX-License-Identifier: Apache-2.0
 import { reactive, sync } from "@thi.ng/rstream";
+import type { Registry } from "./api.js";
 import { calculator, concentration, result, volume } from "./common.js";
 
-export const dilutionConcentration = () => {
+export const dilutionConcentration = (registry: Registry) => {
 	const v1 = reactive(100);
 	const v2 = reactive(150);
 	const c1 = reactive(18);
@@ -11,6 +12,7 @@ export const dilutionConcentration = () => {
 		Math.round((((c1 / 100) * v1) / v2) * 100)
 	);
 	return calculator(
+		registry,
 		{
 			title: "Dilution concentration",
 			desc:
@@ -19,8 +21,8 @@ export const dilutionConcentration = () => {
 			formula: `result = (C1 * V1) / V2`,
 		},
 		volume("V1", "Initial volume", v1),
-		concentration("C1", "Initial concentration (percent)", c1),
+		concentration("C1", "Initial concentration", c1),
 		volume("V2", "Target volume", v2),
-		result("Result", "New concentration (percent)", res)
+		result("Result", "New concentration", res)
 	);
 };
