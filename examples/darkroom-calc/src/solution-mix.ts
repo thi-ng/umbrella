@@ -18,15 +18,20 @@ export const solutionMix = (registry: Registry) => {
 		{
 			title: "Solution mix",
 			desc:
-				"Compute volume and concentration needed to mix with solution A (with volume `V1` and concentration `C1`) " +
+				"Compute volume and concentration needed to mix with solution A " +
+				"(with volume `V1` and concentration `C1`) " +
 				"to obtain final volume `V3` and concentration `C3`. ",
-			formula: `volume = V3 - V1\nconcentration = ((C3 * V3) - (C1 * V1)) / 100`,
+			formula: `V2 = V3 - V1\nC2 = ((C3 * V3) - (C1 * V1)) / 100`,
 		},
 		volume("V1", "Initial volume", v1),
 		concentration("C1", "Initial concentration", c1),
 		volume("V3", "Target volume", v3),
 		concentration("C3", "Target concentration", c3),
 		result("Result volume", "Volume to add", v2),
-		result("Result concentration", "Concentration of volume to add", c2)
+		result(
+			"Result concentration",
+			"Concentration of volume to add (percent)",
+			c2
+		)
 	);
 };
