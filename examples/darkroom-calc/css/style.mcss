@@ -5,18 +5,22 @@
 
 :root {
 	bg-color=#eee
-	text-color=#333
-	code-bg-color=#ddd
-	result-bg-color=#ddd
-	result-color=#06f
-	link-color=#000
+	text-color=#c00
+	code-bg-color=#fdd
+	input-bg-color=#fdd
+	input-text-color=#c00
+	result-bg-color=#fcc
+	result-color=#f00
+	link-color=#f00
 
 	dark:bg-color=#000
-	dark:text-color=#ccc
-	dark:code-bg-color=#333
-	dark:result-bg-color=#333
-	dark:result-color=#fa0
-	link-color=#fff
+	dark:text-color=#c00
+	dark:code-bg-color=#300
+	dark:input-bg-color=#300
+	dark:input-text-color=#f00
+	dark:result-bg-color=#600
+	dark:result-color=#f00
+	dark:link-color=#f00
 }
 
 body {
@@ -30,7 +34,7 @@ a:link { color(link-color) }
 
 h1 { ls--1 }
 
-fieldset { mb4 }
+fieldset { mb4 border-color(text-color) }
 
 legend { ph2 b }
 
@@ -45,8 +49,17 @@ div.input { mb3 }
 
 .vlabel { db }
 
-input[type=text], input[type=range], input[type=number], select { pa2 w-100 }
+input[type=text], input[type=range], input[type=number], select {
+	pa2 w-100 bw0
+	bg-color(input-bg-color) color(input-text-color)
+}
 
 input.result { bg-color(result-bg-color) color(result-color) o-100 b f3 bw0 }
 
 code { ph1 bg-color(code-bg-color) }
+
+#registry {
+	list mb4
+}
+
+a:link, a:visited { color(link-color) }
