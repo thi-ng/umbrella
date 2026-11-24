@@ -111,6 +111,12 @@ export class Bitfield {
 		return -1;
 	}
 
+	isSet(id: number) {
+		const w = id >>> 5;
+		const b = this.buffer;
+		return b && w < b.length ? (b[w] & (1 << (id & 31))) > 0 : false;
+	}
+
 	setBit(id: number) {
 		const w = id >>> 5;
 		this.ensure(w)[w] |= 1 << (id & 31);

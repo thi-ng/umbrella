@@ -226,4 +226,20 @@ describe("bitmap index", () => {
 			).ones(),
 		]).toEqual([0, 4, 14, 15, 31, 32, 33, 48, 62]);
 	});
+
+	test("isSet", () => {
+		const b = new Bitfield(
+			new Uint32Array([
+				0b01000000_00000000_00000000_00000001,
+				0b01000000_00000000_00000000_00000011,
+			])
+		);
+		expect(b.isSet(0)).toBeTrue();
+		expect(b.isSet(30)).toBeTrue();
+		expect(b.isSet(0 + 32)).toBeTrue();
+		expect(b.isSet(1 + 32)).toBeTrue();
+		expect(b.isSet(30 + 32)).toBeTrue();
+		expect(b.isSet(1)).toBeFalse();
+		expect(b.isSet(2 + 32)).toBeFalse();
+	});
 });
