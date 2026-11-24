@@ -14,13 +14,16 @@ export class MemoryBlock implements IBlock {
 		const { storage } = this;
 		storage.logger.debug("load block", this.id);
 		const size = storage.blockSize;
-		return storage.buffer.subarray(this.id * size, (this.id + 1) * size);
+		const offset = this.id * size;
+		// TODO add middleware support?
+		return storage.buffer.subarray(offset, offset + size);
 	}
 
 	async save(data: Uint8Array) {
 		const { storage } = this;
-		if (data.length !== storage.blockSize) illegalArgs(`wrong block size`);
+		storage.ensureBlockSize(data);
 		storage.logger.debug("save block", this.id);
+		// TODO add middleware support?
 		storage.buffer.set(data, this.id * storage.blockSize);
 	}
 

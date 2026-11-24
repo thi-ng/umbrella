@@ -127,8 +127,14 @@
 		"./lock": {
 			"default": "./lock.js"
 		},
+		"./middleware/encrypt": {
+			"default": "./middleware/encrypt.js"
+		},
 		"./storage/astorage": {
 			"default": "./storage/astorage.js"
+		},
+		"./storage/chunk-file": {
+			"default": "./storage/chunk-file.js"
 		},
 		"./storage/file": {
 			"default": "./storage/file.js"

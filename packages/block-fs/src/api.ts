@@ -38,6 +38,25 @@ export interface BlockStorageOpts {
 	 * should be larger to minimize overhead per block).
 	 */
 	blockSize: Pow2;
+	/**
+	 * Optional middleware to manipulate and/or verify block data for/from
+	 * storage.
+	 */
+	middleware?: IStorageMiddleware;
+}
+
+export interface IStorageMiddleware {
+	init(storage: IBlockStorage): void;
+	read(
+		src: Uint8Array,
+		dest: Uint8Array,
+		blockID: number
+	): Promise<Uint8Array>;
+	write(
+		src: Uint8Array,
+		dest: Uint8Array,
+		blockID: number
+	): Promise<Uint8Array>;
 }
 
 export interface EntrySpec {

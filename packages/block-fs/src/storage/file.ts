@@ -1,6 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
-import { illegalArgs } from "@thi.ng/errors/illegal-arguments";
-import { deleteFile, readBinary, writeFile } from "@thi.ng/file-io";
+import { deleteFile, readBinaryAsync, writeFile } from "@thi.ng/file-io";
 import { padLeft } from "@thi.ng/strings";
 import { existsSync } from "node:fs";
 import { join, resolve } from "node:path";
@@ -18,15 +17,28 @@ export class FileBlock implements IBlock {
 	async load() {
 		const { storage } = this;
 		const path = storage.getPath(this.id);
-		return existsSync(path)
-			? readBinary(path, storage.logger)
-			: new Uint8Array(storage.blockSize);
+		if (existsSync(path)) {
+			let data: Uint8Array = await readBinaryAsync(path, storage.logger);
+			const middleware = storage.middleware;
+			if (middleware) {
+				data = await middleware.read(data, data, this.id);
+			}
+			return data;
+		}
+		return new Uint8Array(storage.blockSize);
 	}
 
 	async save(data: Uint8Array) {
 		const { storage } = this;
-		if (data.length !== storage.blockSize)
-			illegalArgs(`wrong block size: ${data.length}`);
+		storage.ensureBlockSize(data);
+		const middleware = storage.middleware;
+		if (middleware) {
+			data = await middleware.write(
+				data,
+				new Uint8Array(data.length),
+				this.id
+			);
+		}
 		writeFile(storage.getPath(this.id), data, null, storage.logger);
 	}
 
