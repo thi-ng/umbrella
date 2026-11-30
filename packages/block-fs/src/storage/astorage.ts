@@ -32,12 +32,6 @@ export abstract class ABlockStorage<T extends IBlock> implements IBlockStorage {
 
 	abstract ensureBlock(id: number): T;
 
-	ensureBlockSize(data: UintArray) {
-		if (data.length !== this.blockSize) {
-			illegalArgs(`wrong block size: ${data.length}`);
-		}
-	}
-
 	loadBlock(id: number) {
 		return this.ensureBlock(id).load();
 	}
@@ -53,7 +47,12 @@ export abstract class ABlockStorage<T extends IBlock> implements IBlockStorage {
 		return block!.delete();
 	}
 
-	protected ensureValidID(id: number) {
+	ensureBlockSize(data: UintArray) {
+		if (data.length !== this.blockSize)
+			illegalArgs(`wrong block size: ${data.length}`);
+	}
+
+	ensureValidID(id: number) {
 		assert(id >= 0 && id < this.numBlocks, `invalid block ID: ${id}`);
 	}
 }
