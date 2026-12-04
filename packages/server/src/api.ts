@@ -7,13 +7,7 @@ import type { BlockList } from "node:net";
 import type { Server, ServerResponse } from "./server.js";
 
 export type Method =
-	| "get"
-	| "put"
-	| "post"
-	| "delete"
-	| "head"
-	| "options"
-	| "patch";
+	"get" | "put" | "post" | "delete" | "head" | "options" | "patch";
 
 export interface ServerOpts<CTX extends RequestCtx = RequestCtx> {
 	logger: ILogger;
@@ -87,6 +81,10 @@ export interface ServerOpts<CTX extends RequestCtx = RequestCtx> {
 		Pick<RequestCtx, "req" | "route" | "match" | "cookies" | "query">,
 		Method
 	>;
+	/**
+	 * Custom response class to use. Must extend {@link ServerResponse}.
+	 */
+	response: typeof ServerResponse;
 }
 
 export interface ServerRoute<
@@ -182,8 +180,7 @@ export type PreInterceptorResult = MaybePromise<boolean>;
 export type PostInterceptorResult = MaybePromise<void>;
 
 export type RequestHandler<CTX extends RequestCtx = RequestCtx> =
-	| Fn<CTX, HandlerResult>
-	| InterceptedRequestHandler<CTX>;
+	Fn<CTX, HandlerResult> | InterceptedRequestHandler<CTX>;
 
 export interface InterceptedRequestHandler<
 	CTX extends RequestCtx = RequestCtx,

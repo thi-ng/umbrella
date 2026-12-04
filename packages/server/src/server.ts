@@ -73,6 +73,7 @@ export class Server<CTX extends RequestCtx = RequestCtx> {
 			ssl,
 			host = "localhost",
 			port = ssl ? 443 : 8080,
+			response = ServerResponse,
 			uniqueHeaders,
 			blockList,
 			requestTimeout,
@@ -83,7 +84,7 @@ export class Server<CTX extends RequestCtx = RequestCtx> {
 						{
 							key: readText(ssl.key, this.logger),
 							cert: readText(ssl.cert, this.logger),
-							ServerResponse,
+							ServerResponse: response,
 							uniqueHeaders,
 							blockList,
 							requestTimeout,
@@ -91,7 +92,11 @@ export class Server<CTX extends RequestCtx = RequestCtx> {
 						this.listener.bind(this)
 					)
 				: http.createServer(
-						{ ServerResponse },
+						{
+							ServerResponse: response,
+							uniqueHeaders,
+							requestTimeout,
+						},
 						this.listener.bind(this)
 					);
 			this.server.listen(port, host, undefined, () => {
@@ -191,7 +196,7 @@ export class Server<CTX extends RequestCtx = RequestCtx> {
 			}
 			if (failed === undefined) await fn(ctx);
 			if (post) {
-				for (let i = failed ?? post.length; --i >= 0; ) {
+				for (let i = failed ?? post.length; --i >= 0;) {
 					const fn = post[i];
 					if (fn) await fn(ctx);
 				}
