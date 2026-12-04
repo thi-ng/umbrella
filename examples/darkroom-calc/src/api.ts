@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
 import type { ISubscription } from "@thi.ng/rstream";
 
 export interface RegistryItem {
