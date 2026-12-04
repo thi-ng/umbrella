@@ -79,7 +79,7 @@ cat << EOF > "$MODULE"/package.json
 	"devDependencies": {
 		"@thi.ng/meta-css": "workspace:^",
 		"typescript": "^6.0.3",
-		"vite": "^8.1.5"
+		"vite": "^8.3.4"
 	},
 	"dependencies": {
 		"@thi.ng/api": "workspace:^",
@@ -106,8 +106,8 @@ cat << EOF > "$MODULE"/tsconfig.json
 }
 EOF
 
-echo "writing vite.config.js..."
-cat << EOF > "$MODULE"/vite.config.js
+echo "writing vite.config.mjs..."
+cat << EOF > "$MODULE"/vite.config.mjs
 export default {
 	build: {
 		target: "esnext",
