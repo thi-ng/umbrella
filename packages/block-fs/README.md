@@ -297,7 +297,7 @@ For Node.js REPL:
 const bf = await import("@thi.ng/block-fs");
 ```
 
-Package sizes (brotli'd, pre-treeshake): ESM: 4.34 KB
+Package sizes (brotli'd, pre-treeshake): ESM: 4.39 KB
 
 ## Dependencies
 
