@@ -7307,13 +7307,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"bun-types@npm:1.4.3":
-  version: 1.4.3
-  resolution: "bun-types@npm:1.4.3"
+"bun-types@npm:1.4.5":
+  version: 1.4.5
+  resolution: "bun-types@npm:1.4.5"
   dependencies:
     "@types/node": "npm:*"
     undici-types: "npm:*"
-  checksum: 10/ea619f0cb0f81f85470a8026ecf1afa4e628e579ac4eb99ee530455f08e2e707a8bdf876552a7064ee394f71c45aeca1c99631081688552a259536cb211ab606
+  checksum: 10/f0a1621e58de289153ebefde7272263c1fe435d8a3f7a59f1be09cb6c40410e3f2edb156930e30f8b06657ec63305bedde67f366830179e2c8bf26f315d26738
   languageName: node
   linkType: hard
 
@@ -8070,7 +8070,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "root-workspace-0b6124@workspace:."
   dependencies:
-    bun-types: "npm:1.4.3"
+    bun-types: "npm:1.4.5"
     esbuild: "npm:^0.28.2"
     html-minifier-terser: "npm:^7.2.0"
     prettier: "npm:^3.9.10"
