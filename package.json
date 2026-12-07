@@ -28,6 +28,7 @@
 		"markdown-it": "^14.3.2",
 		"minimatch": "^10.2.6",
 		"node-gyp": "^13.1.0",
+		"terser": "^5.51.3",
 		"undici": "^8.14.0"
 	},
 	"scripts": {
