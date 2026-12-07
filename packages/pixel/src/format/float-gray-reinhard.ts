@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
 import { __luminanceABGR } from "../internal/utils.js";
 import { defFloatGrayTonemap } from "./float-tonemap.js";
 

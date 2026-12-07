@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
 import { Lane, type FloatFormat } from "../api.js";
 
 export type TonemapSpec = Pick<
