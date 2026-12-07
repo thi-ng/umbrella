@@ -15,7 +15,7 @@
 
 - Buffer creation from HTML image elements or canvas w/ opt resize & format
   conversion (browser only)
-- 12 packed integer and 6 floating point preset formats (see table below)
+- 12 packed integer and 8 floating point preset formats (see table below)
 - Palette-based indexed pixel formats
 - Buffer-to-buffer blitting w/ automatic format conversion
 - Buffer-to-canvas blitting (incl. offscreen canvas support)
@@ -85,19 +85,21 @@ Strided floating point format presets for use with
 New formats can be defined via
 [`defFloatFormat()`](https://docs.thi.ng/umbrella/pixel/functions/defFloatFormat.html).
 
-| Format ID          | Channel count | Description                          |
-|--------------------|---------------|--------------------------------------|
-| `FLOAT_GRAY`       | 1             | Single channel / grayscale           |
-| `FLOAT_GRAY_ALPHA` | 2             | Grayscale and alpha channel          |
-| `FLOAT_GRAY_RANGE` | 1             | Grayscale (user defined value range) |
-| `FLOAT_NORMAL`     | 3             | Normal map (signed values)           |
-| `FLOAT_RGB`        | 3             | Red, Green, Blue                     |
-| `FLOAT_RGBA`       | 4             | Red, Green, Blue, Alpha              |
+| Format ID             | Channel count | Description                          |
+|-----------------------|---------------|--------------------------------------|
+| `FLOAT_GRAY`          | 1             | Single channel / grayscale           |
+| `FLOAT_GRAY_ALPHA`    | 2             | Grayscale and alpha channel          |
+| `FLOAT_GRAY_RANGE`    | 1             | Grayscale (user defined value range) |
+| `FLOAT_GRAY_REINHARD` | 1             | Grayscale (Reimhard tonemapped)      |
+| `FLOAT_HSVA`          | 4             | Hue, Saturation, Value, Alpha        |
+| `FLOAT_NORMAL`        | 3             | Normal map (signed values)           |
+| `FLOAT_RGB`           | 3             | Red, Green, Blue                     |
+| `FLOAT_RGBA`          | 4             | Red, Green, Blue, Alpha              |
 
-- All color channels are unclamped (but can be clamped via `buf.clamp()`). For
-  conversion to packed int formats assumed to contain normalized data (i.e.
-  [0..1] interval, with exception of `FLOAT_NORMAL` which uses [-1..1] range)
-- Conversion between float formats is currently unsupported
+- All color channels are unclamped (but can be clamped via `buf.clamp()` to the
+  format's configured value range). For conversion to packed int formats, all
+  float formats provide normalization to/form the [0..1] interval
+- Direct conversion between float formats is currently unsupported
 
 ### Filtered image sampling and resizing
 
