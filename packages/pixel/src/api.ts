@@ -183,18 +183,30 @@ export interface FloatFormatSpec {
 export interface FloatFormat extends IABGRConvert<NumericArray> {
 	// internal marker only
 	readonly __float: true;
-
+	/**
+	 * Flag that format has an alpha channel.
+	 */
 	alpha: boolean;
+	/**
+	 * Flag that format is single channel.
+	 */
 	gray: boolean;
 	/**
 	 * Number of channels
 	 */
 	size: number;
+	/**
+	 * Bit shifts per channel
+	 */
 	shift: IObjectOf<number>;
+	/**
+	 * Channel order given as {@link Lane} IDs.
+	 */
 	channels: Lane[];
-
+	/**
+	 * Value range per channel (all channels treated equal)
+	 */
 	range: [number, number];
-
 	/**
 	 * Maps given value to `[0,1]` interval. Used in combination with
 	 * {@link IntChannel.setFloat}.
@@ -202,7 +214,11 @@ export interface FloatFormat extends IABGRConvert<NumericArray> {
 	 * @param val
 	 */
 	normalized(val: number): number;
-
+	/**
+	 * Reverse op of {@link FloatFormat.normalized}.
+	 *
+	 * @param val
+	 */
 	fromNormalized(val: number): number;
 }
 
