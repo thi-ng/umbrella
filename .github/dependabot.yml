@@ -7,3 +7,7 @@ updates:
       cooldown:
           default-days: 7
           semver-major-days: 7
+      ignore:
+          - dependency-name: "*"
+            update-types:
+                - "version-update:semver-major"
