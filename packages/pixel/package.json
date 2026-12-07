@@ -139,6 +139,9 @@
 		"./format/float-gray-range": {
 			"default": "./format/float-gray-range.js"
 		},
+		"./format/float-gray-reinhard": {
+			"default": "./format/float-gray-reinhard.js"
+		},
 		"./format/float-gray": {
 			"default": "./format/float-gray.js"
 		},
@@ -153,6 +156,9 @@
 		},
 		"./format/float-rgba": {
 			"default": "./format/float-rgba.js"
+		},
+		"./format/float-tonemap": {
+			"default": "./format/float-tonemap.js"
 		},
 		"./format/gray-alpha16": {
 			"default": "./format/gray-alpha16.js"
