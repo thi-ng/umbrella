@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/hiccup-markdown",
-	"version": "3.2.202",
+	"version": "3.2.203",
 	"description": "Markdown parser & serializer from/to Hiccup format",
 	"type": "module",
 	"module": "./index.js",
@@ -50,7 +50,7 @@
 		"@thi.ng/logger": "^3.3.11",
 		"@thi.ng/parse": "^2.6.61",
 		"@thi.ng/strings": "^3.12.10",
-		"@thi.ng/text-canvas": "^3.0.129"
+		"@thi.ng/text-canvas": "^3.0.130"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

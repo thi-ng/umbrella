@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/dsp-io-wav",
-	"version": "2.1.218",
+	"version": "2.1.219",
 	"description": "WAV file format generation",
 	"type": "module",
 	"module": "./index.js",
@@ -41,10 +41,10 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.28",
-		"@thi.ng/binary": "^3.6.17",
+		"@thi.ng/binary": "^3.7.0",
 		"@thi.ng/errors": "^2.6.17",
 		"@thi.ng/transducers": "^9.7.0",
-		"@thi.ng/transducers-binary": "^2.1.218"
+		"@thi.ng/transducers-binary": "^2.1.219"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

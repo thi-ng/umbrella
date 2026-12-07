@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/transducers-binary",
-	"version": "2.1.218",
+	"version": "2.1.219",
 	"description": "Binary data related transducers & reducers",
 	"type": "module",
 	"module": "./index.js",
@@ -40,7 +40,7 @@
 		"tool:tangle": "../../node_modules/.bin/tangle src/**/*.ts"
 	},
 	"dependencies": {
-		"@thi.ng/binary": "^3.6.17",
+		"@thi.ng/binary": "^3.7.0",
 		"@thi.ng/compose": "^3.0.65",
 		"@thi.ng/errors": "^2.6.17",
 		"@thi.ng/hex": "^2.4.20",

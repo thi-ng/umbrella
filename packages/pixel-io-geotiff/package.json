@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/pixel-io-geotiff",
-	"version": "0.2.18",
+	"version": "0.2.19",
 	"description": "GeoTIFF reader support for @thi.ng/pixel",
 	"type": "module",
 	"module": "./index.js",
@@ -42,7 +42,7 @@
 	"dependencies": {
 		"@thi.ng/api": "^8.12.28",
 		"@thi.ng/math": "^5.15.17",
-		"@thi.ng/pixel": "^7.5.38",
+		"@thi.ng/pixel": "^7.6.0",
 		"geotiff": "3.0.5"
 	},
 	"devDependencies": {

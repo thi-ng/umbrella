@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/pixel-io-pfm",
-	"version": "0.1.146",
+	"version": "0.1.147",
 	"description": "Portable FloatMap image format support for @thi.ng/pixel",
 	"type": "module",
 	"module": "./index.js",
@@ -41,7 +41,7 @@
 	},
 	"dependencies": {
 		"@thi.ng/errors": "^2.6.17",
-		"@thi.ng/pixel": "^7.5.38"
+		"@thi.ng/pixel": "^7.6.0"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/axidraw",
-	"version": "1.1.194",
+	"version": "1.1.195",
 	"description": "Minimal AxiDraw plotter/drawing machine controller for Node.js",
 	"type": "module",
 	"module": "./index.js",
@@ -49,7 +49,7 @@
 		"@thi.ng/math": "^5.15.17",
 		"@thi.ng/transducers": "^9.7.0",
 		"@thi.ng/units": "^1.5.0",
-		"@thi.ng/vectors": "^8.7.0",
+		"@thi.ng/vectors": "^8.7.1",
 		"serialport": "^13.0.0"
 	},
 	"devDependencies": {

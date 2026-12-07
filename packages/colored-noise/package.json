@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/colored-noise",
-	"version": "1.0.138",
+	"version": "1.0.139",
 	"description": "Customizable O(1) ES6 generators for colored noise",
 	"type": "module",
 	"module": "./index.js",
@@ -40,16 +40,16 @@
 		"tool:tangle": "../../node_modules/.bin/tangle src/**/*.ts"
 	},
 	"dependencies": {
-		"@thi.ng/binary": "^3.6.17",
+		"@thi.ng/binary": "^3.7.0",
 		"@thi.ng/random": "^4.1.54"
 	},
 	"devDependencies": {
 		"@thi.ng/api": "^8.12.28",
-		"@thi.ng/dsp": "^4.7.122",
-		"@thi.ng/dsp-io-wav": "^2.1.217",
-		"@thi.ng/text-canvas": "^3.0.128",
-		"@thi.ng/transducers": "^9.6.43",
-		"@thi.ng/vectors": "^8.7.0",
+		"@thi.ng/dsp": "^4.7.123",
+		"@thi.ng/dsp-io-wav": "^2.1.219",
+		"@thi.ng/text-canvas": "^3.0.130",
+		"@thi.ng/transducers": "^9.7.0",
+		"@thi.ng/vectors": "^8.7.1",
 		"esbuild": "^0.28.2",
 		"typedoc": "^0.28.20",
 		"typescript": "^6.0.3"

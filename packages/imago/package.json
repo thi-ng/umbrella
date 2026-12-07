@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/imago",
-	"version": "1.6.19",
+	"version": "1.6.20",
 	"description": "JSON & API-based declarative and extensible image processing trees/pipelines",
 	"type": "module",
 	"module": "./index.js",
@@ -49,13 +49,13 @@
 		"@thi.ng/file-io": "^2.3.3",
 		"@thi.ng/logger": "^3.3.11",
 		"@thi.ng/object-utils": "^1.3.21",
-		"@thi.ng/pixel": "^7.5.38",
-		"@thi.ng/pixel-dither": "^1.1.206",
+		"@thi.ng/pixel": "^7.6.0",
+		"@thi.ng/pixel-dither": "^1.1.207",
 		"@thi.ng/prefixes": "^2.3.78",
 		"sharp": "^0.35.5"
 	},
 	"devDependencies": {
-		"@thi.ng/vectors": "^8.7.0",
+		"@thi.ng/vectors": "^8.7.1",
 		"@types/node": "^26.6.5",
 		"esbuild": "^0.28.2",
 		"typedoc": "^0.28.20",

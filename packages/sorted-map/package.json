@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/sorted-map",
-	"version": "1.2.47",
+	"version": "1.2.48",
 	"description": "Skiplist-based sorted map & set implementation",
 	"type": "module",
 	"module": "./index.js",
@@ -41,7 +41,7 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.28",
-		"@thi.ng/associative": "^7.1.47",
+		"@thi.ng/associative": "^7.1.48",
 		"@thi.ng/checks": "^3.11.1",
 		"@thi.ng/compare": "^2.5.16",
 		"@thi.ng/random": "^4.1.54",

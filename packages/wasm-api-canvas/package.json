@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/wasm-api-canvas",
-	"version": "1.0.92",
+	"version": "1.0.93",
 	"description": "HTML Canvas2D bridge API for hybrid TypeScript & WASM (Zig) applications",
 	"type": "module",
 	"module": "./index.js",
@@ -41,12 +41,12 @@
 		"tool:tangle": "../../node_modules/.bin/tangle src/**/*.ts"
 	},
 	"dependencies": {
-		"@thi.ng/binary": "^3.6.17",
+		"@thi.ng/binary": "^3.7.0",
 		"@thi.ng/wasm-api": "^2.5.2",
 		"@thi.ng/wasm-api-dom": "^2.0.39"
 	},
 	"devDependencies": {
-		"@thi.ng/wasm-api-bindgen": "^1.2.84",
+		"@thi.ng/wasm-api-bindgen": "^1.2.85",
 		"esbuild": "^0.28.2",
 		"typedoc": "^0.28.20",
 		"typescript": "^6.0.3"

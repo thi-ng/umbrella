@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/fuzzy-viz",
-	"version": "2.1.259",
+	"version": "2.1.260",
 	"description": "Visualization, instrumentation & introspection utils for @thi.ng/fuzzy",
 	"type": "module",
 	"module": "./index.js",
@@ -43,10 +43,10 @@
 		"@thi.ng/api": "^8.12.28",
 		"@thi.ng/fuzzy": "^2.1.144",
 		"@thi.ng/hiccup": "^5.4.14",
-		"@thi.ng/hiccup-svg": "^5.6.23",
+		"@thi.ng/hiccup-svg": "^5.6.24",
 		"@thi.ng/math": "^5.15.17",
 		"@thi.ng/strings": "^3.12.10",
-		"@thi.ng/text-canvas": "^3.0.129"
+		"@thi.ng/text-canvas": "^3.0.130"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

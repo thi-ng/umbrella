@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/sparse-set",
-	"version": "1.2.47",
+	"version": "1.2.48",
 	"description": "TypedArray-based sparse set implementations with extended ES Set API",
 	"type": "module",
 	"module": "./index.js",
@@ -41,7 +41,7 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.28",
-		"@thi.ng/associative": "^7.1.47",
+		"@thi.ng/associative": "^7.1.48",
 		"@thi.ng/checks": "^3.11.1",
 		"@thi.ng/errors": "^2.6.17"
 	},

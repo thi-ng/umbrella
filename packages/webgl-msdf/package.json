@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/webgl-msdf",
-	"version": "2.1.263",
+	"version": "2.1.264",
 	"description": "Multi-channel SDF font rendering & basic text layout for WebGL",
 	"type": "module",
 	"module": "./index.js",
@@ -41,11 +41,11 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.28",
-		"@thi.ng/shader-ast": "^1.1.58",
+		"@thi.ng/shader-ast": "^1.1.59",
 		"@thi.ng/transducers": "^9.7.0",
-		"@thi.ng/vector-pools": "^3.2.108",
-		"@thi.ng/vectors": "^8.7.0",
-		"@thi.ng/webgl": "^6.10.1"
+		"@thi.ng/vector-pools": "^3.2.109",
+		"@thi.ng/vectors": "^8.7.1",
+		"@thi.ng/webgl": "^6.10.2"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

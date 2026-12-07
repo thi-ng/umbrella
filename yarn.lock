@@ -3891,18 +3891,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@thi.ng/adjacency@npm:^3.0.92, @thi.ng/adjacency@workspace:^, @thi.ng/adjacency@workspace:packages/adjacency":
+"@thi.ng/adjacency@npm:^3.0.93, @thi.ng/adjacency@workspace:^, @thi.ng/adjacency@workspace:packages/adjacency":
   version: 0.0.0-use.local
   resolution: "@thi.ng/adjacency@workspace:packages/adjacency"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/arrays": "npm:^2.14.26"
-    "@thi.ng/bitfield": "npm:^2.4.44"
+    "@thi.ng/bitfield": "npm:^2.4.45"
     "@thi.ng/dcons": "npm:^3.2.203"
     "@thi.ng/disjoint-set": "npm:^1.1.54"
     "@thi.ng/errors": "npm:^2.6.17"
     "@thi.ng/sparse": "npm:^1.1.50"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -3924,9 +3924,9 @@ __metadata:
   resolution: "@thi.ng/arcball@workspace:packages/arcball"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
-    "@thi.ng/matrices": "npm:^3.0.54"
-    "@thi.ng/rstream-gestures": "npm:^5.0.181"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/matrices": "npm:^3.0.55"
+    "@thi.ng/rstream-gestures": "npm:^5.0.182"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -3966,13 +3966,13 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@thi.ng/associative@npm:^7.1.47, @thi.ng/associative@workspace:^, @thi.ng/associative@workspace:packages/associative":
+"@thi.ng/associative@npm:^7.1.48, @thi.ng/associative@workspace:^, @thi.ng/associative@workspace:packages/associative":
   version: 0.0.0-use.local
   resolution: "@thi.ng/associative@workspace:packages/associative"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/arrays": "npm:^2.14.26"
-    "@thi.ng/binary": "npm:^3.6.17"
+    "@thi.ng/binary": "npm:^3.7.0"
     "@thi.ng/checks": "npm:^3.11.1"
     "@thi.ng/dcons": "npm:^3.2.203"
     "@thi.ng/equiv": "npm:^2.1.117"
@@ -3998,7 +3998,7 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@thi.ng/axidraw@npm:^1.1.194, @thi.ng/axidraw@workspace:packages/axidraw":
+"@thi.ng/axidraw@npm:^1.1.195, @thi.ng/axidraw@workspace:packages/axidraw":
   version: 0.0.0-use.local
   resolution: "@thi.ng/axidraw@workspace:packages/axidraw"
   dependencies:
@@ -4011,7 +4011,7 @@ __metadata:
     "@thi.ng/math": "npm:^5.15.17"
     "@thi.ng/transducers": "npm:^9.7.0"
     "@thi.ng/units": "npm:^1.5.0"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     serialport: "npm:^13.0.0"
     typedoc: "npm:^0.28.20"
@@ -4053,7 +4053,7 @@ __metadata:
     "@thi.ng/errors": "npm:^2.6.17"
     "@thi.ng/strings": "npm:^3.12.10"
     "@thi.ng/transducers": "npm:^9.7.0"
-    "@thi.ng/transducers-binary": "npm:^2.1.218"
+    "@thi.ng/transducers-binary": "npm:^2.1.219"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -4072,7 +4072,7 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@thi.ng/binary@npm:^3.6.17, @thi.ng/binary@workspace:^, @thi.ng/binary@workspace:packages/binary":
+"@thi.ng/binary@npm:^3.7.0, @thi.ng/binary@workspace:^, @thi.ng/binary@workspace:packages/binary":
   version: 0.0.0-use.local
   resolution: "@thi.ng/binary@workspace:packages/binary"
   dependencies:
@@ -4083,12 +4083,12 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@thi.ng/bitfield@npm:^2.4.44, @thi.ng/bitfield@workspace:^, @thi.ng/bitfield@workspace:packages/bitfield":
+"@thi.ng/bitfield@npm:^2.4.45, @thi.ng/bitfield@workspace:^, @thi.ng/bitfield@workspace:packages/bitfield":
   version: 0.0.0-use.local
   resolution: "@thi.ng/bitfield@workspace:packages/bitfield"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
-    "@thi.ng/binary": "npm:^3.6.17"
+    "@thi.ng/binary": "npm:^3.7.0"
     "@thi.ng/errors": "npm:^2.6.17"
     "@thi.ng/strings": "npm:^3.12.10"
     esbuild: "npm:^0.28.2"
@@ -4114,14 +4114,14 @@ __metadata:
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/args": "npm:^3.2.27"
-    "@thi.ng/binary": "npm:^3.6.17"
-    "@thi.ng/bitfield": "npm:^2.4.44"
+    "@thi.ng/binary": "npm:^3.7.0"
+    "@thi.ng/bitfield": "npm:^2.4.45"
     "@thi.ng/checks": "npm:^3.11.1"
     "@thi.ng/compare": "npm:^2.5.16"
     "@thi.ng/errors": "npm:^2.6.17"
     "@thi.ng/file-io": "npm:^2.3.3"
     "@thi.ng/logger": "npm:^3.3.11"
-    "@thi.ng/mime": "npm:^2.9.0"
+    "@thi.ng/mime": "npm:^2.10.1"
     "@thi.ng/random": "npm:^4.1.54"
     "@thi.ng/strings": "npm:^3.12.10"
     "@types/node": "npm:^26.6.5"
@@ -4155,12 +4155,12 @@ __metadata:
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/checks": "npm:^3.11.1"
-    "@thi.ng/distance": "npm:^3.0.51"
-    "@thi.ng/geom-closest-point": "npm:^2.1.223"
-    "@thi.ng/geom-resample": "npm:^3.0.95"
+    "@thi.ng/distance": "npm:^3.0.52"
+    "@thi.ng/geom-closest-point": "npm:^2.1.224"
+    "@thi.ng/geom-resample": "npm:^3.0.96"
     "@thi.ng/math": "npm:^5.15.17"
-    "@thi.ng/timestep": "npm:^1.0.71"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/timestep": "npm:^1.0.72"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -4236,7 +4236,7 @@ __metadata:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/base-n": "npm:^2.7.73"
     "@thi.ng/checks": "npm:^3.11.1"
-    "@thi.ng/color": "npm:^5.8.33"
+    "@thi.ng/color": "npm:^5.8.34"
     "@thi.ng/errors": "npm:^2.6.17"
     "@thi.ng/hex": "npm:^2.4.20"
     esbuild: "npm:^0.28.2"
@@ -4245,13 +4245,13 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@thi.ng/color@npm:^5.8.33, @thi.ng/color@workspace:^, @thi.ng/color@workspace:packages/color":
+"@thi.ng/color@npm:^5.8.34, @thi.ng/color@workspace:^, @thi.ng/color@workspace:packages/color":
   version: 0.0.0-use.local
   resolution: "@thi.ng/color@workspace:packages/color"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/arrays": "npm:^2.14.26"
-    "@thi.ng/binary": "npm:^3.6.17"
+    "@thi.ng/binary": "npm:^3.7.0"
     "@thi.ng/checks": "npm:^3.11.1"
     "@thi.ng/compare": "npm:^2.5.16"
     "@thi.ng/compose": "npm:^3.0.65"
@@ -4261,7 +4261,7 @@ __metadata:
     "@thi.ng/random": "npm:^4.1.54"
     "@thi.ng/strings": "npm:^3.12.10"
     "@thi.ng/transducers": "npm:^9.7.0"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -4273,13 +4273,13 @@ __metadata:
   resolution: "@thi.ng/colored-noise@workspace:packages/colored-noise"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
-    "@thi.ng/binary": "npm:^3.6.17"
-    "@thi.ng/dsp": "npm:^4.7.122"
-    "@thi.ng/dsp-io-wav": "npm:^2.1.217"
+    "@thi.ng/binary": "npm:^3.7.0"
+    "@thi.ng/dsp": "npm:^4.7.123"
+    "@thi.ng/dsp-io-wav": "npm:^2.1.219"
     "@thi.ng/random": "npm:^4.1.54"
-    "@thi.ng/text-canvas": "npm:^3.0.128"
-    "@thi.ng/transducers": "npm:^9.6.43"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/text-canvas": "npm:^3.0.130"
+    "@thi.ng/transducers": "npm:^9.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -4320,7 +4320,7 @@ __metadata:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/checks": "npm:^3.11.1"
     "@thi.ng/math": "npm:^5.15.17"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -4417,7 +4417,7 @@ __metadata:
   resolution: "@thi.ng/dgraph-dot@workspace:packages/dgraph-dot"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
-    "@thi.ng/dgraph": "npm:^2.1.213"
+    "@thi.ng/dgraph": "npm:^2.1.214"
     "@thi.ng/dot": "npm:^2.1.142"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
@@ -4425,12 +4425,12 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@thi.ng/dgraph@npm:^2.1.213, @thi.ng/dgraph@workspace:^, @thi.ng/dgraph@workspace:packages/dgraph":
+"@thi.ng/dgraph@npm:^2.1.214, @thi.ng/dgraph@workspace:^, @thi.ng/dgraph@workspace:packages/dgraph":
   version: 0.0.0-use.local
   resolution: "@thi.ng/dgraph@workspace:packages/dgraph"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
-    "@thi.ng/associative": "npm:^7.1.47"
+    "@thi.ng/associative": "npm:^7.1.48"
     "@thi.ng/equiv": "npm:^2.1.117"
     "@thi.ng/errors": "npm:^2.6.17"
     "@thi.ng/transducers": "npm:^9.7.0"
@@ -4473,7 +4473,7 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@thi.ng/distance@npm:^3.0.51, @thi.ng/distance@workspace:^, @thi.ng/distance@workspace:packages/distance":
+"@thi.ng/distance@npm:^3.0.52, @thi.ng/distance@workspace:^, @thi.ng/distance@workspace:packages/distance":
   version: 0.0.0-use.local
   resolution: "@thi.ng/distance@workspace:packages/distance"
   dependencies:
@@ -4482,7 +4482,7 @@ __metadata:
     "@thi.ng/errors": "npm:^2.6.17"
     "@thi.ng/heaps": "npm:^2.1.137"
     "@thi.ng/math": "npm:^5.15.17"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -4494,7 +4494,7 @@ __metadata:
   resolution: "@thi.ng/dl-asset@workspace:packages/dl-asset"
   dependencies:
     "@thi.ng/checks": "npm:^3.11.1"
-    "@thi.ng/mime": "npm:^2.9.0"
+    "@thi.ng/mime": "npm:^2.10.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -4524,22 +4524,22 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@thi.ng/dsp-io-wav@npm:^2.1.217, @thi.ng/dsp-io-wav@workspace:^, @thi.ng/dsp-io-wav@workspace:packages/dsp-io-wav":
+"@thi.ng/dsp-io-wav@npm:^2.1.219, @thi.ng/dsp-io-wav@workspace:^, @thi.ng/dsp-io-wav@workspace:packages/dsp-io-wav":
   version: 0.0.0-use.local
   resolution: "@thi.ng/dsp-io-wav@workspace:packages/dsp-io-wav"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
-    "@thi.ng/binary": "npm:^3.6.17"
+    "@thi.ng/binary": "npm:^3.7.0"
     "@thi.ng/errors": "npm:^2.6.17"
     "@thi.ng/transducers": "npm:^9.7.0"
-    "@thi.ng/transducers-binary": "npm:^2.1.218"
+    "@thi.ng/transducers-binary": "npm:^2.1.219"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
   languageName: unknown
   linkType: soft
 
-"@thi.ng/dsp@npm:^4.7.122, @thi.ng/dsp@workspace:^, @thi.ng/dsp@workspace:packages/dsp":
+"@thi.ng/dsp@npm:^4.7.123, @thi.ng/dsp@workspace:^, @thi.ng/dsp@workspace:packages/dsp":
   version: 0.0.0-use.local
   resolution: "@thi.ng/dsp@workspace:packages/dsp"
   dependencies:
@@ -4583,15 +4583,15 @@ __metadata:
   resolution: "@thi.ng/ecs@workspace:packages/ecs"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
-    "@thi.ng/associative": "npm:^7.1.47"
-    "@thi.ng/binary": "npm:^3.6.17"
+    "@thi.ng/associative": "npm:^7.1.48"
+    "@thi.ng/binary": "npm:^3.7.0"
     "@thi.ng/checks": "npm:^3.11.1"
     "@thi.ng/dcons": "npm:^3.2.203"
     "@thi.ng/equiv": "npm:^2.1.117"
     "@thi.ng/errors": "npm:^2.6.17"
     "@thi.ng/idgen": "npm:^2.2.102"
     "@thi.ng/logger": "npm:^3.3.11"
-    "@thi.ng/malloc": "npm:^6.1.151"
+    "@thi.ng/malloc": "npm:^6.1.152"
     "@thi.ng/transducers": "npm:^9.7.0"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
@@ -4611,7 +4611,7 @@ __metadata:
     "@thi.ng/logger": "npm:^3.3.11"
     "@thi.ng/prefixes": "npm:^2.3.78"
     "@thi.ng/strings": "npm:^3.12.10"
-    "@thi.ng/transducers-binary": "npm:^2.1.218"
+    "@thi.ng/transducers-binary": "npm:^2.1.219"
     "@thi.ng/trie": "npm:^2.1.6"
     "@types/node": "npm:^26.6.5"
     esbuild: "npm:^0.28.2"
@@ -4704,10 +4704,10 @@ __metadata:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/fuzzy": "npm:^2.1.144"
     "@thi.ng/hiccup": "npm:^5.4.14"
-    "@thi.ng/hiccup-svg": "npm:^5.6.23"
+    "@thi.ng/hiccup-svg": "npm:^5.6.24"
     "@thi.ng/math": "npm:^5.15.17"
     "@thi.ng/strings": "npm:^3.12.10"
-    "@thi.ng/text-canvas": "npm:^3.0.129"
+    "@thi.ng/text-canvas": "npm:^3.0.130"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -4726,36 +4726,36 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@thi.ng/geom-accel@npm:^4.2.1, @thi.ng/geom-accel@workspace:^, @thi.ng/geom-accel@workspace:packages/geom-accel":
+"@thi.ng/geom-accel@npm:^4.2.2, @thi.ng/geom-accel@workspace:^, @thi.ng/geom-accel@workspace:packages/geom-accel":
   version: 0.0.0-use.local
   resolution: "@thi.ng/geom-accel@workspace:packages/geom-accel"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/arrays": "npm:^2.14.26"
-    "@thi.ng/binary": "npm:^3.6.17"
+    "@thi.ng/binary": "npm:^3.7.0"
     "@thi.ng/checks": "npm:^3.11.1"
-    "@thi.ng/distance": "npm:^3.0.51"
+    "@thi.ng/distance": "npm:^3.0.52"
     "@thi.ng/equiv": "npm:^2.1.117"
     "@thi.ng/errors": "npm:^2.6.17"
-    "@thi.ng/geom-isec": "npm:^4.0.95"
+    "@thi.ng/geom-isec": "npm:^4.0.96"
     "@thi.ng/heaps": "npm:^2.1.137"
     "@thi.ng/math": "npm:^5.15.17"
     "@thi.ng/transducers": "npm:^9.7.0"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
   languageName: unknown
   linkType: soft
 
-"@thi.ng/geom-arc@npm:^2.1.228, @thi.ng/geom-arc@workspace:packages/geom-arc":
+"@thi.ng/geom-arc@npm:^2.1.229, @thi.ng/geom-arc@workspace:packages/geom-arc":
   version: 0.0.0-use.local
   resolution: "@thi.ng/geom-arc@workspace:packages/geom-arc"
   dependencies:
     "@thi.ng/checks": "npm:^3.11.1"
-    "@thi.ng/geom-resample": "npm:^3.0.95"
+    "@thi.ng/geom-resample": "npm:^3.0.96"
     "@thi.ng/math": "npm:^5.15.17"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -4768,55 +4768,55 @@ __metadata:
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/arrays": "npm:^2.14.26"
-    "@thi.ng/axidraw": "npm:^1.1.194"
+    "@thi.ng/axidraw": "npm:^1.1.195"
     "@thi.ng/compare": "npm:^2.5.16"
     "@thi.ng/defmulti": "npm:^3.0.105"
-    "@thi.ng/geom": "npm:^8.3.38"
-    "@thi.ng/geom-accel": "npm:^4.2.1"
-    "@thi.ng/geom-clip-line": "npm:^2.3.185"
-    "@thi.ng/geom-isec": "npm:^4.0.95"
+    "@thi.ng/geom": "npm:^8.3.39"
+    "@thi.ng/geom-accel": "npm:^4.2.2"
+    "@thi.ng/geom-clip-line": "npm:^2.3.186"
+    "@thi.ng/geom-isec": "npm:^4.0.96"
     "@thi.ng/transducers": "npm:^9.7.0"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
   languageName: unknown
   linkType: soft
 
-"@thi.ng/geom-clip-line@npm:^2.3.185, @thi.ng/geom-clip-line@workspace:packages/geom-clip-line":
+"@thi.ng/geom-clip-line@npm:^2.3.186, @thi.ng/geom-clip-line@workspace:packages/geom-clip-line":
   version: 0.0.0-use.local
   resolution: "@thi.ng/geom-clip-line@workspace:packages/geom-clip-line"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
-    "@thi.ng/geom-isec": "npm:^4.0.95"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/geom-isec": "npm:^4.0.96"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
   languageName: unknown
   linkType: soft
 
-"@thi.ng/geom-clip-poly@npm:^2.1.227, @thi.ng/geom-clip-poly@workspace:packages/geom-clip-poly":
+"@thi.ng/geom-clip-poly@npm:^2.1.228, @thi.ng/geom-clip-poly@workspace:packages/geom-clip-poly":
   version: 0.0.0-use.local
   resolution: "@thi.ng/geom-clip-poly@workspace:packages/geom-clip-poly"
   dependencies:
-    "@thi.ng/geom-isec": "npm:^4.0.95"
-    "@thi.ng/geom-poly-utils": "npm:^3.1.32"
+    "@thi.ng/geom-isec": "npm:^4.0.96"
+    "@thi.ng/geom-poly-utils": "npm:^3.1.33"
     "@thi.ng/math": "npm:^5.15.17"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
   languageName: unknown
   linkType: soft
 
-"@thi.ng/geom-closest-point@npm:^2.1.223, @thi.ng/geom-closest-point@workspace:^, @thi.ng/geom-closest-point@workspace:packages/geom-closest-point":
+"@thi.ng/geom-closest-point@npm:^2.1.224, @thi.ng/geom-closest-point@workspace:^, @thi.ng/geom-closest-point@workspace:packages/geom-closest-point":
   version: 0.0.0-use.local
   resolution: "@thi.ng/geom-closest-point@workspace:packages/geom-closest-point"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/math": "npm:^5.15.17"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -4828,26 +4828,26 @@ __metadata:
   resolution: "@thi.ng/geom-fuzz@workspace:packages/geom-fuzz"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
-    "@thi.ng/color": "npm:^5.8.33"
-    "@thi.ng/geom": "npm:^8.3.38"
-    "@thi.ng/geom-clip-line": "npm:^2.3.185"
-    "@thi.ng/geom-resample": "npm:^3.0.95"
-    "@thi.ng/grid-iterators": "npm:^4.0.172"
+    "@thi.ng/color": "npm:^5.8.34"
+    "@thi.ng/geom": "npm:^8.3.39"
+    "@thi.ng/geom-clip-line": "npm:^2.3.186"
+    "@thi.ng/geom-resample": "npm:^3.0.96"
+    "@thi.ng/grid-iterators": "npm:^4.0.173"
     "@thi.ng/object-utils": "npm:^1.3.21"
     "@thi.ng/transducers": "npm:^9.7.0"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
   languageName: unknown
   linkType: soft
 
-"@thi.ng/geom-hull@npm:^2.1.223, @thi.ng/geom-hull@workspace:packages/geom-hull":
+"@thi.ng/geom-hull@npm:^2.1.224, @thi.ng/geom-hull@workspace:packages/geom-hull":
   version: 0.0.0-use.local
   resolution: "@thi.ng/geom-hull@workspace:packages/geom-hull"
   dependencies:
     "@thi.ng/math": "npm:^5.15.17"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -4860,34 +4860,34 @@ __metadata:
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/errors": "npm:^2.6.17"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
   languageName: unknown
   linkType: soft
 
-"@thi.ng/geom-isec@npm:^4.0.95, @thi.ng/geom-isec@workspace:packages/geom-isec":
+"@thi.ng/geom-isec@npm:^4.0.96, @thi.ng/geom-isec@workspace:packages/geom-isec":
   version: 0.0.0-use.local
   resolution: "@thi.ng/geom-isec@workspace:packages/geom-isec"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
-    "@thi.ng/geom-closest-point": "npm:^2.1.223"
+    "@thi.ng/geom-closest-point": "npm:^2.1.224"
     "@thi.ng/math": "npm:^5.15.17"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
   languageName: unknown
   linkType: soft
 
-"@thi.ng/geom-isoline@npm:^2.1.233, @thi.ng/geom-isoline@workspace:^, @thi.ng/geom-isoline@workspace:packages/geom-isoline":
+"@thi.ng/geom-isoline@npm:^2.1.234, @thi.ng/geom-isoline@workspace:^, @thi.ng/geom-isoline@workspace:packages/geom-isoline":
   version: 0.0.0-use.local
   resolution: "@thi.ng/geom-isoline@workspace:packages/geom-isoline"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/transducers": "npm:^9.7.0"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -4899,42 +4899,42 @@ __metadata:
   resolution: "@thi.ng/geom-mesh@workspace:packages/geom-mesh"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
-    "@thi.ng/binary": "npm:^3.6.17"
+    "@thi.ng/binary": "npm:^3.7.0"
     "@thi.ng/checks": "npm:^3.11.1"
     "@thi.ng/errors": "npm:^2.6.17"
-    "@thi.ng/geom-accel": "npm:^4.2.1"
-    "@thi.ng/vectors": "npm:^8.7.0"
-    "@thi.ng/webgl": "npm:^6.10.1"
+    "@thi.ng/geom-accel": "npm:^4.2.2"
+    "@thi.ng/vectors": "npm:^8.7.1"
+    "@thi.ng/webgl": "npm:^6.10.2"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
   languageName: unknown
   linkType: soft
 
-"@thi.ng/geom-poly-utils@npm:^3.1.32, @thi.ng/geom-poly-utils@workspace:packages/geom-poly-utils":
+"@thi.ng/geom-poly-utils@npm:^3.1.33, @thi.ng/geom-poly-utils@workspace:packages/geom-poly-utils":
   version: 0.0.0-use.local
   resolution: "@thi.ng/geom-poly-utils@workspace:packages/geom-poly-utils"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/errors": "npm:^2.6.17"
     "@thi.ng/math": "npm:^5.15.17"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
   languageName: unknown
   linkType: soft
 
-"@thi.ng/geom-resample@npm:^3.0.95, @thi.ng/geom-resample@workspace:^, @thi.ng/geom-resample@workspace:packages/geom-resample":
+"@thi.ng/geom-resample@npm:^3.0.96, @thi.ng/geom-resample@workspace:^, @thi.ng/geom-resample@workspace:packages/geom-resample":
   version: 0.0.0-use.local
   resolution: "@thi.ng/geom-resample@workspace:packages/geom-resample"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/checks": "npm:^3.11.1"
-    "@thi.ng/geom-closest-point": "npm:^2.1.223"
-    "@thi.ng/geom-isec": "npm:^4.0.95"
+    "@thi.ng/geom-closest-point": "npm:^2.1.224"
+    "@thi.ng/geom-isec": "npm:^4.0.96"
     "@thi.ng/math": "npm:^5.15.17"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -4949,60 +4949,60 @@ __metadata:
     "@thi.ng/checks": "npm:^3.11.1"
     "@thi.ng/defmulti": "npm:^3.0.105"
     "@thi.ng/errors": "npm:^2.6.17"
-    "@thi.ng/geom": "npm:^8.3.38"
-    "@thi.ng/geom-isoline": "npm:^2.1.233"
-    "@thi.ng/geom-poly-utils": "npm:^3.1.32"
-    "@thi.ng/geom-resample": "npm:^3.0.95"
+    "@thi.ng/geom": "npm:^8.3.39"
+    "@thi.ng/geom-isoline": "npm:^2.1.234"
+    "@thi.ng/geom-poly-utils": "npm:^3.1.33"
+    "@thi.ng/geom-resample": "npm:^3.0.96"
     "@thi.ng/math": "npm:^5.15.17"
     "@thi.ng/transducers": "npm:^9.7.0"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
   languageName: unknown
   linkType: soft
 
-"@thi.ng/geom-splines@npm:^2.3.95, @thi.ng/geom-splines@workspace:packages/geom-splines":
+"@thi.ng/geom-splines@npm:^2.3.96, @thi.ng/geom-splines@workspace:packages/geom-splines":
   version: 0.0.0-use.local
   resolution: "@thi.ng/geom-splines@workspace:packages/geom-splines"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/checks": "npm:^3.11.1"
-    "@thi.ng/geom-arc": "npm:^2.1.228"
-    "@thi.ng/geom-resample": "npm:^3.0.95"
+    "@thi.ng/geom-arc": "npm:^2.1.229"
+    "@thi.ng/geom-resample": "npm:^3.0.96"
     "@thi.ng/math": "npm:^5.15.17"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
   languageName: unknown
   linkType: soft
 
-"@thi.ng/geom-subdiv-curve@npm:^3.0.106, @thi.ng/geom-subdiv-curve@workspace:packages/geom-subdiv-curve":
+"@thi.ng/geom-subdiv-curve@npm:^3.0.107, @thi.ng/geom-subdiv-curve@workspace:packages/geom-subdiv-curve":
   version: 0.0.0-use.local
   resolution: "@thi.ng/geom-subdiv-curve@workspace:packages/geom-subdiv-curve"
   dependencies:
     "@thi.ng/transducers": "npm:^9.7.0"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
   languageName: unknown
   linkType: soft
 
-"@thi.ng/geom-tessellate@npm:^3.0.106, @thi.ng/geom-tessellate@workspace:packages/geom-tessellate":
+"@thi.ng/geom-tessellate@npm:^3.0.107, @thi.ng/geom-tessellate@workspace:packages/geom-tessellate":
   version: 0.0.0-use.local
   resolution: "@thi.ng/geom-tessellate@workspace:packages/geom-tessellate"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/checks": "npm:^3.11.1"
-    "@thi.ng/geom-accel": "npm:^4.2.1"
-    "@thi.ng/geom-isec": "npm:^4.0.95"
-    "@thi.ng/geom-poly-utils": "npm:^3.1.32"
+    "@thi.ng/geom-accel": "npm:^4.2.2"
+    "@thi.ng/geom-isec": "npm:^4.0.96"
+    "@thi.ng/geom-poly-utils": "npm:^3.1.33"
     "@thi.ng/math": "npm:^5.15.17"
-    "@thi.ng/morton": "npm:^3.1.151"
+    "@thi.ng/morton": "npm:^3.1.152"
     "@thi.ng/transducers": "npm:^9.7.0"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -5015,10 +5015,10 @@ __metadata:
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/errors": "npm:^2.6.17"
-    "@thi.ng/grid-iterators": "npm:^4.0.172"
-    "@thi.ng/matrices": "npm:^3.0.54"
-    "@thi.ng/pixel": "npm:^7.5.38"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/grid-iterators": "npm:^4.0.173"
+    "@thi.ng/matrices": "npm:^3.0.55"
+    "@thi.ng/pixel": "npm:^7.6.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -5030,15 +5030,15 @@ __metadata:
   resolution: "@thi.ng/geom-voronoi@workspace:packages/geom-voronoi"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
-    "@thi.ng/bitfield": "npm:^2.4.44"
+    "@thi.ng/bitfield": "npm:^2.4.45"
     "@thi.ng/checks": "npm:^3.11.1"
-    "@thi.ng/geom-clip-line": "npm:^2.3.185"
-    "@thi.ng/geom-clip-poly": "npm:^2.1.227"
-    "@thi.ng/geom-isec": "npm:^4.0.95"
-    "@thi.ng/geom-poly-utils": "npm:^3.1.32"
+    "@thi.ng/geom-clip-line": "npm:^2.3.186"
+    "@thi.ng/geom-clip-poly": "npm:^2.1.228"
+    "@thi.ng/geom-isec": "npm:^4.0.96"
+    "@thi.ng/geom-poly-utils": "npm:^3.1.33"
     "@thi.ng/math": "npm:^5.15.17"
     "@thi.ng/quad-edge": "npm:^3.1.126"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -5053,49 +5053,49 @@ __metadata:
     "@thi.ng/checks": "npm:^3.11.1"
     "@thi.ng/defmulti": "npm:^3.0.105"
     "@thi.ng/errors": "npm:^2.6.17"
-    "@thi.ng/geom": "npm:^8.3.38"
+    "@thi.ng/geom": "npm:^8.3.39"
     "@thi.ng/object-utils": "npm:^1.3.21"
     "@thi.ng/transducers": "npm:^9.7.0"
-    "@thi.ng/vector-pools": "npm:^3.2.108"
-    "@thi.ng/vectors": "npm:^8.7.0"
-    "@thi.ng/webgl": "npm:^6.10.1"
+    "@thi.ng/vector-pools": "npm:^3.2.109"
+    "@thi.ng/vectors": "npm:^8.7.1"
+    "@thi.ng/webgl": "npm:^6.10.2"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
   languageName: unknown
   linkType: soft
 
-"@thi.ng/geom@npm:^8.3.38, @thi.ng/geom@workspace:^, @thi.ng/geom@workspace:packages/geom":
+"@thi.ng/geom@npm:^8.3.39, @thi.ng/geom@workspace:^, @thi.ng/geom@workspace:packages/geom":
   version: 0.0.0-use.local
   resolution: "@thi.ng/geom@workspace:packages/geom"
   dependencies:
-    "@thi.ng/adjacency": "npm:^3.0.92"
+    "@thi.ng/adjacency": "npm:^3.0.93"
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/arrays": "npm:^2.14.26"
     "@thi.ng/checks": "npm:^3.11.1"
     "@thi.ng/defmulti": "npm:^3.0.105"
     "@thi.ng/equiv": "npm:^2.1.117"
     "@thi.ng/errors": "npm:^2.6.17"
-    "@thi.ng/geom-arc": "npm:^2.1.228"
-    "@thi.ng/geom-clip-line": "npm:^2.3.185"
-    "@thi.ng/geom-clip-poly": "npm:^2.1.227"
-    "@thi.ng/geom-closest-point": "npm:^2.1.223"
-    "@thi.ng/geom-hull": "npm:^2.1.223"
-    "@thi.ng/geom-isec": "npm:^4.0.95"
-    "@thi.ng/geom-poly-utils": "npm:^3.1.32"
-    "@thi.ng/geom-resample": "npm:^3.0.95"
-    "@thi.ng/geom-splines": "npm:^2.3.95"
-    "@thi.ng/geom-subdiv-curve": "npm:^3.0.106"
-    "@thi.ng/geom-tessellate": "npm:^3.0.106"
+    "@thi.ng/geom-arc": "npm:^2.1.229"
+    "@thi.ng/geom-clip-line": "npm:^2.3.186"
+    "@thi.ng/geom-clip-poly": "npm:^2.1.228"
+    "@thi.ng/geom-closest-point": "npm:^2.1.224"
+    "@thi.ng/geom-hull": "npm:^2.1.224"
+    "@thi.ng/geom-isec": "npm:^4.0.96"
+    "@thi.ng/geom-poly-utils": "npm:^3.1.33"
+    "@thi.ng/geom-resample": "npm:^3.0.96"
+    "@thi.ng/geom-splines": "npm:^2.3.96"
+    "@thi.ng/geom-subdiv-curve": "npm:^3.0.107"
+    "@thi.ng/geom-tessellate": "npm:^3.0.107"
     "@thi.ng/hiccup": "npm:^5.4.14"
-    "@thi.ng/hiccup-svg": "npm:^5.6.23"
+    "@thi.ng/hiccup-svg": "npm:^5.6.24"
     "@thi.ng/math": "npm:^5.15.17"
-    "@thi.ng/matrices": "npm:^3.0.54"
+    "@thi.ng/matrices": "npm:^3.0.55"
     "@thi.ng/object-utils": "npm:^1.3.21"
     "@thi.ng/random": "npm:^4.1.54"
     "@thi.ng/strings": "npm:^3.12.10"
     "@thi.ng/transducers": "npm:^9.7.0"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -5118,16 +5118,16 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@thi.ng/grid-iterators@npm:^4.0.172, @thi.ng/grid-iterators@workspace:^, @thi.ng/grid-iterators@workspace:packages/grid-iterators":
+"@thi.ng/grid-iterators@npm:^4.0.173, @thi.ng/grid-iterators@workspace:^, @thi.ng/grid-iterators@workspace:packages/grid-iterators":
   version: 0.0.0-use.local
   resolution: "@thi.ng/grid-iterators@workspace:packages/grid-iterators"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/arrays": "npm:^2.14.26"
-    "@thi.ng/binary": "npm:^3.6.17"
-    "@thi.ng/bitfield": "npm:^2.4.44"
+    "@thi.ng/binary": "npm:^3.7.0"
+    "@thi.ng/bitfield": "npm:^2.4.45"
     "@thi.ng/errors": "npm:^2.6.17"
-    "@thi.ng/morton": "npm:^3.1.151"
+    "@thi.ng/morton": "npm:^3.1.152"
     "@thi.ng/random": "npm:^4.1.54"
     "@thi.ng/transducers": "npm:^9.7.0"
     esbuild: "npm:^0.28.2"
@@ -5164,7 +5164,7 @@ __metadata:
     "@thi.ng/diff": "npm:^5.1.129"
     "@thi.ng/errors": "npm:^2.6.17"
     "@thi.ng/hdom": "npm:^9.4.119"
-    "@thi.ng/hiccup-canvas": "npm:^3.2.31"
+    "@thi.ng/hiccup-canvas": "npm:^3.2.32"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -5242,18 +5242,18 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@thi.ng/hiccup-canvas@npm:^3.2.31, @thi.ng/hiccup-canvas@workspace:^, @thi.ng/hiccup-canvas@workspace:packages/hiccup-canvas":
+"@thi.ng/hiccup-canvas@npm:^3.2.32, @thi.ng/hiccup-canvas@workspace:^, @thi.ng/hiccup-canvas@workspace:packages/hiccup-canvas":
   version: 0.0.0-use.local
   resolution: "@thi.ng/hiccup-canvas@workspace:packages/hiccup-canvas"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/canvas": "npm:^1.1.20"
     "@thi.ng/checks": "npm:^3.11.1"
-    "@thi.ng/color": "npm:^5.8.33"
-    "@thi.ng/geom-arc": "npm:^2.1.228"
+    "@thi.ng/color": "npm:^5.8.34"
+    "@thi.ng/geom-arc": "npm:^2.1.229"
     "@thi.ng/math": "npm:^5.15.17"
-    "@thi.ng/pixel": "npm:^7.5.38"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/pixel": "npm:^7.6.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -5324,7 +5324,7 @@ __metadata:
     "@thi.ng/logger": "npm:^3.3.11"
     "@thi.ng/parse": "npm:^2.6.61"
     "@thi.ng/strings": "npm:^3.12.10"
-    "@thi.ng/text-canvas": "npm:^3.0.129"
+    "@thi.ng/text-canvas": "npm:^3.0.130"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -5344,13 +5344,13 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@thi.ng/hiccup-svg@npm:^5.6.23, @thi.ng/hiccup-svg@workspace:^, @thi.ng/hiccup-svg@workspace:packages/hiccup-svg":
+"@thi.ng/hiccup-svg@npm:^5.6.24, @thi.ng/hiccup-svg@workspace:^, @thi.ng/hiccup-svg@workspace:packages/hiccup-svg":
   version: 0.0.0-use.local
   resolution: "@thi.ng/hiccup-svg@workspace:packages/hiccup-svg"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/checks": "npm:^3.11.1"
-    "@thi.ng/color": "npm:^5.8.33"
+    "@thi.ng/color": "npm:^5.8.34"
     "@thi.ng/prefixes": "npm:^2.3.78"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
@@ -5393,14 +5393,14 @@ __metadata:
     "@thi.ng/defmulti": "npm:^3.0.105"
     "@thi.ng/strings": "npm:^3.12.10"
     "@thi.ng/transducers": "npm:^9.7.0"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
   languageName: unknown
   linkType: soft
 
-"@thi.ng/imago@npm:^1.6.19, @thi.ng/imago@workspace:packages/imago":
+"@thi.ng/imago@npm:^1.6.20, @thi.ng/imago@workspace:packages/imago":
   version: 0.0.0-use.local
   resolution: "@thi.ng/imago@workspace:packages/imago"
   dependencies:
@@ -5413,10 +5413,10 @@ __metadata:
     "@thi.ng/file-io": "npm:^2.3.3"
     "@thi.ng/logger": "npm:^3.3.11"
     "@thi.ng/object-utils": "npm:^1.3.21"
-    "@thi.ng/pixel": "npm:^7.5.38"
-    "@thi.ng/pixel-dither": "npm:^1.1.206"
+    "@thi.ng/pixel": "npm:^7.6.0"
+    "@thi.ng/pixel-dither": "npm:^1.1.207"
     "@thi.ng/prefixes": "npm:^2.3.78"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     "@types/node": "npm:^26.6.5"
     esbuild: "npm:^0.28.2"
     sharp: "npm:^0.35.5"
@@ -5431,13 +5431,13 @@ __metadata:
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/checks": "npm:^3.11.1"
-    "@thi.ng/geom": "npm:^8.3.38"
-    "@thi.ng/geom-isec": "npm:^4.0.95"
+    "@thi.ng/geom": "npm:^8.3.39"
+    "@thi.ng/geom-isec": "npm:^4.0.96"
     "@thi.ng/layout": "npm:^4.1.21"
     "@thi.ng/math": "npm:^5.15.17"
-    "@thi.ng/ramp": "npm:^3.3.95"
+    "@thi.ng/ramp": "npm:^3.3.96"
     "@thi.ng/transducers": "npm:^9.7.0"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -5474,15 +5474,15 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@thi.ng/k-means@npm:^2.0.49, @thi.ng/k-means@workspace:^, @thi.ng/k-means@workspace:packages/k-means":
+"@thi.ng/k-means@npm:^2.0.50, @thi.ng/k-means@workspace:^, @thi.ng/k-means@workspace:packages/k-means":
   version: 0.0.0-use.local
   resolution: "@thi.ng/k-means@workspace:packages/k-means"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
-    "@thi.ng/distance": "npm:^3.0.51"
+    "@thi.ng/distance": "npm:^3.0.52"
     "@thi.ng/errors": "npm:^2.6.17"
     "@thi.ng/random": "npm:^4.1.54"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -5592,19 +5592,19 @@ __metadata:
     "@thi.ng/math": "npm:^5.15.17"
     "@thi.ng/random": "npm:^4.1.54"
     "@thi.ng/transducers": "npm:^9.7.0"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
   languageName: unknown
   linkType: soft
 
-"@thi.ng/malloc@npm:^6.1.151, @thi.ng/malloc@workspace:^, @thi.ng/malloc@workspace:packages/malloc":
+"@thi.ng/malloc@npm:^6.1.152, @thi.ng/malloc@workspace:^, @thi.ng/malloc@workspace:packages/malloc":
   version: 0.0.0-use.local
   resolution: "@thi.ng/malloc@workspace:packages/malloc"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
-    "@thi.ng/binary": "npm:^3.6.17"
+    "@thi.ng/binary": "npm:^3.7.0"
     "@thi.ng/checks": "npm:^3.11.1"
     "@thi.ng/errors": "npm:^2.6.17"
     esbuild: "npm:^0.28.2"
@@ -5640,14 +5640,14 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@thi.ng/matrices@npm:^3.0.54, @thi.ng/matrices@workspace:^, @thi.ng/matrices@workspace:packages/matrices":
+"@thi.ng/matrices@npm:^3.0.55, @thi.ng/matrices@workspace:^, @thi.ng/matrices@workspace:packages/matrices":
   version: 0.0.0-use.local
   resolution: "@thi.ng/matrices@workspace:packages/matrices"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/checks": "npm:^3.11.1"
     "@thi.ng/math": "npm:^5.15.17"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -5679,7 +5679,7 @@ __metadata:
     "@thi.ng/hiccup-css": "npm:^2.8.4"
     "@thi.ng/logger": "npm:^3.3.11"
     "@thi.ng/memoize": "npm:^4.0.52"
-    "@thi.ng/rstream": "npm:^9.5.14"
+    "@thi.ng/rstream": "npm:^9.5.15"
     "@thi.ng/strings": "npm:^3.12.10"
     "@thi.ng/text-format": "npm:^2.2.68"
     "@thi.ng/transducers": "npm:^9.7.0"
@@ -5692,20 +5692,20 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@thi.ng/metrics@npm:^0.2.38, @thi.ng/metrics@workspace:packages/metrics":
+"@thi.ng/metrics@npm:^0.2.39, @thi.ng/metrics@workspace:packages/metrics":
   version: 0.0.0-use.local
   resolution: "@thi.ng/metrics@workspace:packages/metrics"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/math": "npm:^5.15.17"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
   languageName: unknown
   linkType: soft
 
-"@thi.ng/mime@npm:^2.9.0, @thi.ng/mime@workspace:^, @thi.ng/mime@workspace:packages/mime":
+"@thi.ng/mime@npm:^2.10.1, @thi.ng/mime@workspace:^, @thi.ng/mime@workspace:packages/mime":
   version: 0.0.0-use.local
   resolution: "@thi.ng/mime@workspace:packages/mime"
   dependencies:
@@ -5716,12 +5716,12 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@thi.ng/morton@npm:^3.1.151, @thi.ng/morton@workspace:packages/morton":
+"@thi.ng/morton@npm:^3.1.152, @thi.ng/morton@workspace:packages/morton":
   version: 0.0.0-use.local
   resolution: "@thi.ng/morton@workspace:packages/morton"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
-    "@thi.ng/binary": "npm:^3.6.17"
+    "@thi.ng/binary": "npm:^3.7.0"
     "@thi.ng/errors": "npm:^2.6.17"
     "@thi.ng/math": "npm:^5.15.17"
     esbuild: "npm:^0.28.2"
@@ -5785,7 +5785,7 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@thi.ng/paths@npm:^5.2.48, @thi.ng/paths@workspace:^, @thi.ng/paths@workspace:packages/paths":
+"@thi.ng/paths@npm:^5.2.48, @thi.ng/paths@npm:^5.2.49, @thi.ng/paths@workspace:^, @thi.ng/paths@workspace:packages/paths":
   version: 0.0.0-use.local
   resolution: "@thi.ng/paths@workspace:packages/paths"
   dependencies:
@@ -5804,22 +5804,22 @@ __metadata:
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/arrays": "npm:^2.14.26"
-    "@thi.ng/color": "npm:^5.8.33"
+    "@thi.ng/color": "npm:^5.8.34"
     "@thi.ng/compare": "npm:^2.5.16"
     "@thi.ng/math": "npm:^5.15.17"
-    "@thi.ng/metrics": "npm:^0.2.38"
-    "@thi.ng/pixel": "npm:^7.5.38"
-    "@thi.ng/pixel-convolve": "npm:^1.1.38"
-    "@thi.ng/pixel-dominant-colors": "npm:^2.0.50"
+    "@thi.ng/metrics": "npm:^0.2.39"
+    "@thi.ng/pixel": "npm:^7.6.0"
+    "@thi.ng/pixel-convolve": "npm:^1.1.39"
+    "@thi.ng/pixel-dominant-colors": "npm:^2.0.51"
     "@thi.ng/transducers": "npm:^9.7.0"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
   languageName: unknown
   linkType: soft
 
-"@thi.ng/pixel-convolve@npm:^1.1.38, @thi.ng/pixel-convolve@workspace:^, @thi.ng/pixel-convolve@workspace:packages/pixel-convolve":
+"@thi.ng/pixel-convolve@npm:^1.1.39, @thi.ng/pixel-convolve@workspace:^, @thi.ng/pixel-convolve@workspace:packages/pixel-convolve":
   version: 0.0.0-use.local
   resolution: "@thi.ng/pixel-convolve@workspace:packages/pixel-convolve"
   dependencies:
@@ -5827,34 +5827,34 @@ __metadata:
     "@thi.ng/checks": "npm:^3.11.1"
     "@thi.ng/errors": "npm:^2.6.17"
     "@thi.ng/math": "npm:^5.15.17"
-    "@thi.ng/pixel": "npm:^7.5.38"
+    "@thi.ng/pixel": "npm:^7.6.0"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
   languageName: unknown
   linkType: soft
 
-"@thi.ng/pixel-dither@npm:^1.1.206, @thi.ng/pixel-dither@workspace:^, @thi.ng/pixel-dither@workspace:packages/pixel-dither":
+"@thi.ng/pixel-dither@npm:^1.1.207, @thi.ng/pixel-dither@workspace:^, @thi.ng/pixel-dither@workspace:packages/pixel-dither":
   version: 0.0.0-use.local
   resolution: "@thi.ng/pixel-dither@workspace:packages/pixel-dither"
   dependencies:
     "@thi.ng/checks": "npm:^3.11.1"
     "@thi.ng/math": "npm:^5.15.17"
-    "@thi.ng/pixel": "npm:^7.5.38"
+    "@thi.ng/pixel": "npm:^7.6.0"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
   languageName: unknown
   linkType: soft
 
-"@thi.ng/pixel-dominant-colors@npm:^2.0.50, @thi.ng/pixel-dominant-colors@workspace:^, @thi.ng/pixel-dominant-colors@workspace:packages/pixel-dominant-colors":
+"@thi.ng/pixel-dominant-colors@npm:^2.0.51, @thi.ng/pixel-dominant-colors@workspace:^, @thi.ng/pixel-dominant-colors@workspace:packages/pixel-dominant-colors":
   version: 0.0.0-use.local
   resolution: "@thi.ng/pixel-dominant-colors@workspace:packages/pixel-dominant-colors"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
-    "@thi.ng/k-means": "npm:^2.0.49"
-    "@thi.ng/pixel": "npm:^7.5.38"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/k-means": "npm:^2.0.50"
+    "@thi.ng/pixel": "npm:^7.6.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -5866,7 +5866,7 @@ __metadata:
   resolution: "@thi.ng/pixel-flow@workspace:packages/pixel-flow"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
-    "@thi.ng/pixel": "npm:^7.5.38"
+    "@thi.ng/pixel": "npm:^7.6.0"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -5879,7 +5879,7 @@ __metadata:
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/math": "npm:^5.15.17"
-    "@thi.ng/pixel": "npm:^7.5.38"
+    "@thi.ng/pixel": "npm:^7.6.0"
     esbuild: "npm:^0.28.2"
     geotiff: "npm:3.0.5"
     typedoc: "npm:^0.28.20"
@@ -5893,7 +5893,7 @@ __metadata:
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/errors": "npm:^2.6.17"
-    "@thi.ng/pixel": "npm:^7.5.38"
+    "@thi.ng/pixel": "npm:^7.6.0"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -5905,7 +5905,7 @@ __metadata:
   resolution: "@thi.ng/pixel-io-pfm@workspace:packages/pixel-io-pfm"
   dependencies:
     "@thi.ng/errors": "npm:^2.6.17"
-    "@thi.ng/pixel": "npm:^7.5.38"
+    "@thi.ng/pixel": "npm:^7.6.0"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -5917,16 +5917,16 @@ __metadata:
   resolution: "@thi.ng/pixel-io-tiff@workspace:packages/pixel-io-tiff"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
-    "@thi.ng/binary": "npm:^3.6.17"
+    "@thi.ng/binary": "npm:^3.7.0"
     "@thi.ng/errors": "npm:^2.6.17"
-    "@thi.ng/pixel": "npm:^7.5.38"
+    "@thi.ng/pixel": "npm:^7.6.0"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
   languageName: unknown
   linkType: soft
 
-"@thi.ng/pixel@npm:^7.5.38, @thi.ng/pixel@workspace:^, @thi.ng/pixel@workspace:packages/pixel":
+"@thi.ng/pixel@npm:^7.5.38, @thi.ng/pixel@npm:^7.6.0, @thi.ng/pixel@workspace:^, @thi.ng/pixel@workspace:packages/pixel":
   version: 0.0.0-use.local
   resolution: "@thi.ng/pixel@workspace:packages/pixel"
   dependencies:
@@ -5984,9 +5984,9 @@ __metadata:
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/checks": "npm:^3.11.1"
-    "@thi.ng/geom-accel": "npm:^4.2.1"
+    "@thi.ng/geom-accel": "npm:^4.2.2"
     "@thi.ng/random": "npm:^4.1.54"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -6044,7 +6044,7 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@thi.ng/ramp@npm:^3.3.95, @thi.ng/ramp@workspace:^, @thi.ng/ramp@workspace:packages/ramp":
+"@thi.ng/ramp@npm:^3.3.96, @thi.ng/ramp@workspace:^, @thi.ng/ramp@workspace:packages/ramp":
   version: 0.0.0-use.local
   resolution: "@thi.ng/ramp@workspace:packages/ramp"
   dependencies:
@@ -6054,7 +6054,7 @@ __metadata:
     "@thi.ng/errors": "npm:^2.6.17"
     "@thi.ng/math": "npm:^5.15.17"
     "@thi.ng/transducers": "npm:^9.7.0"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -6105,7 +6105,7 @@ __metadata:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/checks": "npm:^3.11.1"
     "@thi.ng/equiv": "npm:^2.1.117"
-    "@thi.ng/grid-iterators": "npm:^4.0.172"
+    "@thi.ng/grid-iterators": "npm:^4.0.173"
     "@thi.ng/porter-duff": "npm:^2.1.140"
     "@thi.ng/random": "npm:^4.1.54"
     "@thi.ng/transducers": "npm:^9.7.0"
@@ -6122,10 +6122,10 @@ __metadata:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/canvas": "npm:^1.1.20"
     "@thi.ng/checks": "npm:^3.11.1"
-    "@thi.ng/hiccup-canvas": "npm:^3.2.31"
+    "@thi.ng/hiccup-canvas": "npm:^3.2.32"
     "@thi.ng/object-utils": "npm:^1.3.21"
-    "@thi.ng/rdom": "npm:^2.0.11"
-    "@thi.ng/rstream": "npm:^9.5.14"
+    "@thi.ng/rdom": "npm:^2.0.12"
+    "@thi.ng/rstream": "npm:^9.5.15"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -6139,8 +6139,8 @@ __metadata:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/hiccup-html": "npm:^2.8.10"
     "@thi.ng/object-utils": "npm:^1.3.21"
-    "@thi.ng/rdom": "npm:^2.0.11"
-    "@thi.ng/rstream": "npm:^9.5.14"
+    "@thi.ng/rdom": "npm:^2.0.12"
+    "@thi.ng/rstream": "npm:^9.5.15"
     "@thi.ng/strings": "npm:^3.12.10"
     "@thi.ng/transducers": "npm:^9.7.0"
     esbuild: "npm:^0.28.2"
@@ -6157,15 +6157,15 @@ __metadata:
     "@thi.ng/checks": "npm:^3.11.1"
     "@thi.ng/defmulti": "npm:^3.0.105"
     "@thi.ng/hiccup-html": "npm:^2.8.10"
-    "@thi.ng/rdom": "npm:^2.0.11"
-    "@thi.ng/rstream": "npm:^9.5.14"
+    "@thi.ng/rdom": "npm:^2.0.12"
+    "@thi.ng/rstream": "npm:^9.5.15"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
   languageName: unknown
   linkType: soft
 
-"@thi.ng/rdom@npm:^2.0.11, @thi.ng/rdom@workspace:^, @thi.ng/rdom@workspace:packages/rdom":
+"@thi.ng/rdom@npm:^2.0.12, @thi.ng/rdom@workspace:^, @thi.ng/rdom@workspace:packages/rdom":
   version: 0.0.0-use.local
   resolution: "@thi.ng/rdom@workspace:packages/rdom"
   dependencies:
@@ -6173,9 +6173,9 @@ __metadata:
     "@thi.ng/checks": "npm:^3.11.1"
     "@thi.ng/errors": "npm:^2.6.17"
     "@thi.ng/hiccup": "npm:^5.4.14"
-    "@thi.ng/paths": "npm:^5.2.48"
+    "@thi.ng/paths": "npm:^5.2.49"
     "@thi.ng/prefixes": "npm:^2.3.78"
-    "@thi.ng/rstream": "npm:^9.5.14"
+    "@thi.ng/rstream": "npm:^9.5.15"
     "@thi.ng/strings": "npm:^3.12.10"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
@@ -6229,18 +6229,18 @@ __metadata:
   resolution: "@thi.ng/rstream-csp@workspace:packages/rstream-csp"
   dependencies:
     "@thi.ng/csp": "npm:^3.3.32"
-    "@thi.ng/rstream": "npm:^9.5.14"
+    "@thi.ng/rstream": "npm:^9.5.15"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
   languageName: unknown
   linkType: soft
 
-"@thi.ng/rstream-dot@npm:^3.0.188, @thi.ng/rstream-dot@workspace:^, @thi.ng/rstream-dot@workspace:packages/rstream-dot":
+"@thi.ng/rstream-dot@npm:^3.0.189, @thi.ng/rstream-dot@workspace:^, @thi.ng/rstream-dot@workspace:packages/rstream-dot":
   version: 0.0.0-use.local
   resolution: "@thi.ng/rstream-dot@workspace:packages/rstream-dot"
   dependencies:
-    "@thi.ng/rstream": "npm:^9.5.14"
+    "@thi.ng/rstream": "npm:^9.5.15"
     "@thi.ng/strings": "npm:^3.12.10"
     "@thi.ng/transducers": "npm:^9.7.0"
     esbuild: "npm:^0.28.2"
@@ -6249,14 +6249,14 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@thi.ng/rstream-gestures@npm:^5.0.181, @thi.ng/rstream-gestures@workspace:^, @thi.ng/rstream-gestures@workspace:packages/rstream-gestures":
+"@thi.ng/rstream-gestures@npm:^5.0.182, @thi.ng/rstream-gestures@workspace:^, @thi.ng/rstream-gestures@workspace:packages/rstream-gestures":
   version: 0.0.0-use.local
   resolution: "@thi.ng/rstream-gestures@workspace:packages/rstream-gestures"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/checks": "npm:^3.11.1"
     "@thi.ng/math": "npm:^5.15.17"
-    "@thi.ng/rstream": "npm:^9.5.14"
+    "@thi.ng/rstream": "npm:^9.5.15"
     "@thi.ng/transducers": "npm:^9.7.0"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
@@ -6272,9 +6272,9 @@ __metadata:
     "@thi.ng/atom": "npm:^5.3.70"
     "@thi.ng/checks": "npm:^3.11.1"
     "@thi.ng/errors": "npm:^2.6.17"
-    "@thi.ng/paths": "npm:^5.2.48"
+    "@thi.ng/paths": "npm:^5.2.49"
     "@thi.ng/resolve-map": "npm:^7.1.141"
-    "@thi.ng/rstream": "npm:^9.5.14"
+    "@thi.ng/rstream": "npm:^9.5.15"
     "@thi.ng/transducers": "npm:^9.7.0"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
@@ -6286,7 +6286,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@thi.ng/rstream-log-file@workspace:packages/rstream-log-file"
   dependencies:
-    "@thi.ng/rstream": "npm:^9.5.14"
+    "@thi.ng/rstream": "npm:^9.5.15"
     "@types/node": "npm:^26.6.5"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
@@ -6301,7 +6301,7 @@ __metadata:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/checks": "npm:^3.11.1"
     "@thi.ng/logger": "npm:^3.3.11"
-    "@thi.ng/rstream": "npm:^9.5.14"
+    "@thi.ng/rstream": "npm:^9.5.15"
     "@thi.ng/strings": "npm:^3.12.10"
     "@thi.ng/transducers": "npm:^9.7.0"
     esbuild: "npm:^0.28.2"
@@ -6315,14 +6315,14 @@ __metadata:
   resolution: "@thi.ng/rstream-query@workspace:packages/rstream-query"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
-    "@thi.ng/associative": "npm:^7.1.47"
+    "@thi.ng/associative": "npm:^7.1.48"
     "@thi.ng/checks": "npm:^3.11.1"
     "@thi.ng/equiv": "npm:^2.1.117"
     "@thi.ng/errors": "npm:^2.6.17"
     "@thi.ng/logger": "npm:^3.3.11"
     "@thi.ng/math": "npm:^5.15.17"
-    "@thi.ng/rstream": "npm:^9.5.14"
-    "@thi.ng/rstream-dot": "npm:^3.0.188"
+    "@thi.ng/rstream": "npm:^9.5.15"
+    "@thi.ng/rstream-dot": "npm:^3.0.189"
     "@thi.ng/transducers": "npm:^9.7.0"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
@@ -6330,13 +6330,13 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@thi.ng/rstream@npm:^9.5.14, @thi.ng/rstream@workspace:^, @thi.ng/rstream@workspace:packages/rstream":
+"@thi.ng/rstream@npm:^9.5.15, @thi.ng/rstream@workspace:^, @thi.ng/rstream@workspace:packages/rstream":
   version: 0.0.0-use.local
   resolution: "@thi.ng/rstream@workspace:packages/rstream"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/arrays": "npm:^2.14.26"
-    "@thi.ng/associative": "npm:^7.1.47"
+    "@thi.ng/associative": "npm:^7.1.48"
     "@thi.ng/atom": "npm:^5.3.70"
     "@thi.ng/checks": "npm:^3.11.1"
     "@thi.ng/errors": "npm:^2.6.17"
@@ -6370,8 +6370,8 @@ __metadata:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/checks": "npm:^3.11.1"
     "@thi.ng/errors": "npm:^2.6.17"
-    "@thi.ng/matrices": "npm:^3.0.54"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/matrices": "npm:^3.0.55"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -6402,8 +6402,8 @@ __metadata:
     "@thi.ng/file-io": "npm:^2.3.3"
     "@thi.ng/leaky-bucket": "npm:^0.2.40"
     "@thi.ng/logger": "npm:^3.3.11"
-    "@thi.ng/mime": "npm:^2.9.0"
-    "@thi.ng/paths": "npm:^5.2.48"
+    "@thi.ng/mime": "npm:^2.10.1"
+    "@thi.ng/paths": "npm:^5.2.49"
     "@thi.ng/router": "npm:^4.1.70"
     "@thi.ng/strings": "npm:^3.12.10"
     "@thi.ng/timestamp": "npm:^1.1.47"
@@ -6429,14 +6429,14 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@thi.ng/shader-ast-glsl@npm:^1.0.77, @thi.ng/shader-ast-glsl@workspace:^, @thi.ng/shader-ast-glsl@workspace:packages/shader-ast-glsl":
+"@thi.ng/shader-ast-glsl@npm:^1.0.78, @thi.ng/shader-ast-glsl@workspace:^, @thi.ng/shader-ast-glsl@workspace:packages/shader-ast-glsl":
   version: 0.0.0-use.local
   resolution: "@thi.ng/shader-ast-glsl@workspace:packages/shader-ast-glsl"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/checks": "npm:^3.11.1"
     "@thi.ng/errors": "npm:^2.6.17"
-    "@thi.ng/shader-ast": "npm:^1.1.58"
+    "@thi.ng/shader-ast": "npm:^1.1.59"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -6451,10 +6451,10 @@ __metadata:
     "@thi.ng/checks": "npm:^3.11.1"
     "@thi.ng/errors": "npm:^2.6.17"
     "@thi.ng/math": "npm:^5.15.17"
-    "@thi.ng/matrices": "npm:^3.0.54"
-    "@thi.ng/pixel": "npm:^7.5.38"
-    "@thi.ng/shader-ast": "npm:^1.1.58"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/matrices": "npm:^3.0.55"
+    "@thi.ng/pixel": "npm:^7.6.0"
+    "@thi.ng/shader-ast": "npm:^1.1.59"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -6470,33 +6470,33 @@ __metadata:
     "@thi.ng/errors": "npm:^2.6.17"
     "@thi.ng/logger": "npm:^3.3.11"
     "@thi.ng/math": "npm:^5.15.17"
-    "@thi.ng/shader-ast": "npm:^1.1.58"
+    "@thi.ng/shader-ast": "npm:^1.1.59"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
   languageName: unknown
   linkType: soft
 
-"@thi.ng/shader-ast-stdlib@npm:^1.1.1, @thi.ng/shader-ast-stdlib@workspace:^, @thi.ng/shader-ast-stdlib@workspace:packages/shader-ast-stdlib":
+"@thi.ng/shader-ast-stdlib@npm:^1.1.2, @thi.ng/shader-ast-stdlib@workspace:^, @thi.ng/shader-ast-stdlib@workspace:packages/shader-ast-stdlib":
   version: 0.0.0-use.local
   resolution: "@thi.ng/shader-ast-stdlib@workspace:packages/shader-ast-stdlib"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
-    "@thi.ng/shader-ast": "npm:^1.1.58"
+    "@thi.ng/shader-ast": "npm:^1.1.59"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
   languageName: unknown
   linkType: soft
 
-"@thi.ng/shader-ast@npm:^1.1.58, @thi.ng/shader-ast@workspace:^, @thi.ng/shader-ast@workspace:packages/shader-ast":
+"@thi.ng/shader-ast@npm:^1.1.59, @thi.ng/shader-ast@workspace:^, @thi.ng/shader-ast@workspace:packages/shader-ast":
   version: 0.0.0-use.local
   resolution: "@thi.ng/shader-ast@workspace:packages/shader-ast"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/checks": "npm:^3.11.1"
     "@thi.ng/defmulti": "npm:^3.0.105"
-    "@thi.ng/dgraph": "npm:^2.1.213"
+    "@thi.ng/dgraph": "npm:^2.1.214"
     "@thi.ng/errors": "npm:^2.6.17"
     "@thi.ng/logger": "npm:^3.3.11"
     esbuild: "npm:^0.28.2"
@@ -6522,11 +6522,11 @@ __metadata:
   resolution: "@thi.ng/soa@workspace:packages/soa"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
-    "@thi.ng/binary": "npm:^3.6.17"
+    "@thi.ng/binary": "npm:^3.7.0"
     "@thi.ng/equiv": "npm:^2.1.117"
     "@thi.ng/errors": "npm:^2.6.17"
-    "@thi.ng/transducers-binary": "npm:^2.1.218"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/transducers-binary": "npm:^2.1.219"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -6538,7 +6538,7 @@ __metadata:
   resolution: "@thi.ng/sorted-map@workspace:packages/sorted-map"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
-    "@thi.ng/associative": "npm:^7.1.47"
+    "@thi.ng/associative": "npm:^7.1.48"
     "@thi.ng/checks": "npm:^3.11.1"
     "@thi.ng/compare": "npm:^2.5.16"
     "@thi.ng/random": "npm:^4.1.54"
@@ -6554,7 +6554,7 @@ __metadata:
   resolution: "@thi.ng/sparse-set@workspace:packages/sparse-set"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
-    "@thi.ng/associative": "npm:^7.1.47"
+    "@thi.ng/associative": "npm:^7.1.48"
     "@thi.ng/checks": "npm:^3.11.1"
     "@thi.ng/errors": "npm:^2.6.17"
     esbuild: "npm:^0.28.2"
@@ -6595,7 +6595,7 @@ __metadata:
   resolution: "@thi.ng/system@workspace:packages/system"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
-    "@thi.ng/dgraph": "npm:^2.1.213"
+    "@thi.ng/dgraph": "npm:^2.1.214"
     "@thi.ng/logger": "npm:^3.3.11"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
@@ -6638,7 +6638,7 @@ __metadata:
     "@thi.ng/math": "npm:^5.15.17"
     "@thi.ng/random": "npm:^4.1.54"
     "@thi.ng/strings": "npm:^3.12.10"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -6653,18 +6653,18 @@ __metadata:
     "@thi.ng/arrays": "npm:^2.14.26"
     "@thi.ng/bidir-index": "npm:^1.5.15"
     "@thi.ng/checks": "npm:^3.11.1"
-    "@thi.ng/distance": "npm:^3.0.51"
-    "@thi.ng/k-means": "npm:^2.0.49"
+    "@thi.ng/distance": "npm:^3.0.52"
+    "@thi.ng/k-means": "npm:^2.0.50"
     "@thi.ng/strings": "npm:^3.12.10"
     "@thi.ng/transducers": "npm:^9.7.0"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
   languageName: unknown
   linkType: soft
 
-"@thi.ng/text-canvas@npm:^3.0.128, @thi.ng/text-canvas@npm:^3.0.129, @thi.ng/text-canvas@workspace:^, @thi.ng/text-canvas@workspace:packages/text-canvas":
+"@thi.ng/text-canvas@npm:^3.0.130, @thi.ng/text-canvas@workspace:^, @thi.ng/text-canvas@workspace:packages/text-canvas":
   version: 0.0.0-use.local
   resolution: "@thi.ng/text-canvas@workspace:packages/text-canvas"
   dependencies:
@@ -6672,7 +6672,7 @@ __metadata:
     "@thi.ng/arrays": "npm:^2.14.26"
     "@thi.ng/checks": "npm:^3.11.1"
     "@thi.ng/errors": "npm:^2.6.17"
-    "@thi.ng/geom-clip-line": "npm:^2.3.185"
+    "@thi.ng/geom-clip-line": "npm:^2.3.186"
     "@thi.ng/math": "npm:^5.15.17"
     "@thi.ng/strings": "npm:^3.12.10"
     "@thi.ng/text-format": "npm:^2.2.68"
@@ -6687,7 +6687,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@thi.ng/text-format-image@workspace:packages/text-format-image"
   dependencies:
-    "@thi.ng/imago": "npm:^1.6.19"
+    "@thi.ng/imago": "npm:^1.6.20"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -6717,13 +6717,13 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@thi.ng/timestep@npm:^1.0.71, @thi.ng/timestep@workspace:^, @thi.ng/timestep@workspace:packages/timestep":
+"@thi.ng/timestep@npm:^1.0.72, @thi.ng/timestep@workspace:^, @thi.ng/timestep@workspace:packages/timestep":
   version: 0.0.0-use.local
   resolution: "@thi.ng/timestep@workspace:packages/timestep"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/math": "npm:^5.15.17"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -6765,11 +6765,11 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@thi.ng/transducers-binary@npm:^2.1.218, @thi.ng/transducers-binary@workspace:^, @thi.ng/transducers-binary@workspace:packages/transducers-binary":
+"@thi.ng/transducers-binary@npm:^2.1.219, @thi.ng/transducers-binary@workspace:^, @thi.ng/transducers-binary@workspace:packages/transducers-binary":
   version: 0.0.0-use.local
   resolution: "@thi.ng/transducers-binary@workspace:packages/transducers-binary"
   dependencies:
-    "@thi.ng/binary": "npm:^3.6.17"
+    "@thi.ng/binary": "npm:^3.7.0"
     "@thi.ng/compose": "npm:^3.0.65"
     "@thi.ng/errors": "npm:^2.6.17"
     "@thi.ng/hex": "npm:^2.4.20"
@@ -6875,7 +6875,7 @@ __metadata:
     "@thi.ng/math": "npm:^5.15.17"
     "@thi.ng/random": "npm:^4.1.54"
     "@thi.ng/transducers": "npm:^9.7.0"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -6963,30 +6963,30 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@thi.ng/vector-pools@npm:^3.2.108, @thi.ng/vector-pools@workspace:^, @thi.ng/vector-pools@workspace:packages/vector-pools":
+"@thi.ng/vector-pools@npm:^3.2.109, @thi.ng/vector-pools@workspace:^, @thi.ng/vector-pools@workspace:packages/vector-pools":
   version: 0.0.0-use.local
   resolution: "@thi.ng/vector-pools@workspace:packages/vector-pools"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
-    "@thi.ng/binary": "npm:^3.6.17"
+    "@thi.ng/binary": "npm:^3.7.0"
     "@thi.ng/checks": "npm:^3.11.1"
     "@thi.ng/errors": "npm:^2.6.17"
     "@thi.ng/logger": "npm:^3.3.11"
-    "@thi.ng/malloc": "npm:^6.1.151"
+    "@thi.ng/malloc": "npm:^6.1.152"
     "@thi.ng/transducers": "npm:^9.7.0"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
   languageName: unknown
   linkType: soft
 
-"@thi.ng/vectors@npm:^8.7.0, @thi.ng/vectors@workspace:^, @thi.ng/vectors@workspace:packages/vectors":
+"@thi.ng/vectors@npm:^8.7.1, @thi.ng/vectors@workspace:^, @thi.ng/vectors@workspace:packages/vectors":
   version: 0.0.0-use.local
   resolution: "@thi.ng/vectors@workspace:packages/vectors"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
-    "@thi.ng/binary": "npm:^3.6.17"
+    "@thi.ng/binary": "npm:^3.7.0"
     "@thi.ng/checks": "npm:^3.11.1"
     "@thi.ng/errors": "npm:^2.6.17"
     "@thi.ng/math": "npm:^5.15.17"
@@ -7011,28 +7011,28 @@ __metadata:
     "@thi.ng/object-utils": "npm:^1.3.21"
     "@thi.ng/strings": "npm:^3.12.10"
     "@thi.ng/transducers": "npm:^9.7.0"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
   languageName: unknown
   linkType: soft
 
-"@thi.ng/wasm-api-bindgen@npm:^1.2.84, @thi.ng/wasm-api-bindgen@workspace:^, @thi.ng/wasm-api-bindgen@workspace:packages/wasm-api-bindgen":
+"@thi.ng/wasm-api-bindgen@npm:^1.2.84, @thi.ng/wasm-api-bindgen@npm:^1.2.85, @thi.ng/wasm-api-bindgen@workspace:^, @thi.ng/wasm-api-bindgen@workspace:packages/wasm-api-bindgen":
   version: 0.0.0-use.local
   resolution: "@thi.ng/wasm-api-bindgen@workspace:packages/wasm-api-bindgen"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/args": "npm:^3.2.27"
     "@thi.ng/arrays": "npm:^2.14.26"
-    "@thi.ng/binary": "npm:^3.6.17"
+    "@thi.ng/binary": "npm:^3.7.0"
     "@thi.ng/checks": "npm:^3.11.1"
     "@thi.ng/compare": "npm:^2.5.16"
     "@thi.ng/defmulti": "npm:^3.0.105"
     "@thi.ng/errors": "npm:^2.6.17"
     "@thi.ng/file-io": "npm:^2.3.3"
     "@thi.ng/logger": "npm:^3.3.11"
-    "@thi.ng/paths": "npm:^5.2.48"
+    "@thi.ng/paths": "npm:^5.2.49"
     "@thi.ng/strings": "npm:^3.12.10"
     "@thi.ng/wasm-api": "npm:^2.5.2"
     "@types/node": "npm:^26.6.5"
@@ -7048,9 +7048,9 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@thi.ng/wasm-api-canvas@workspace:packages/wasm-api-canvas"
   dependencies:
-    "@thi.ng/binary": "npm:^3.6.17"
+    "@thi.ng/binary": "npm:^3.7.0"
     "@thi.ng/wasm-api": "npm:^2.5.2"
-    "@thi.ng/wasm-api-bindgen": "npm:^1.2.84"
+    "@thi.ng/wasm-api-bindgen": "npm:^1.2.85"
     "@thi.ng/wasm-api-dom": "npm:^2.0.39"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
@@ -7094,9 +7094,9 @@ __metadata:
     "@thi.ng/api": "npm:^8.12.28"
     "@thi.ng/errors": "npm:^2.6.17"
     "@thi.ng/wasm-api": "npm:^2.5.2"
-    "@thi.ng/wasm-api-bindgen": "npm:^1.2.84"
+    "@thi.ng/wasm-api-bindgen": "npm:^1.2.85"
     "@thi.ng/wasm-api-dom": "npm:^2.0.39"
-    "@thi.ng/webgl": "npm:^6.10.1"
+    "@thi.ng/webgl": "npm:^6.10.2"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -7125,11 +7125,11 @@ __metadata:
   resolution: "@thi.ng/webgl-msdf@workspace:packages/webgl-msdf"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
-    "@thi.ng/shader-ast": "npm:^1.1.58"
+    "@thi.ng/shader-ast": "npm:^1.1.59"
     "@thi.ng/transducers": "npm:^9.7.0"
-    "@thi.ng/vector-pools": "npm:^3.2.108"
-    "@thi.ng/vectors": "npm:^8.7.0"
-    "@thi.ng/webgl": "npm:^6.10.1"
+    "@thi.ng/vector-pools": "npm:^3.2.109"
+    "@thi.ng/vectors": "npm:^8.7.1"
+    "@thi.ng/webgl": "npm:^6.10.2"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
@@ -7141,16 +7141,16 @@ __metadata:
   resolution: "@thi.ng/webgl-shadertoy@workspace:packages/webgl-shadertoy"
   dependencies:
     "@thi.ng/api": "npm:^8.12.28"
-    "@thi.ng/shader-ast": "npm:^1.1.58"
-    "@thi.ng/shader-ast-glsl": "npm:^1.0.77"
-    "@thi.ng/webgl": "npm:^6.10.1"
+    "@thi.ng/shader-ast": "npm:^1.1.59"
+    "@thi.ng/shader-ast-glsl": "npm:^1.0.78"
+    "@thi.ng/webgl": "npm:^6.10.2"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"
   languageName: unknown
   linkType: soft
 
-"@thi.ng/webgl@npm:^6.10.1, @thi.ng/webgl@workspace:^, @thi.ng/webgl@workspace:packages/webgl":
+"@thi.ng/webgl@npm:^6.10.2, @thi.ng/webgl@workspace:^, @thi.ng/webgl@workspace:packages/webgl":
   version: 0.0.0-use.local
   resolution: "@thi.ng/webgl@workspace:packages/webgl"
   dependencies:
@@ -7160,16 +7160,16 @@ __metadata:
     "@thi.ng/equiv": "npm:^2.1.117"
     "@thi.ng/errors": "npm:^2.6.17"
     "@thi.ng/logger": "npm:^3.3.11"
-    "@thi.ng/matrices": "npm:^3.0.54"
+    "@thi.ng/matrices": "npm:^3.0.55"
     "@thi.ng/memoize": "npm:^4.0.52"
     "@thi.ng/object-utils": "npm:^1.3.21"
-    "@thi.ng/pixel": "npm:^7.5.38"
-    "@thi.ng/shader-ast": "npm:^1.1.58"
-    "@thi.ng/shader-ast-glsl": "npm:^1.0.77"
-    "@thi.ng/shader-ast-stdlib": "npm:^1.1.1"
+    "@thi.ng/pixel": "npm:^7.6.0"
+    "@thi.ng/shader-ast": "npm:^1.1.59"
+    "@thi.ng/shader-ast-glsl": "npm:^1.0.78"
+    "@thi.ng/shader-ast-stdlib": "npm:^1.1.2"
     "@thi.ng/transducers": "npm:^9.7.0"
-    "@thi.ng/vector-pools": "npm:^3.2.108"
-    "@thi.ng/vectors": "npm:^8.7.0"
+    "@thi.ng/vector-pools": "npm:^3.2.109"
+    "@thi.ng/vectors": "npm:^8.7.1"
     esbuild: "npm:^0.28.2"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.3"

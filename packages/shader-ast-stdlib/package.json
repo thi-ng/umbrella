@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/shader-ast-stdlib",
-	"version": "1.1.1",
+	"version": "1.1.2",
 	"description": "Function collection for modular GPGPU / shader programming with @thi.ng/shader-ast",
 	"type": "module",
 	"module": "./index.js",
@@ -44,7 +44,7 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.28",
-		"@thi.ng/shader-ast": "^1.1.58"
+		"@thi.ng/shader-ast": "^1.1.59"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

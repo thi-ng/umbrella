@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/pixel-io-netpbm",
-	"version": "2.1.205",
+	"version": "2.1.206",
 	"description": "Multi-format NetPBM reader & writer support for @thi.ng/pixel",
 	"type": "module",
 	"module": "./index.js",
@@ -42,7 +42,7 @@
 	"dependencies": {
 		"@thi.ng/api": "^8.12.28",
 		"@thi.ng/errors": "^2.6.17",
-		"@thi.ng/pixel": "^7.5.38"
+		"@thi.ng/pixel": "^7.6.0"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

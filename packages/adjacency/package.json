@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/adjacency",
-	"version": "3.0.92",
+	"version": "3.0.93",
 	"description": "Sparse & bitwise adjacency matrices, lists and selected traversal algorithms for directed & undirected graphs",
 	"type": "module",
 	"module": "./index.js",
@@ -45,14 +45,14 @@
 	"dependencies": {
 		"@thi.ng/api": "^8.12.28",
 		"@thi.ng/arrays": "^2.14.26",
-		"@thi.ng/bitfield": "^2.4.44",
+		"@thi.ng/bitfield": "^2.4.45",
 		"@thi.ng/dcons": "^3.2.203",
 		"@thi.ng/disjoint-set": "^1.1.54",
 		"@thi.ng/errors": "^2.6.17",
 		"@thi.ng/sparse": "^1.1.50"
 	},
 	"devDependencies": {
-		"@thi.ng/vectors": "^8.7.0",
+		"@thi.ng/vectors": "^8.7.1",
 		"esbuild": "^0.28.2",
 		"typedoc": "^0.28.20",
 		"typescript": "^6.0.3"

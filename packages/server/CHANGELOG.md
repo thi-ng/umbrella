@@ -1,6 +1,6 @@
 # Change Log
 
-- **Last updated**: 2026-08-25T17:11:45Z
+- **Last updated**: 2026-12-07T12:14:16Z
 - **Generator**: [thi.ng/monopub](https://thi.ng/monopub)
 
 All notable changes to this project will be documented in this file.
@@ -10,6 +10,12 @@ See [Conventional Commits](https://conventionalcommits.org/) for commit guidelin
 
 **Note:** Unlisted _patch_ versions only involve non-code or otherwise excluded changes
 and/or version bumps of transitive dependencies.
+
+## [0.13.0](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/server@0.13.0/packages/server) (2026-12-07)
+
+#### 🚀 Features
+
+- update ServerOpts, add support for custom response impls ([8e4252f](https://codeberg.org/thi.ng/umbrella/commit/8e4252f))
 
 ### [0.12.22](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/server@0.12.22/packages/server) (2026-01-23)
 

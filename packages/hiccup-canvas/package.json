@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/hiccup-canvas",
-	"version": "3.2.31",
+	"version": "3.2.32",
 	"description": "Hiccup shape tree renderer for vanilla Canvas 2D contexts",
 	"type": "module",
 	"module": "./index.js",
@@ -43,11 +43,11 @@
 		"@thi.ng/api": "^8.12.28",
 		"@thi.ng/canvas": "^1.1.20",
 		"@thi.ng/checks": "^3.11.1",
-		"@thi.ng/color": "^5.8.33",
-		"@thi.ng/geom-arc": "^2.1.228",
+		"@thi.ng/color": "^5.8.34",
+		"@thi.ng/geom-arc": "^2.1.229",
 		"@thi.ng/math": "^5.15.17",
-		"@thi.ng/pixel": "^7.5.38",
-		"@thi.ng/vectors": "^8.7.0"
+		"@thi.ng/pixel": "^7.6.0",
+		"@thi.ng/vectors": "^8.7.1"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

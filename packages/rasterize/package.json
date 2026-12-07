@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/rasterize",
-	"version": "1.0.200",
+	"version": "1.0.201",
 	"description": "Headless 2D shape drawing, filling & rasterization for arbitrary targets/purposes (no canvas required)",
 	"type": "module",
 	"module": "./index.js",
@@ -43,7 +43,7 @@
 		"@thi.ng/api": "^8.12.28",
 		"@thi.ng/checks": "^3.11.1",
 		"@thi.ng/equiv": "^2.1.117",
-		"@thi.ng/grid-iterators": "^4.0.172",
+		"@thi.ng/grid-iterators": "^4.0.173",
 		"@thi.ng/porter-duff": "^2.1.140",
 		"@thi.ng/random": "^4.1.54",
 		"@thi.ng/transducers": "^9.7.0"

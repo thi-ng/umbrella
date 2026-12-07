@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/color",
-	"version": "5.8.33",
+	"version": "5.8.34",
 	"description": "Array-based color types, CSS parsing, conversions, transformations, declarative theme generation, gradients, presets",
 	"type": "module",
 	"module": "./index.js",
@@ -46,7 +46,7 @@
 	"dependencies": {
 		"@thi.ng/api": "^8.12.28",
 		"@thi.ng/arrays": "^2.14.26",
-		"@thi.ng/binary": "^3.6.17",
+		"@thi.ng/binary": "^3.7.0",
 		"@thi.ng/checks": "^3.11.1",
 		"@thi.ng/compare": "^2.5.16",
 		"@thi.ng/compose": "^3.0.65",
@@ -56,7 +56,7 @@
 		"@thi.ng/random": "^4.1.54",
 		"@thi.ng/strings": "^3.12.10",
 		"@thi.ng/transducers": "^9.7.0",
-		"@thi.ng/vectors": "^8.7.0"
+		"@thi.ng/vectors": "^8.7.1"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/geom-clip-poly",
-	"version": "2.1.227",
+	"version": "2.1.228",
 	"description": "2D polygon clipping / offsetting (Sutherland-Hodgeman, Grainer-Hormann)",
 	"type": "module",
 	"module": "./index.js",
@@ -40,10 +40,10 @@
 		"tool:tangle": "../../node_modules/.bin/tangle src/**/*.ts"
 	},
 	"dependencies": {
-		"@thi.ng/geom-isec": "^4.0.95",
-		"@thi.ng/geom-poly-utils": "^3.1.32",
+		"@thi.ng/geom-isec": "^4.0.96",
+		"@thi.ng/geom-poly-utils": "^3.1.33",
 		"@thi.ng/math": "^5.15.17",
-		"@thi.ng/vectors": "^8.7.0"
+		"@thi.ng/vectors": "^8.7.1"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",
