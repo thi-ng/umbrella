@@ -74,6 +74,7 @@
 		"float",
 		"format",
 		"grayscale",
+		"hdr",
 		"image",
 		"interpolation",
 		"palette",
@@ -81,6 +82,7 @@
 		"resize",
 		"rgb565",
 		"sample",
+		"tonemap",
 		"typedarray",
 		"typescript"
 	],
