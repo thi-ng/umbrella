@@ -52,11 +52,11 @@
 		"@thi.ng/pixel": "^7.6.0",
 		"@thi.ng/pixel-dither": "^1.1.207",
 		"@thi.ng/prefixes": "^2.3.78",
-		"sharp": "^0.35.5"
+		"sharp": "^0.35.6"
 	},
 	"devDependencies": {
 		"@thi.ng/vectors": "^8.7.1",
-		"@types/node": "^26.6.5",
+		"@types/node": "^26.6.11",
 		"esbuild": "^0.28.2",
 		"typedoc": "^0.28.20",
 		"typescript": "^6.0.3"
