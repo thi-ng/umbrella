@@ -135,6 +135,9 @@
 		"./format/float-format": {
 			"default": "./format/float-format.js"
 		},
+		"./format/float-gray-aces": {
+			"default": "./format/float-gray-aces.js"
+		},
 		"./format/float-gray-alpha": {
 			"default": "./format/float-gray-alpha.js"
 		},
