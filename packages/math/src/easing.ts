@@ -37,14 +37,18 @@ export const easeIn5 = defEaseInExp(5);
 export const easeOut5 = defEaseOutExp(5);
 export const easeInOut5 = defEaseInOutExp(5);
 
-export const easeInBack: FnN = (t) => 2.70158 * t ** 3 - 1.70158 * t ** 2;
+export const easeInBack: FnN = (t) =>
+	t === 1 ? 1 : 2.70158 * t ** 3 - 1.70158 * t ** 2;
 export const easeOutBack: FnN = (t) =>
-	2.70158 * (t - 1) ** 3 + 1 + 1.70158 * (t - 1) ** 2;
+	t === 0 ? 0 : 2.70158 * (t - 1) ** 3 + 1 + 1.70158 * (t - 1) ** 2;
 export const easeInOutBack: FnN = (t) =>
-	t < 0.5
-		? ((2 * t) ** 2 * ((2.5949095 + 1) * 2 * t - 2.5949095)) / 2
-		: ((2 * t - 2) ** 2 * ((2.5949095 + 1) * (t * 2 - 2) + 2.5949095) + 2) /
-			2;
+	t === 0
+		? 0
+		: t < 0.5
+			? ((2 * t) ** 2 * ((2.5949095 + 1) * 2 * t - 2.5949095)) / 2
+			: ((2 * t - 2) ** 2 * ((2.5949095 + 1) * (t * 2 - 2) + 2.5949095) +
+					2) /
+				2;
 
 export const easeInBounce: FnN = (t) => 1 - easeOutBounce(1 - t);
 export const easeOutBounce: FnN = (t) =>
@@ -94,7 +98,7 @@ export const easeInOutElastic: FnN = (t) =>
 export const easeInExp2: FnN = (t) => (t <= 0 ? 0 : 2 ** (10 * t - 10));
 export const easeOutExp2: FnN = (t) => (t >= 1 ? 1 : 1 - 2 ** (-10 * t));
 export const easeInOutExp2: FnN = (t) =>
-	t < 0
+	t <= 0
 		? 0
 		: t >= 1
 			? 1
@@ -102,6 +106,6 @@ export const easeInOutExp2: FnN = (t) =>
 				? 2 ** (20 * t - 10) / 2
 				: (2 - 2 ** (-20 * t + 10)) / 2;
 
-export const easeInSine: FnN = (t) => 1 - cos(t * HALF_PI);
+export const easeInSine: FnN = (t) => (t === 1 ? 1 : 1 - cos(t * HALF_PI));
 export const easeOutSine: FnN = (t) => sin(t * HALF_PI);
-export const easeInOutSine: FnN = (t) => -(cos(PI * t) - 1) / 2;
+export const easeInOutSine: FnN = (t) => (1 - cos(PI * t)) / 2;
