@@ -23,6 +23,7 @@ export * from "./format/rgb888.js";
 
 export * from "./format/float-format.js";
 export * from "./format/float-gray.js";
+export * from "./format/float-gray-aces.js";
 export * from "./format/float-gray-alpha.js";
 export * from "./format/float-gray-range.js";
 export * from "./format/float-gray-reinhard.js";

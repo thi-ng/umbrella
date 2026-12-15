@@ -115,18 +115,22 @@ functions](https://docs.thi.ng/umbrella/pixel/functions/defIndexed.html).
 Strided floating point format presets for use with
 [`floatBuffer()`](https://docs.thi.ng/umbrella/pixel/functions/floatBuffer-1.html).
 New formats can be defined via
-[`defFloatFormat()`](https://docs.thi.ng/umbrella/pixel/functions/defFloatFormat.html).
+[`defFloatFormat()`](https://docs.thi.ng/umbrella/pixel/functions/defFloatFormat.html)
+and
+[`defFloatGrayTonemap()`](https://docs.thi.ng/umbrella/pixel/functions/defFloatGrayTonemap.html).
 
-| Format ID             | Channel count | Description                          |
-|-----------------------|---------------|--------------------------------------|
-| `FLOAT_GRAY`          | 1             | Single channel / grayscale           |
-| `FLOAT_GRAY_ALPHA`    | 2             | Grayscale and alpha channel          |
-| `FLOAT_GRAY_RANGE`    | 1             | Grayscale (user defined value range) |
-| `FLOAT_GRAY_REINHARD` | 1             | Grayscale (Reimhard tonemapped)      |
-| `FLOAT_HSVA`          | 4             | Hue, Saturation, Value, Alpha        |
-| `FLOAT_NORMAL`        | 3             | Normal map (signed values)           |
-| `FLOAT_RGB`           | 3             | Red, Green, Blue                     |
-| `FLOAT_RGBA`          | 4             | Red, Green, Blue, Alpha              |
+| Format ID                    | Channel count | Description                                            |
+|------------------------------|---------------|--------------------------------------------------------|
+| `FLOAT_GRAY`                 | 1             | Single channel / grayscale                             |
+| `FLOAT_GRAY_ACES`            | 2             | Grayscale (ACES tonemapping)                           |
+| `FLOAT_GRAY_ALPHA`           | 2             | Grayscale and alpha channel                            |
+| `FLOAT_GRAY_RANGE`           | 1             | Grayscale (user defined value range)                   |
+| `FLOAT_GRAY_REINHARD`        | 1             | Grayscale (Basic Reinhard tonemapping)                 |
+| `FLOAT_GRAY_REINHARD_CUSTOM` | 1             | Grayscale (Reinhard tonemapping w/ custom white point) |
+| `FLOAT_HSVA`                 | 4             | Hue, Saturation, Value, Alpha                          |
+| `FLOAT_NORMAL`               | 3             | Normal map (signed values)                             |
+| `FLOAT_RGB`                  | 3             | Red, Green, Blue                                       |
+| `FLOAT_RGBA`                 | 4             | Red, Green, Blue, Alpha                                |
 
 - All color channels are unclamped (but can be clamped via `buf.clamp()` to the
   format's configured value range). For conversion to packed int formats, all
@@ -227,7 +231,7 @@ For Node.js REPL:
 const pix = await import("@thi.ng/pixel");
 ```
 
-Package sizes (brotli'd, pre-treeshake): ESM: 7.62 KB
+Package sizes (brotli'd, pre-treeshake): ESM: 7.82 KB
 
 ## Dependencies
 
