@@ -37,6 +37,6 @@ export function* iterate<T>(
 ): IterableIterator<T> {
 	for (let i = 1; i <= num; i++) {
 		yield seed;
-		seed = fn(seed, i);
+		if (i < num) seed = fn(seed, i);
 	}
 }
