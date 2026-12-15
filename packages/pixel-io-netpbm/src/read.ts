@@ -43,6 +43,16 @@ const __readComments = (src: Uint8Array, acc: string[], i: number) => {
 	return i;
 };
 
+/** @internal */
+const __validateSize = (src: Uint8Array, i: number, size: number) => {
+	assert(i >= 0 && i < src.length, `invalid read offset`);
+	assert(size <= src.length - i, `invalid dimensions`);
+};
+
+/** @internal */
+const __validateMaxValue = (max: number, limit = 0x100) =>
+	assert(max > 0 && max < limit, `invalid max channel value`);
+
 /**
  * Parses header information from given NetPBM file byte buffer.
  *
@@ -127,6 +137,7 @@ export const readPBM = (
 	width: number,
 	height: number
 ) => {
+	__validateSize(src, i, (width * height) / 8);
 	const buf = intBuffer(width, height, GRAY8);
 	const data = buf.data;
 	const w1 = width - 1;
@@ -162,6 +173,8 @@ export const readPGM8 = (
 	height: number,
 	max = 0xff
 ) => {
+	__validateSize(src, i, width * height);
+	__validateMaxValue(max);
 	const buf = intBuffer(width, height, GRAY8);
 	const data = buf.data;
 	if (max === 0xff) {
@@ -198,6 +211,8 @@ export const readPGM16 = (
 	height: number,
 	max = 0xffff
 ) => {
+	__validateSize(src, i, width * height * 2);
+	__validateMaxValue(max, 0x10000);
 	const buf = intBuffer(width, height, GRAY16);
 	const data = buf.data;
 	max = 0xffff / max;
@@ -230,9 +245,10 @@ export const readPPM = (
 	height: number,
 	max = 0xff
 ) => {
+	__validateSize(src, i, width * height * 3);
+	__validateMaxValue(max);
 	const buf = intBuffer(width, height, RGB888);
 	const data = buf.data;
-	assert(max <= 0xff, `unsupported max value: ${max}`);
 	if (max === 0xff) {
 		for (let j = 0, n = data.length; j < n; i += 3, j++) {
 			data[j] = (src[i] << 16) | (src[i + 1] << 8) | src[i + 2];
