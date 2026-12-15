@@ -27,8 +27,22 @@ import {
 
 const DECODER = new TextDecoder();
 
+/**
+ * Max. supported image size (longest side)
+ */
+export const MAX_DIM = 0x8000;
+
+/**
+ * Attempts to parse TIFF image from given byte array. Uses `ifd` if given
+ * (obtained via {@linl readIFDs}) or uses first IFD found (presumably the main
+ * image) in the document.
+ *
+ * @param buf
+ * @param ifd
+ */
 export const readTIFF = async (buf: Uint8Array, ifd?: IFD) => {
 	ifd = ifd || readIFDs(buf, { all: false })[0];
+	if (!ifd) illegalArgs("missing IFD");
 	const compression = <number>ifd[Tag.Compression]?.[0] ?? 1;
 	const photoMode = <number>ifd[Tag.PhotometricInterpretation]?.[0] ?? 1;
 	const planarConf = <number>ifd[Tag.PlanarConfiguration]?.[0] ?? 1;
@@ -39,6 +53,9 @@ export const readTIFF = async (buf: Uint8Array, ifd?: IFD) => {
 	if (![Compression.Uncompressed, Compression.Deflate].includes(compression))
 		unsupportedFeature(`compression mode ${compression}`);
 	const { width, height, spp, bpp } = __imageMeta(ifd);
+	__validateDim(width, height);
+	__validateBPP(bpp);
+	__validateSPP(spp);
 	const pixels: UIntArray = typedArray(
 		bpp === 16 ? "u16" : "u8",
 		width * height * spp
@@ -138,6 +155,27 @@ export const intBufferFromTIFF = ({
 		}
 		default:
 			unsupportedFeature(`samples per pixel: ${spp}`);
+	}
+};
+
+/** @internal */
+const __validateDim = (width: number, height: number, type = "image") => {
+	if (!(width > 0 && width <= MAX_DIM && height > 0 && height <= MAX_DIM)) {
+		illegalArgs(`${type} dimensions (max. ${MAX_DIM})`);
+	}
+};
+
+/** @internal */
+const __validateBPP = (bpp: number) => {
+	if (!(bpp === 8 || bpp === 16)) {
+		unsupportedFeature(`incompatible BPP (${bpp})`);
+	}
+};
+
+/** @internal */
+const __validateSPP = (spp: number) => {
+	if (!(spp > 0 && spp <= 4)) {
+		illegalArgs(`incompatible SPP (${spp})`);
 	}
 };
 
@@ -312,6 +350,13 @@ const __readTiles = async (pixels: UIntArray, buf: Uint8Array, ifd: IFD) => {
 	const photoMode = <number>ifd[Tag.PhotometricInterpretation]?.[0] ?? 1;
 	const tileW = <number>ifd[Tag.TileWidth][0];
 	const tileH = <number>ifd[Tag.TileLength][0];
+	// tiles are allowed to be larger than image dim
+	// but we enforce MAX_DIM here too
+	__validateDim(tileW, tileH, "tile");
+	// see TIFF 6.0 spec, section 15, p. 67
+	if (tileW & 15 || tileH & 15) {
+		illegalArgs("tile size must be a multiple of 16");
+	}
 	const offsets = <NumericArray>(
 		(ifd[Tag.TileOffsets] ?? ifd[Tag.StripOffsets])
 	);
@@ -485,6 +530,7 @@ const __horizontalDifferencing = (
 	for (let i = 0, n = data.length; i < n; i += width) {
 		for (let j = spp; j < width; j += spp) {
 			const ij = i + j;
+			if (ij >= n) break;
 			for (let k = 0; k < spp; k++) {
 				data[ij + k] = (data[ij + k] + data[ij - (spp - k)]) & mask;
 			}
