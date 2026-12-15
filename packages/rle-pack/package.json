@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/rle-pack",
-	"version": "3.2.15",
+	"version": "3.2.16",
 	"description": "Binary run-length encoding packer w/ flexible repeat bit widths and a naive RLE encoder/decoder for arrays of arbitrary typed values",
 	"type": "module",
 	"module": "./index.js",
@@ -41,8 +41,8 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.28",
-		"@thi.ng/bitstream": "^2.4.55",
-		"@thi.ng/errors": "^2.6.17"
+		"@thi.ng/bitstream": "^2.4.56",
+		"@thi.ng/errors": "^2.6.18"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

@@ -1,6 +1,6 @@
 # Change Log
 
-- **Last updated**: 2026-12-07T12:14:16Z
+- **Last updated**: 2026-12-15T17:25:46Z
 - **Generator**: [thi.ng/monopub](https://thi.ng/monopub)
 
 All notable changes to this project will be documented in this file.
@@ -10,6 +10,15 @@ See [Conventional Commits](https://conventionalcommits.org/) for commit guidelin
 
 **Note:** Unlisted _patch_ versions only involve non-code or otherwise excluded changes
 and/or version bumps of transitive dependencies.
+
+## [7.7.0](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/pixel@7.7.0/packages/pixel) (2026-12-15)
+
+#### 🚀 Features
+
+- add HDR float formats ([85b1814](https://codeberg.org/thi.ng/umbrella/commit/85b1814))
+  - add `FLOAT_GRAY_ACES`
+  - add `FLOAT_GRAY_REINHARD_CUSTOM`
+  - update pkg exports
 
 ## [7.6.0](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/pixel@7.6.0/packages/pixel) (2026-12-07)
 

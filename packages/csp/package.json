@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/csp",
-	"version": "3.3.32",
+	"version": "3.3.33",
 	"description": "Primitives & operators for Communicating Sequential Processes based on async/await and async iterables",
 	"type": "module",
 	"module": "./index.js",
@@ -45,10 +45,10 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.28",
-		"@thi.ng/arrays": "^2.14.26",
-		"@thi.ng/buffers": "^1.0.47",
-		"@thi.ng/checks": "^3.11.1",
-		"@thi.ng/errors": "^2.6.17"
+		"@thi.ng/arrays": "^2.14.27",
+		"@thi.ng/buffers": "^1.0.48",
+		"@thi.ng/checks": "^3.11.2",
+		"@thi.ng/errors": "^2.6.18"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

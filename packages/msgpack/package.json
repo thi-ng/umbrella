@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/msgpack",
-	"version": "1.0.59",
+	"version": "1.0.60",
 	"description": "Small & fast msgpack serialization & deserialization",
 	"type": "module",
 	"module": "./index.js",
@@ -40,9 +40,9 @@
 		"tool:tangle": "../../node_modules/.bin/tangle src/**/*.ts"
 	},
 	"dependencies": {
-		"@thi.ng/checks": "^3.11.1",
-		"@thi.ng/errors": "^2.6.17",
-		"@thi.ng/strings": "^3.12.10"
+		"@thi.ng/checks": "^3.11.2",
+		"@thi.ng/errors": "^2.6.18",
+		"@thi.ng/strings": "^3.12.11"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

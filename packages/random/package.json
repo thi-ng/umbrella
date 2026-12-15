@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/random",
-	"version": "4.1.54",
+	"version": "4.1.55",
 	"description": "Pseudo-random number generators w/ unified API, distributions, weighted choices, ID generation",
 	"type": "module",
 	"module": "./index.js",
@@ -41,7 +41,7 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.28",
-		"@thi.ng/errors": "^2.6.17"
+		"@thi.ng/errors": "^2.6.18"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/hdom",
-	"version": "9.4.119",
+	"version": "9.4.120",
 	"description": "Lightweight vanilla ES6 UI component trees with customizable branch-local behaviors",
 	"type": "module",
 	"module": "./index.js",
@@ -44,16 +44,16 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.28",
-		"@thi.ng/checks": "^3.11.1",
+		"@thi.ng/checks": "^3.11.2",
 		"@thi.ng/diff": "^5.1.129",
 		"@thi.ng/equiv": "^2.1.117",
-		"@thi.ng/errors": "^2.6.17",
-		"@thi.ng/hiccup": "^5.4.14",
+		"@thi.ng/errors": "^2.6.18",
+		"@thi.ng/hiccup": "^5.4.15",
 		"@thi.ng/logger": "^3.3.11",
 		"@thi.ng/prefixes": "^2.3.78"
 	},
 	"devDependencies": {
-		"@thi.ng/atom": "^5.3.70",
+		"@thi.ng/atom": "^5.3.71",
 		"esbuild": "^0.28.2",
 		"typedoc": "^0.28.20",
 		"typescript": "^6.0.3"

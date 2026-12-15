@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/rstream",
-	"version": "9.5.15",
+	"version": "9.5.16",
 	"description": "Reactive streams & subscription primitives for constructing dataflow graphs / pipelines",
 	"type": "module",
 	"module": "./index.js",
@@ -45,13 +45,13 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.28",
-		"@thi.ng/arrays": "^2.14.26",
-		"@thi.ng/associative": "^7.1.48",
-		"@thi.ng/atom": "^5.3.70",
-		"@thi.ng/checks": "^3.11.1",
-		"@thi.ng/errors": "^2.6.17",
+		"@thi.ng/arrays": "^2.14.27",
+		"@thi.ng/associative": "^7.1.49",
+		"@thi.ng/atom": "^5.3.71",
+		"@thi.ng/checks": "^3.11.2",
+		"@thi.ng/errors": "^2.6.18",
 		"@thi.ng/logger": "^3.3.11",
-		"@thi.ng/transducers": "^9.7.0"
+		"@thi.ng/transducers": "^9.7.1"
 	},
 	"devDependencies": {
 		"@types/node": "^26.6.11",

@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/geom-hull",
-	"version": "2.1.224",
+	"version": "2.1.225",
 	"description": "Fast 2D convex hull (Graham Scan)",
 	"type": "module",
 	"module": "./index.js",
@@ -41,7 +41,7 @@
 	},
 	"dependencies": {
 		"@thi.ng/math": "^5.15.17",
-		"@thi.ng/vectors": "^8.7.1"
+		"@thi.ng/vectors": "^8.7.2"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

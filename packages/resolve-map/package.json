@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/resolve-map",
-	"version": "7.1.141",
+	"version": "7.1.142",
 	"description": "DAG resolution of vanilla objects & arrays with internally linked values",
 	"type": "module",
 	"module": "./index.js",
@@ -41,9 +41,9 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.28",
-		"@thi.ng/checks": "^3.11.1",
-		"@thi.ng/errors": "^2.6.17",
-		"@thi.ng/paths": "^5.2.48"
+		"@thi.ng/checks": "^3.11.2",
+		"@thi.ng/errors": "^2.6.18",
+		"@thi.ng/paths": "^5.2.50"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

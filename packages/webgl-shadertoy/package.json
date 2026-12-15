@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/webgl-shadertoy",
-	"version": "1.1.41",
+	"version": "1.1.42",
 	"description": "Basic WebGL scaffolding for running interactive fragment shaders via @thi.ng/shader-ast",
 	"type": "module",
 	"module": "./index.js",
@@ -41,9 +41,9 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.28",
-		"@thi.ng/shader-ast": "^1.1.59",
-		"@thi.ng/shader-ast-glsl": "^1.0.78",
-		"@thi.ng/webgl": "^6.10.2"
+		"@thi.ng/shader-ast": "^1.1.60",
+		"@thi.ng/shader-ast-glsl": "^1.0.79",
+		"@thi.ng/webgl": "^6.10.3"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

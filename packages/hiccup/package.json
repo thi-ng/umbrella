@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/hiccup",
-	"version": "5.4.14",
+	"version": "5.4.15",
 	"description": "HTML/SVG/XML serialization of nested data structures, iterables & closures",
 	"type": "module",
 	"module": "./index.js",
@@ -42,9 +42,9 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.28",
-		"@thi.ng/checks": "^3.11.1",
-		"@thi.ng/errors": "^2.6.17",
-		"@thi.ng/strings": "^3.12.10"
+		"@thi.ng/checks": "^3.11.2",
+		"@thi.ng/errors": "^2.6.18",
+		"@thi.ng/strings": "^3.12.11"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

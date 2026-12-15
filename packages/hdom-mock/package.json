@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/hdom-mock",
-	"version": "2.1.186",
+	"version": "2.1.187",
 	"description": "Mock base implementation for @thi.ng/hdom API",
 	"type": "module",
 	"module": "./index.js",
@@ -41,8 +41,8 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.28",
-		"@thi.ng/checks": "^3.11.1",
-		"@thi.ng/hdom": "^9.4.119"
+		"@thi.ng/checks": "^3.11.2",
+		"@thi.ng/hdom": "^9.4.120"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

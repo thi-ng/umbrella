@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/tensors",
-	"version": "0.12.1",
+	"version": "0.12.2",
 	"description": "0D/1D/2D/3D/4D tensors with extensible polymorphic operations and customizable storage",
 	"type": "module",
 	"module": "./index.js",
@@ -41,14 +41,14 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.28",
-		"@thi.ng/arrays": "^2.14.26",
-		"@thi.ng/checks": "^3.11.1",
+		"@thi.ng/arrays": "^2.14.27",
+		"@thi.ng/checks": "^3.11.2",
 		"@thi.ng/equiv": "^2.1.117",
-		"@thi.ng/errors": "^2.6.17",
+		"@thi.ng/errors": "^2.6.18",
 		"@thi.ng/math": "^5.15.17",
-		"@thi.ng/random": "^4.1.54",
-		"@thi.ng/strings": "^3.12.10",
-		"@thi.ng/vectors": "^8.7.1"
+		"@thi.ng/random": "^4.1.55",
+		"@thi.ng/strings": "^3.12.11",
+		"@thi.ng/vectors": "^8.7.2"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

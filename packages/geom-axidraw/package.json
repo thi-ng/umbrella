@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/geom-axidraw",
-	"version": "1.0.97",
+	"version": "1.0.98",
 	"description": "Conversion and preparation of thi.ng/geom shapes & shape groups to/from AxiDraw pen plotter draw commands",
 	"type": "module",
 	"module": "./index.js",
@@ -41,16 +41,16 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.28",
-		"@thi.ng/arrays": "^2.14.26",
-		"@thi.ng/axidraw": "^1.1.195",
+		"@thi.ng/arrays": "^2.14.27",
+		"@thi.ng/axidraw": "^1.1.196",
 		"@thi.ng/compare": "^2.5.16",
-		"@thi.ng/defmulti": "^3.0.105",
-		"@thi.ng/geom": "^8.3.39",
-		"@thi.ng/geom-accel": "^4.2.2",
-		"@thi.ng/geom-clip-line": "^2.3.186",
-		"@thi.ng/geom-isec": "^4.0.96",
-		"@thi.ng/transducers": "^9.7.0",
-		"@thi.ng/vectors": "^8.7.1"
+		"@thi.ng/defmulti": "^3.0.106",
+		"@thi.ng/geom": "^8.3.40",
+		"@thi.ng/geom-accel": "^4.2.3",
+		"@thi.ng/geom-clip-line": "^2.3.187",
+		"@thi.ng/geom-isec": "^4.0.97",
+		"@thi.ng/transducers": "^9.7.1",
+		"@thi.ng/vectors": "^8.7.2"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

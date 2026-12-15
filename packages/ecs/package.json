@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/ecs",
-	"version": "0.7.220",
+	"version": "0.7.221",
 	"description": "Entity Component System based around typed arrays & sparse sets",
 	"type": "module",
 	"module": "./index.js",
@@ -41,15 +41,15 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.28",
-		"@thi.ng/associative": "^7.1.48",
+		"@thi.ng/associative": "^7.1.49",
 		"@thi.ng/binary": "^3.7.0",
-		"@thi.ng/checks": "^3.11.1",
-		"@thi.ng/dcons": "^3.2.203",
-		"@thi.ng/errors": "^2.6.17",
-		"@thi.ng/idgen": "^2.2.102",
+		"@thi.ng/checks": "^3.11.2",
+		"@thi.ng/dcons": "^3.2.204",
+		"@thi.ng/errors": "^2.6.18",
+		"@thi.ng/idgen": "^2.2.103",
 		"@thi.ng/logger": "^3.3.11",
-		"@thi.ng/malloc": "^6.1.152",
-		"@thi.ng/transducers": "^9.7.0"
+		"@thi.ng/malloc": "^6.1.153",
+		"@thi.ng/transducers": "^9.7.1"
 	},
 	"devDependencies": {
 		"@thi.ng/equiv": "^2.1.117",

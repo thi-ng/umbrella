@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/validate",
-	"version": "0.4.5",
+	"version": "0.4.6",
 	"description": "Functional, composable, fully extensible, predicate-based value validation with customizable error messages",
 	"type": "module",
 	"module": "./index.js",
@@ -41,9 +41,9 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.28",
-		"@thi.ng/checks": "^3.11.1",
+		"@thi.ng/checks": "^3.11.2",
 		"@thi.ng/equiv": "^2.1.117",
-		"@thi.ng/errors": "^2.6.17"
+		"@thi.ng/errors": "^2.6.18"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/soa",
-	"version": "1.0.82",
+	"version": "1.0.83",
 	"description": "SOA & AOS memory mapped structured views with optional & extensible serialization",
 	"type": "module",
 	"module": "./index.js",
@@ -42,9 +42,9 @@
 	"dependencies": {
 		"@thi.ng/api": "^8.12.28",
 		"@thi.ng/binary": "^3.7.0",
-		"@thi.ng/errors": "^2.6.17",
-		"@thi.ng/transducers-binary": "^2.1.219",
-		"@thi.ng/vectors": "^8.7.1"
+		"@thi.ng/errors": "^2.6.18",
+		"@thi.ng/transducers-binary": "^2.1.220",
+		"@thi.ng/vectors": "^8.7.2"
 	},
 	"devDependencies": {
 		"@thi.ng/equiv": "^2.1.117",

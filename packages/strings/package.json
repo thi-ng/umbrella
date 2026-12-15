@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/strings",
-	"version": "3.12.10",
+	"version": "3.12.11",
 	"description": "Various string formatting & utility functions",
 	"type": "module",
 	"module": "./index.js",
@@ -41,7 +41,7 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.28",
-		"@thi.ng/errors": "^2.6.17",
+		"@thi.ng/errors": "^2.6.18",
 		"@thi.ng/hex": "^2.4.20",
 		"@thi.ng/memoize": "^4.0.52"
 	},

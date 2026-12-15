@@ -1,6 +1,6 @@
 # Change Log
 
-- **Last updated**: 2026-09-01T10:56:00Z
+- **Last updated**: 2026-12-15T17:25:46Z
 - **Generator**: [thi.ng/monopub](https://thi.ng/monopub)
 
 All notable changes to this project will be documented in this file.
@@ -10,6 +10,13 @@ See [Conventional Commits](https://conventionalcommits.org/) for commit guidelin
 
 **Note:** Unlisted _patch_ versions only involve non-code or otherwise excluded changes
 and/or version bumps of transitive dependencies.
+
+### [9.7.1](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/transducers@9.7.1/packages/transducers) (2026-12-15)
+
+#### 🩹 Bug fixes
+
+- fix off-by-one error in `iterate()` ([35d238d](https://codeberg.org/thi.ng/umbrella/commit/35d238d))
+  - remove extraneous final `fn` call
 
 ## [9.7.0](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/transducers@9.7.0/packages/transducers) (2026-09-01)
 

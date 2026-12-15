@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/validate-schema",
-	"version": "0.2.4",
+	"version": "0.2.5",
 	"description": "JSON schema validation layer for @thi.ng/validate",
 	"type": "module",
 	"module": "./index.js",
@@ -40,10 +40,10 @@
 		"tool:tangle": "../../node_modules/.bin/tangle src/**/*.ts"
 	},
 	"dependencies": {
-		"@thi.ng/checks": "^3.11.1",
-		"@thi.ng/errors": "^2.6.17",
-		"@thi.ng/paths": "^5.2.48",
-		"@thi.ng/validate": "^0.4.5"
+		"@thi.ng/checks": "^3.11.2",
+		"@thi.ng/errors": "^2.6.18",
+		"@thi.ng/paths": "^5.2.50",
+		"@thi.ng/validate": "^0.4.6"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",
