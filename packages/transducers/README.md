@@ -154,7 +154,7 @@ For Node.js REPL:
 const tx = await import("@thi.ng/transducers");
 ```
 
-Package sizes (brotli'd, pre-treeshake): ESM: 9.25 KB
+Package sizes (brotli'd, pre-treeshake): ESM: 9.29 KB
 
 ## Dependencies
 

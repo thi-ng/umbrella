@@ -81,7 +81,7 @@ For Node.js REPL:
 const pit = await import("@thi.ng/pixel-io-tiff");
 ```
 
-Package sizes (brotli'd, pre-treeshake): ESM: 2.56 KB
+Package sizes (brotli'd, pre-treeshake): ESM: 2.72 KB
 
 ## Dependencies
 
