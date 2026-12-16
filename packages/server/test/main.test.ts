@@ -134,10 +134,30 @@ test("server", async (done) => {
 	);
 	expect(await res.json()).toEqual({ status: "ok" });
 
+	res = await fetch("http://localhost:8080/static/./foo/bar.json");
+	expect(res.status).toBe(200);
+
 	res = await fetch("http://localhost:8080/static/../foo/bar.json");
 	expect(res.status).toBe(404);
 
-	res = await fetch("http://localhost:8080/static/foo/bar.json_");
+	res = await fetch("http://localhost:8080/static/foo/bar.json_/../bar.json");
+	expect(res.status).toBe(200);
+
+	res = await fetch("http://localhost:8080/static/%2e%2ffoo/bar.json");
+	expect(res.status).toBe(200);
+
+	res = await fetch("http://localhost:8080/static/%2e%2e%2ffoo/bar.json");
+	expect(res.status).toBe(403);
+
+	res = await fetch(
+		"http://localhost:8080/static/%2e%2e%2f%2e%2e%2ffoo/bar.json"
+	);
+	expect(res.status).toBe(403);
+
+	res = await fetch("http://localhost:8080/static/%2e%2e/foo/bar.json");
+	expect(res.status).toBe(404);
+
+	res = await fetch("http://localhost:8080/static/../%2e%2e%2ffoo/bar.json");
 	expect(res.status).toBe(404);
 
 	res = await fetch("http://localhost:8080/hello/x?[]=1");

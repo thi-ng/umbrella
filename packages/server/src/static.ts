@@ -99,6 +99,7 @@ export const staticFiles = <CTX extends RequestCtx = RequestCtx>({
 			get: {
 				fn: async (ctx) => {
 					const path = resolve(join(rootDir, ...ctx.match.rest!));
+					if (!path.startsWith(rootDir)) return ctx.res.forbidden();
 					const $headers = await __fileHeaders(
 						rootDir,
 						path,
