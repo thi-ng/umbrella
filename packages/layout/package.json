@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/layout",
-	"version": "4.1.22",
+	"version": "4.1.23",
 	"description": "Configurable nested 2D grid layout generators",
 	"type": "module",
 	"module": "./index.js",
@@ -40,9 +40,9 @@
 		"tool:tangle": "../../node_modules/.bin/tangle src/**/*.ts"
 	},
 	"dependencies": {
-		"@thi.ng/api": "^8.12.28",
-		"@thi.ng/arrays": "^2.14.27",
-		"@thi.ng/checks": "^3.11.2"
+		"@thi.ng/api": "^8.12.29",
+		"@thi.ng/arrays": "^2.14.28",
+		"@thi.ng/checks": "^3.11.3"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

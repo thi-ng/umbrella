@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/k-means",
-	"version": "2.0.51",
+	"version": "2.0.52",
 	"description": "k-means & k-medians with customizable distance functions and centroid initializations for n-D vectors",
 	"type": "module",
 	"module": "./index.js",
@@ -40,11 +40,11 @@
 		"tool:tangle": "../../node_modules/.bin/tangle src/**/*.ts"
 	},
 	"dependencies": {
-		"@thi.ng/api": "^8.12.28",
-		"@thi.ng/distance": "^3.0.53",
-		"@thi.ng/errors": "^2.6.18",
-		"@thi.ng/random": "^4.1.55",
-		"@thi.ng/vectors": "^8.7.2"
+		"@thi.ng/api": "^8.12.29",
+		"@thi.ng/distance": "^3.0.54",
+		"@thi.ng/errors": "^2.6.19",
+		"@thi.ng/random": "^4.1.56",
+		"@thi.ng/vectors": "^8.7.3"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

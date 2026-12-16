@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/text-format-image",
-	"version": "0.1.26",
+	"version": "0.1.27",
 	"description": "Bitmap image formatting for CLI/Terminal",
 	"type": "module",
 	"module": "./index.js",
@@ -40,7 +40,7 @@
 		"tool:tangle": "../../node_modules/.bin/tangle src/**/*.ts"
 	},
 	"dependencies": {
-		"@thi.ng/imago": "^1.6.21"
+		"@thi.ng/imago": "^1.6.22"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

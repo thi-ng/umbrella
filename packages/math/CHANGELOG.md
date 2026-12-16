@@ -1,6 +1,6 @@
 # Change Log
 
-- **Last updated**: 2026-08-25T17:11:45Z
+- **Last updated**: 2026-12-16T11:01:09Z
 - **Generator**: [thi.ng/monopub](https://thi.ng/monopub)
 
 All notable changes to this project will be documented in this file.
@@ -10,6 +10,21 @@ See [Conventional Commits](https://conventionalcommits.org/) for commit guidelin
 
 **Note:** Unlisted _patch_ versions only involve non-code or otherwise excluded changes
 and/or version bumps of transitive dependencies.
+
+### [5.15.18](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/math@5.15.18/packages/math) (2026-12-16)
+
+#### 🩹 Bug fixes
+
+- fix [#570](https://codeberg.org/thi.ng/umbrella/issues/570), update easing fns to clamp to [0,1] range ([9a1f0e1](https://codeberg.org/thi.ng/umbrella/commit/9a1f0e1))
+  - refactor all easing fns to pre-clamp `t` to [0,1] and only calc formula if needed
+  - enforces behavior endpoints are always 0 or 1 as per [#570](https://codeberg.org/thi.ng/umbrella/issues/570) submitted by @SwastikTripathi,
+    but uses more uniform approach and avoids extraneous calcs
+  - add endpoint tests
+  - add `tools/plots.ts` to produce ASCII plots of all easing fns
+
+#### ♻️ Refactoring
+
+- internal update clamp fns ([dcfcc93](https://codeberg.org/thi.ng/umbrella/commit/dcfcc93))
 
 ## [5.15.0](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/math@5.15.0/packages/math) (2025-12-25)
 

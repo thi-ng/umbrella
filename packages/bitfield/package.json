@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/bitfield",
-	"version": "2.4.46",
+	"version": "2.4.47",
 	"description": "1D / 2D bit field implementations",
 	"type": "module",
 	"module": "./index.js",
@@ -40,10 +40,10 @@
 		"tool:tangle": "../../node_modules/.bin/tangle src/**/*.ts"
 	},
 	"dependencies": {
-		"@thi.ng/api": "^8.12.28",
-		"@thi.ng/binary": "^3.7.0",
-		"@thi.ng/errors": "^2.6.18",
-		"@thi.ng/strings": "^3.12.11"
+		"@thi.ng/api": "^8.12.29",
+		"@thi.ng/binary": "^3.7.1",
+		"@thi.ng/errors": "^2.6.19",
+		"@thi.ng/strings": "^3.12.12"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

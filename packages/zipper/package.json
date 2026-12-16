@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/zipper",
-	"version": "2.1.182",
+	"version": "2.1.183",
 	"description": "Functional tree editing, manipulation & navigation",
 	"type": "module",
 	"module": "./index.js",
@@ -40,10 +40,10 @@
 		"tool:tangle": "../../node_modules/.bin/tangle src/**/*.ts"
 	},
 	"dependencies": {
-		"@thi.ng/api": "^8.12.28",
-		"@thi.ng/arrays": "^2.14.27",
-		"@thi.ng/checks": "^3.11.2",
-		"@thi.ng/errors": "^2.6.18"
+		"@thi.ng/api": "^8.12.29",
+		"@thi.ng/arrays": "^2.14.28",
+		"@thi.ng/checks": "^3.11.3",
+		"@thi.ng/errors": "^2.6.19"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

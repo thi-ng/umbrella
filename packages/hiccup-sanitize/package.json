@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/hiccup-sanitize",
-	"version": "0.1.4",
+	"version": "0.1.5",
 	"description": "Helper package to remove user defined attributes and elements from a @thi.ng/hiccup tree",
 	"type": "module",
 	"module": "./index.js",
@@ -40,9 +40,9 @@
 		"tool:tangle": "../../node_modules/.bin/tangle src/**/*.ts"
 	},
 	"dependencies": {
-		"@thi.ng/api": "^8.12.28",
-		"@thi.ng/checks": "^3.11.2",
-		"@thi.ng/zipper": "^2.1.182"
+		"@thi.ng/api": "^8.12.29",
+		"@thi.ng/checks": "^3.11.3",
+		"@thi.ng/zipper": "^2.1.183"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/wasm-api-schedule",
-	"version": "1.0.86",
+	"version": "1.0.87",
 	"description": "Delayed & scheduled function execution (via setTimeout() etc.) for hybrid WASM apps",
 	"type": "module",
 	"module": "./index.js",
@@ -41,11 +41,11 @@
 		"tool:tangle": "../../node_modules/.bin/tangle src/**/*.ts"
 	},
 	"dependencies": {
-		"@thi.ng/api": "^8.12.28",
-		"@thi.ng/wasm-api": "^2.5.3"
+		"@thi.ng/api": "^8.12.29",
+		"@thi.ng/wasm-api": "^2.5.4"
 	},
 	"devDependencies": {
-		"@thi.ng/wasm-api-bindgen": "^1.2.86",
+		"@thi.ng/wasm-api-bindgen": "^1.2.87",
 		"esbuild": "^0.28.2",
 		"typedoc": "^0.28.20",
 		"typescript": "^6.0.3"

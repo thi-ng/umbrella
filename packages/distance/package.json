@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/distance",
-	"version": "3.0.53",
+	"version": "3.0.54",
 	"description": "N-dimensional distance metrics & K-nearest neighborhoods for point queries",
 	"type": "module",
 	"module": "./index.js",
@@ -40,12 +40,12 @@
 		"tool:tangle": "../../node_modules/.bin/tangle src/**/*.ts"
 	},
 	"dependencies": {
-		"@thi.ng/api": "^8.12.28",
-		"@thi.ng/checks": "^3.11.2",
-		"@thi.ng/errors": "^2.6.18",
-		"@thi.ng/heaps": "^2.1.137",
-		"@thi.ng/math": "^5.15.17",
-		"@thi.ng/vectors": "^8.7.2"
+		"@thi.ng/api": "^8.12.29",
+		"@thi.ng/checks": "^3.11.3",
+		"@thi.ng/errors": "^2.6.19",
+		"@thi.ng/heaps": "^2.1.138",
+		"@thi.ng/math": "^5.15.18",
+		"@thi.ng/vectors": "^8.7.3"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

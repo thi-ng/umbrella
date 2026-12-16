@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/strings",
-	"version": "3.12.11",
+	"version": "3.12.12",
 	"description": "Various string formatting & utility functions",
 	"type": "module",
 	"module": "./index.js",
@@ -40,10 +40,10 @@
 		"tool:tangle": "../../node_modules/.bin/tangle src/**/*.ts"
 	},
 	"dependencies": {
-		"@thi.ng/api": "^8.12.28",
-		"@thi.ng/errors": "^2.6.18",
-		"@thi.ng/hex": "^2.4.20",
-		"@thi.ng/memoize": "^4.0.52"
+		"@thi.ng/api": "^8.12.29",
+		"@thi.ng/errors": "^2.6.19",
+		"@thi.ng/hex": "^2.4.21",
+		"@thi.ng/memoize": "^4.0.53"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

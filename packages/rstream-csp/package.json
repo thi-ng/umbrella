@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/rstream-csp",
-	"version": "3.1.234",
+	"version": "3.1.235",
 	"description": "@thi.ng/csp bridge module for @thi.ng/rstream",
 	"type": "module",
 	"module": "./index.js",
@@ -40,8 +40,8 @@
 		"tool:tangle": "../../node_modules/.bin/tangle src/**/*.ts"
 	},
 	"dependencies": {
-		"@thi.ng/csp": "^3.3.33",
-		"@thi.ng/rstream": "^9.5.16"
+		"@thi.ng/csp": "^3.3.34",
+		"@thi.ng/rstream": "^9.5.17"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

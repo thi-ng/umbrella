@@ -1,6 +1,6 @@
 # Change Log
 
-- **Last updated**: 2026-12-15T17:25:46Z
+- **Last updated**: 2026-12-16T11:01:09Z
 - **Generator**: [thi.ng/monopub](https://thi.ng/monopub)
 
 All notable changes to this project will be documented in this file.
@@ -10,6 +10,20 @@ See [Conventional Commits](https://conventionalcommits.org/) for commit guidelin
 
 **Note:** Unlisted _patch_ versions only involve non-code or otherwise excluded changes
 and/or version bumps of transitive dependencies.
+
+### [0.13.2](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/server@0.13.2/packages/server) (2026-12-16)
+
+#### 🩹 Bug fixes
+
+- update `staticFiles()`, disallow reading outside root dir ([9493be9](https://codeberg.org/thi.ng/umbrella/commit/9493be9))
+  - add root dir prefix check to resolved static file path,
+    respond with 403 if outside
+  - add test cases
+  - security issue kindly reported by @kta1kri
+
+#### 🧪 Tests
+
+- minor refactoring ([9392ad6](https://codeberg.org/thi.ng/umbrella/commit/9392ad6))
 
 ## [0.13.0](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/server@0.13.0/packages/server) (2026-12-07)
 

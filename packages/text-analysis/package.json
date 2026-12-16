@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/text-analysis",
-	"version": "0.4.58",
+	"version": "0.4.59",
 	"description": "Text tokenization, transformation & analysis transducers, utilities, stop words, porter stemming, vector encodings, similarities",
 	"type": "module",
 	"module": "./index.js",
@@ -40,15 +40,15 @@
 		"tool:tangle": "../../node_modules/.bin/tangle src/**/*.ts"
 	},
 	"dependencies": {
-		"@thi.ng/api": "^8.12.28",
-		"@thi.ng/arrays": "^2.14.27",
-		"@thi.ng/bidir-index": "^1.5.16",
-		"@thi.ng/checks": "^3.11.2",
-		"@thi.ng/distance": "^3.0.53",
-		"@thi.ng/k-means": "^2.0.51",
-		"@thi.ng/strings": "^3.12.11",
-		"@thi.ng/transducers": "^9.7.1",
-		"@thi.ng/vectors": "^8.7.2"
+		"@thi.ng/api": "^8.12.29",
+		"@thi.ng/arrays": "^2.14.28",
+		"@thi.ng/bidir-index": "^1.5.17",
+		"@thi.ng/checks": "^3.11.3",
+		"@thi.ng/distance": "^3.0.54",
+		"@thi.ng/k-means": "^2.0.52",
+		"@thi.ng/strings": "^3.12.12",
+		"@thi.ng/transducers": "^9.7.2",
+		"@thi.ng/vectors": "^8.7.3"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

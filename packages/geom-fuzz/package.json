@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/geom-fuzz",
-	"version": "3.0.120",
+	"version": "3.0.121",
 	"description": "Highly configurable, fuzzy line & polygon creation with presets and composable fill & stroke styles. Canvas & SVG support",
 	"type": "module",
 	"module": "./index.js",
@@ -40,15 +40,15 @@
 		"tool:tangle": "../../node_modules/.bin/tangle src/**/*.ts"
 	},
 	"dependencies": {
-		"@thi.ng/api": "^8.12.28",
-		"@thi.ng/color": "^5.8.35",
-		"@thi.ng/geom": "^8.3.40",
-		"@thi.ng/geom-clip-line": "^2.3.187",
-		"@thi.ng/geom-resample": "^3.0.97",
-		"@thi.ng/grid-iterators": "^4.0.174",
-		"@thi.ng/object-utils": "^1.3.22",
-		"@thi.ng/transducers": "^9.7.1",
-		"@thi.ng/vectors": "^8.7.2"
+		"@thi.ng/api": "^8.12.29",
+		"@thi.ng/color": "^5.8.36",
+		"@thi.ng/geom": "^8.3.41",
+		"@thi.ng/geom-clip-line": "^2.3.188",
+		"@thi.ng/geom-resample": "^3.0.98",
+		"@thi.ng/grid-iterators": "^4.0.175",
+		"@thi.ng/object-utils": "^1.3.23",
+		"@thi.ng/transducers": "^9.7.2",
+		"@thi.ng/vectors": "^8.7.3"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

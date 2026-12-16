@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/emoji",
-	"version": "1.0.46",
+	"version": "1.0.47",
 	"description": "Bi-directional lookup tables mapping emoji names & their characters",
 	"type": "module",
 	"module": "./index.js",

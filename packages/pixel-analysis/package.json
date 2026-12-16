@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/pixel-analysis",
-	"version": "2.0.50",
+	"version": "2.0.51",
 	"description": "Image color & feature analysis utilities",
 	"type": "module",
 	"module": "./index.js",
@@ -40,17 +40,17 @@
 		"tool:tangle": "../../node_modules/.bin/tangle src/**/*.ts"
 	},
 	"dependencies": {
-		"@thi.ng/api": "^8.12.28",
-		"@thi.ng/arrays": "^2.14.27",
-		"@thi.ng/color": "^5.8.35",
-		"@thi.ng/compare": "^2.5.16",
-		"@thi.ng/math": "^5.15.17",
-		"@thi.ng/metrics": "^0.2.40",
-		"@thi.ng/pixel": "^7.7.0",
-		"@thi.ng/pixel-convolve": "^1.1.40",
-		"@thi.ng/pixel-dominant-colors": "^2.0.52",
-		"@thi.ng/transducers": "^9.7.1",
-		"@thi.ng/vectors": "^8.7.2"
+		"@thi.ng/api": "^8.12.29",
+		"@thi.ng/arrays": "^2.14.28",
+		"@thi.ng/color": "^5.8.36",
+		"@thi.ng/compare": "^2.5.17",
+		"@thi.ng/math": "^5.15.18",
+		"@thi.ng/metrics": "^0.2.41",
+		"@thi.ng/pixel": "^7.7.1",
+		"@thi.ng/pixel-convolve": "^1.1.41",
+		"@thi.ng/pixel-dominant-colors": "^2.0.53",
+		"@thi.ng/transducers": "^9.7.2",
+		"@thi.ng/vectors": "^8.7.3"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

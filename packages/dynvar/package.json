@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/dynvar",
-	"version": "0.3.135",
+	"version": "0.3.136",
 	"description": "Dynamically scoped variable bindings",
 	"type": "module",
 	"module": "./index.js",
@@ -40,8 +40,8 @@
 		"tool:tangle": "../../node_modules/.bin/tangle src/**/*.ts"
 	},
 	"dependencies": {
-		"@thi.ng/api": "^8.12.28",
-		"@thi.ng/errors": "^2.6.18"
+		"@thi.ng/api": "^8.12.29",
+		"@thi.ng/errors": "^2.6.19"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

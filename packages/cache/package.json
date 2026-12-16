@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/cache",
-	"version": "2.3.85",
+	"version": "2.3.86",
 	"description": "In-memory cache implementations with ES6 Map-like API and different eviction strategies",
 	"type": "module",
 	"module": "./index.js",
@@ -40,8 +40,8 @@
 		"tool:tangle": "../../node_modules/.bin/tangle src/**/*.ts"
 	},
 	"dependencies": {
-		"@thi.ng/api": "^8.12.28",
-		"@thi.ng/dcons": "^3.2.204"
+		"@thi.ng/api": "^8.12.29",
+		"@thi.ng/dcons": "^3.2.205"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

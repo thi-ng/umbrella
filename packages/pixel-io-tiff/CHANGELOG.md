@@ -1,6 +1,6 @@
 # Change Log
 
-- **Last updated**: 2026-08-25T17:11:45Z
+- **Last updated**: 2026-12-16T11:01:09Z
 - **Generator**: [thi.ng/monopub](https://thi.ng/monopub)
 
 All notable changes to this project will be documented in this file.
@@ -10,6 +10,17 @@ See [Conventional Commits](https://conventionalcommits.org/) for commit guidelin
 
 **Note:** Unlisted _patch_ versions only involve non-code or otherwise excluded changes
 and/or version bumps of transitive dependencies.
+
+### [0.1.21](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/pixel-io-tiff@0.1.21/packages/pixel-io-tiff) (2026-12-16)
+
+#### 🩹 Bug fixes
+
+- add image tag validations prior to allocation ([7f04276](https://codeberg.org/thi.ng/umbrella/commit/7f04276))
+  - fix potential abuse scenarios via maliciously constructed source image
+    data to cause DOS in `readTIFF()` allocating (too) large areas of memory
+    or causing infinite loops
+  - add internal validation helpers for parsed image/tile dimensions, SPP, BPP values
+  - security issue kindly reported by @salemalem
 
 ### [0.1.3](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/pixel-io-tiff@0.1.3/packages/pixel-io-tiff) (2026-02-07)
 

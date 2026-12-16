@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/parse",
-	"version": "2.6.62",
+	"version": "2.6.63",
 	"description": "Purely functional parser combinators & AST generation for generic inputs",
 	"type": "module",
 	"module": "./index.js",
@@ -40,11 +40,11 @@
 		"tool:tangle": "../../node_modules/.bin/tangle src/**/*.ts"
 	},
 	"dependencies": {
-		"@thi.ng/api": "^8.12.28",
-		"@thi.ng/checks": "^3.11.2",
-		"@thi.ng/defmulti": "^3.0.106",
-		"@thi.ng/errors": "^2.6.18",
-		"@thi.ng/strings": "^3.12.11"
+		"@thi.ng/api": "^8.12.29",
+		"@thi.ng/checks": "^3.11.3",
+		"@thi.ng/defmulti": "^3.0.107",
+		"@thi.ng/errors": "^2.6.19",
+		"@thi.ng/strings": "^3.12.12"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/oquery",
-	"version": "2.3.71",
+	"version": "2.3.72",
 	"description": "Datalog-inspired, optimized pattern/predicate query engine for JS objects & arrays of objects",
 	"type": "module",
 	"module": "./index.js",
@@ -40,11 +40,11 @@
 		"tool:tangle": "../../node_modules/.bin/tangle src/**/*.ts"
 	},
 	"dependencies": {
-		"@thi.ng/api": "^8.12.28",
-		"@thi.ng/checks": "^3.11.2",
-		"@thi.ng/compare": "^2.5.16",
-		"@thi.ng/defmulti": "^3.0.106",
-		"@thi.ng/equiv": "^2.1.117"
+		"@thi.ng/api": "^8.12.29",
+		"@thi.ng/checks": "^3.11.3",
+		"@thi.ng/compare": "^2.5.17",
+		"@thi.ng/defmulti": "^3.0.107",
+		"@thi.ng/equiv": "^2.1.118"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

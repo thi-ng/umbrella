@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/shader-ast-js",
-	"version": "1.2.67",
+	"version": "1.2.68",
 	"description": "Customizable JS codegen, compiler & runtime for @thi.ng/shader-ast",
 	"type": "module",
 	"module": "./index.js",
@@ -40,14 +40,14 @@
 		"tool:tangle": "../../node_modules/.bin/tangle src/**/*.ts"
 	},
 	"dependencies": {
-		"@thi.ng/api": "^8.12.28",
-		"@thi.ng/checks": "^3.11.2",
-		"@thi.ng/errors": "^2.6.18",
-		"@thi.ng/math": "^5.15.17",
-		"@thi.ng/matrices": "^3.0.56",
-		"@thi.ng/pixel": "^7.7.0",
-		"@thi.ng/shader-ast": "^1.1.60",
-		"@thi.ng/vectors": "^8.7.2"
+		"@thi.ng/api": "^8.12.29",
+		"@thi.ng/checks": "^3.11.3",
+		"@thi.ng/errors": "^2.6.19",
+		"@thi.ng/math": "^5.15.18",
+		"@thi.ng/matrices": "^3.0.57",
+		"@thi.ng/pixel": "^7.7.1",
+		"@thi.ng/shader-ast": "^1.1.61",
+		"@thi.ng/vectors": "^8.7.3"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

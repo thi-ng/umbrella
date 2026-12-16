@@ -1,6 +1,6 @@
 # Change Log
 
-- **Last updated**: 2026-10-29T10:31:35Z
+- **Last updated**: 2026-12-16T11:01:10Z
 - **Generator**: [thi.ng/monopub](https://thi.ng/monopub)
 
 All notable changes to this project will be documented in this file.

@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/sax",
-	"version": "2.3.31",
+	"version": "2.3.32",
 	"description": "Transducer-based, SAX-like, non-validating, speedy & tiny XML parser",
 	"type": "module",
 	"module": "./index.js",
@@ -40,10 +40,10 @@
 		"tool:tangle": "../../node_modules/.bin/tangle src/**/*.ts"
 	},
 	"dependencies": {
-		"@thi.ng/api": "^8.12.28",
-		"@thi.ng/strings": "^3.12.11",
-		"@thi.ng/transducers": "^9.7.1",
-		"@thi.ng/transducers-fsm": "^2.2.178"
+		"@thi.ng/api": "^8.12.29",
+		"@thi.ng/strings": "^3.12.12",
+		"@thi.ng/transducers": "^9.7.2",
+		"@thi.ng/transducers-fsm": "^2.2.179"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",
