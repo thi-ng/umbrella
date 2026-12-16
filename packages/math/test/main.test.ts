@@ -7,6 +7,7 @@ import {
 	primesUntil,
 	remainder,
 } from "../src/index.js";
+import * as EASE from "../src/easing.js";
 
 test("fmod", () => {
 	expect(fmod(3.75, 2)).toBe(1.75);
@@ -40,4 +41,12 @@ test("primes", () => {
 	expect(nearestPrime(8)).toBe(7);
 	expect(nearestPrime(16)).toBe(13);
 	expect(nearestPrime(1024)).toBe(1021);
+});
+
+test("easing end points", () => {
+	for (const [id, fn] of Object.entries(EASE)) {
+		if (id.startsWith("def") || typeof fn !== "function") continue;
+		expect([id, fn(0)]).toEqual([id, 0]);
+		expect([id, fn(1)]).toEqual([id, 1]);
+	}
 });
