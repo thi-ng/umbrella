@@ -8,35 +8,36 @@ import type { FnN, FnN2, FnN3, FnN4, FnU2, FnU3 } from "@thi.ng/api";
  * @param min - lower bound
  * @param max - upper bound
  */
-export const clamp: FnN3 = (x, min, max) => (x < min ? min : x > max ? max : x);
+export const clamp: FnN3 = (x, min, max) =>
+	x <= min ? min : x >= max ? max : x;
 
 /**
  * Clamps value `x` to closed `[0,∞]` interval.
  *
  * @param x -
  */
-export const clamp0: FnN = (x) => (x > 0 ? x : 0);
+export const clamp0: FnN = (x) => (x <= 0 ? 0 : x);
 
 /**
  * Clamps value `x` to closed `[0,1]` interval.
  *
  * @param x -
  */
-export const clamp01: FnN = (x) => (x < 0 ? 0 : x > 1 ? 1 : x);
+export const clamp01: FnN = (x) => (x <= 0 ? 0 : x >= 1 ? 1 : x);
 
 /**
  * Clamps value `x` to closed `[-1,1]` interval.
  *
  * @param x -
  */
-export const clamp11: FnN = (x) => (x < -1 ? -1 : x > 1 ? 1 : x);
+export const clamp11: FnN = (x) => (x <= -1 ? -1 : x >= 1 ? 1 : x);
 
 /**
  * Clamps value `x` to closed `[0,0.5]` interval.
  *
  * @param x -
  */
-export const clamp05: FnN = (x) => (x < 0 ? 0 : x > 0.5 ? 0.5 : x);
+export const clamp05: FnN = (x) => (x <= 0 ? 0 : x >= 0.5 ? 0.5 : x);
 
 /**
  * Returns 2-tuple of `[min(x,y), max(x,y)]`.
