@@ -106,7 +106,9 @@ test("server", async (done) => {
 	});
 	await server.start();
 
-	let res = await fetch("http://localhost:8080/hello/world?name=test", {
+	const BASE_URL = "http://localhost:8080";
+
+	let res = await fetch(`${BASE_URL}/hello/world?name=test`, {
 		headers: { "set-cookie": "name=test;" },
 	});
 	// console.log(res.headers);
@@ -118,14 +120,14 @@ test("server", async (done) => {
 	);
 	expect(await res.text()).toBe("hello, world (test)");
 
-	res = await fetch("http://localhost:8080/static/foo/bar.json", {
+	res = await fetch(`${BASE_URL}/static/foo/bar.json`, {
 		method: "HEAD",
 	});
 	expect(res.status).toBe(200);
 	expect(res.headers.get("content-type")).toBe("application/json");
 	expect(res.headers.get("etag")).toBe("d06f04fccf68d0b228a5923187ce1afd");
 
-	res = await fetch("http://localhost:8080/static/foo/bar.json");
+	res = await fetch(`${BASE_URL}/static/foo/bar.json`);
 	expect(res.status).toBe(200);
 	expect(res.headers.get("content-type")).toBe("application/json");
 	expect(res.headers.get("content-encoding")).toBe("br");
@@ -134,33 +136,31 @@ test("server", async (done) => {
 	);
 	expect(await res.json()).toEqual({ status: "ok" });
 
-	res = await fetch("http://localhost:8080/static/./foo/bar.json");
+	res = await fetch(`${BASE_URL}/static/./foo/bar.json`);
 	expect(res.status).toBe(200);
 
-	res = await fetch("http://localhost:8080/static/../foo/bar.json");
+	res = await fetch(`${BASE_URL}/static/../foo/bar.json`);
 	expect(res.status).toBe(404);
 
-	res = await fetch("http://localhost:8080/static/foo/bar.json_/../bar.json");
+	res = await fetch(`${BASE_URL}/static/foo/bar.json_/../bar.json`);
 	expect(res.status).toBe(200);
 
-	res = await fetch("http://localhost:8080/static/%2e%2ffoo/bar.json");
+	res = await fetch(`${BASE_URL}/static/%2e%2ffoo/bar.json`);
 	expect(res.status).toBe(200);
 
-	res = await fetch("http://localhost:8080/static/%2e%2e%2ffoo/bar.json");
+	res = await fetch(`${BASE_URL}/static/%2e%2e%2ffoo/bar.json`);
 	expect(res.status).toBe(403);
 
-	res = await fetch(
-		"http://localhost:8080/static/%2e%2e%2f%2e%2e%2ffoo/bar.json"
-	);
+	res = await fetch(`${BASE_URL}/static/%2e%2e%2f%2e%2e%2ffoo/bar.json`);
 	expect(res.status).toBe(403);
 
-	res = await fetch("http://localhost:8080/static/%2e%2e/foo/bar.json");
+	res = await fetch(`${BASE_URL}/static/%2e%2e/foo/bar.json`);
 	expect(res.status).toBe(404);
 
-	res = await fetch("http://localhost:8080/static/../%2e%2e%2ffoo/bar.json");
+	res = await fetch(`${BASE_URL}/static/../%2e%2e%2ffoo/bar.json`);
 	expect(res.status).toBe(404);
 
-	res = await fetch("http://localhost:8080/hello/x?[]=1");
+	res = await fetch(`${BASE_URL}/hello/x?[]=1`);
 	expect(res.status).toBe(500);
 
 	await server.stop();
