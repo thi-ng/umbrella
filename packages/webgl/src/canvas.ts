@@ -1,8 +1,9 @@
 // SPDX-License-Identifier: Apache-2.0
 import { adaptDPI } from "@thi.ng/canvas";
+import { isNumber } from "@thi.ng/checks/is-number";
 import { isString } from "@thi.ng/checks/is-string";
 import type { ReadonlyVec } from "@thi.ng/vectors";
-import type { WeblGLCanvasOpts } from "./api/canvas.js";
+import type { WebGLCanvasOpts } from "./api/canvas.js";
 import type { WebGLExtensionMap } from "./api/ext.js";
 import { error } from "./error.js";
 
@@ -16,7 +17,23 @@ const DEFAULT_OPTS: WebGLContextAttributes = {
 	stencil: false,
 };
 
-export const glCanvas = (opts: Partial<WeblGLCanvasOpts> = {}) => {
+export interface WebGLCanvasContext<
+	T extends WebGLRenderingContext | WebGL2RenderingContext,
+> {
+	canvas: HTMLCanvasElement;
+	gl: T;
+	ext: ReturnType<typeof getExtensions>;
+	resize: (width: number, height: number) => void;
+}
+
+export function glCanvas(): WebGLCanvasContext<WebGL2RenderingContext>;
+export function glCanvas(
+	opts: Partial<WebGLCanvasOpts> & { version: 1 }
+): WebGLCanvasContext<WebGLRenderingContext>;
+export function glCanvas(
+	opts: Partial<WebGLCanvasOpts>
+): WebGLCanvasContext<WebGL2RenderingContext>;
+export function glCanvas(opts: Partial<WebGLCanvasOpts> = {}) {
 	const canvas = opts.canvas
 		? isString(opts.canvas)
 			? <HTMLCanvasElement>document.getElementById(opts.canvas)
@@ -24,7 +41,14 @@ export const glCanvas = (opts: Partial<WeblGLCanvasOpts> = {}) => {
 		: document.createElement("canvas");
 	opts.width && (canvas.width = opts.width);
 	opts.height && (canvas.height = opts.height);
-	opts.autoScale !== false && adaptDPI(canvas, canvas.width, canvas.height);
+	if (opts.autoScale !== false) {
+		adaptDPI(
+			canvas,
+			canvas.width,
+			canvas.height,
+			isNumber(opts.autoScale) ? opts.autoScale : undefined
+		);
+	}
 	opts.parent?.appendChild(canvas);
 	const gl = <WebGLRenderingContext>canvas.getContext(
 		opts.version !== 1 ? "webgl2" : "webgl",
@@ -47,12 +71,16 @@ export const glCanvas = (opts: Partial<WeblGLCanvasOpts> = {}) => {
 				canvas,
 				width,
 				height,
-				opts.autoScale !== false ? window.devicePixelRatio : 1
+				opts.autoScale !== false
+					? isNumber(opts.autoScale)
+						? opts.autoScale
+						: undefined
+					: 1
 			);
 			gl.viewport(0, 0, gl.drawingBufferWidth, gl.drawingBufferHeight);
 		},
 	};
-};
+}
 
 export const getExtensions = <K extends keyof WebGLExtensionMap>(
 	gl: WebGLRenderingContext,

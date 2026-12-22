@@ -1,10 +1,14 @@
 // SPDX-License-Identifier: Apache-2.0
 import type { WebGLExtensionMap } from "./ext.js";
 
-export interface WeblGLCanvasOpts {
+export interface WebGLCanvasOpts {
+	/**
+	 * Pre-existing canvas element (or its ID)
+	 */
 	canvas: string | HTMLCanvasElement;
 	/**
-	 * Parent element to attach the canvas to
+	 * Parent element to attach the canvas to. If undefined, a newly created
+	 * canvas will not be added to the DOM.
 	 */
 	parent: HTMLElement;
 	/**
@@ -17,7 +21,13 @@ export interface WeblGLCanvasOpts {
 	 * @defaultValue 2
 	 */
 	version: 1 | 2;
+	/**
+	 * Canvas width (also see {@link WebGLCanvasOpts.autoScale})
+	 */
 	width: number;
+	/**
+	 * Canvas height (also see {@link WebGLCanvasOpts.autoScale})
+	 */
 	height: number;
 	/**
 	 * Unless false, the canvas will adapt to the current window's
@@ -26,11 +36,14 @@ export interface WeblGLCanvasOpts {
 	 *
 	 * @defaultValue true
 	 */
-	autoScale: boolean;
+	autoScale: boolean | number;
 	/**
 	 * Event listener to respond to a loss of the WebGL context (triggered by
 	 * the browser).
 	 */
 	onContextLost: EventListener;
+	/**
+	 * List of WebGL extensions names to enable
+	 */
 	ext: (keyof WebGLExtensionMap)[];
 }
