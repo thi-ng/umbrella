@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
-import { DrawMode, type ModelSpec } from "../api/model.js";
+import { DrawMode, type UncompiledModelSpec } from "../api/model.js";
 
 export interface CubeOpts {
 	size: number;
@@ -11,7 +11,7 @@ export interface CubeOpts {
 export const defCubeModel = (opts?: Partial<CubeOpts>) => {
     opts = { size: 1, normal: true, uv: true, ...opts};
     const s = opts.size!;
-    const spec: ModelSpec = {
+    const spec: Omit<UncompiledModelSpec,"shader"> = {
         attribs: {
             position: {
                 data: new Float32Array([s, s, -s, s, s, s, s, -s, s, s, -s, -s, -s, s, s, -s, s, -s, -s, -s, -s, -s, -s, s, -s, s, s, s, s, s, s, s, -s, -s, s, -s, -s, -s, -s, s, -s, -s, s, -s, s, -s, -s, s, s, s, s, -s, s, s, -s, -s, s, s, -s, s, -s, s, -s, s, s, -s, s, -s, -s, -s, -s, -s])
@@ -21,7 +21,6 @@ export const defCubeModel = (opts?: Partial<CubeOpts>) => {
             data: new Uint16Array([0, 1, 2, 0, 2, 3, 4, 5, 6, 4, 6, 7, 8, 9, 10, 8, 10, 11, 12, 13, 14, 12, 14, 15, 16, 17, 18, 16, 18, 19, 20, 21, 22, 20, 22, 23])
         },
         uniforms: {},
-        shader: <any>null,
         mode: DrawMode.TRIANGLES,
         num: 36
     };

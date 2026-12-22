@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
-import { DrawMode, type ModelSpec } from "../api/model.js";
+import { DrawMode, type UncompiledModelSpec } from "../api/model.js";
 
 export interface QuadOpts {
 	/**
@@ -21,7 +21,9 @@ export interface QuadOpts {
 	center: boolean;
 }
 
-export const defQuadModel = (opts: Partial<QuadOpts> = {}): ModelSpec => {
+export const defQuadModel = (
+	opts: Partial<QuadOpts> = {}
+): Omit<UncompiledModelSpec, "shader"> => {
 	let { size = 2, uv = true, center = true } = opts;
 	size *= 0.5;
 	const o = center ? 0 : size;
@@ -50,7 +52,6 @@ export const defQuadModel = (opts: Partial<QuadOpts> = {}): ModelSpec => {
 				: null),
 		},
 		uniforms: {},
-		shader: <any>null,
 		mode: DrawMode.TRIANGLE_STRIP,
 		num: 4,
 	};
