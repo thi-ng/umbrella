@@ -14,6 +14,7 @@ import { range } from "@thi.ng/transducers/range";
 import { some } from "@thi.ng/transducers/some";
 import { transduce } from "@thi.ng/transducers/transduce";
 import type { ExtensionBehaviors } from "./api/ext.js";
+import type { UncompiledModelSpec } from "./api/model.js";
 import type { Multipass, MultipassOpts, PassOpts } from "./api/multipass.js";
 import type {
 	ShaderOutputSpec,
@@ -44,10 +45,10 @@ export const defMultiPass = (opts: MultipassOpts) => {
 	const useMainBuffer = !opts.passes[numPasses - 1].outputs.length;
 	const textures = __initTextures(opts);
 	const passes = __initPasses(opts, textures);
-	const fbos = __initBuffers(opts, textures, useMainBuffer);
+	const fbos = __initFrameBuffers(opts, textures, useMainBuffer);
 
 	const drawPass = (i: number, time: number, isFBO = true) => {
-		isFBO && fbos[i].bind();
+		isFBO && fbos[i]?.bind();
 		const spec = opts.passes[i];
 		const pass = passes[i];
 		const shader = pass.shader;
@@ -58,7 +59,7 @@ export const defMultiPass = (opts: MultipassOpts) => {
 		shader.uniforms.time && (pass.uniforms!.time = time);
 		gl.viewport(0, 0, size[0], size[1]);
 		draw(pass);
-		isFBO && fbos[i].unbind();
+		isFBO && fbos[i]?.unbind();
 	};
 
 	const update = (time: number) => {
@@ -107,14 +108,20 @@ export const defMultiPass = (opts: MultipassOpts) => {
 /** @internal */
 const __initPasses = (opts: MultipassOpts, textures: IObjectOf<ITexture>) => {
 	const gl = opts.gl;
-	const model = compileModel(gl, defQuadModel({ uv: false }));
+	const model = compileModel(
+		gl,
+		<UncompiledModelSpec>defQuadModel({ uv: false })
+	);
 	return opts.passes.map((pass) => {
-		const m = pass.model ? compileModel(gl, <any>pass.model) : { ...model };
-		m.shader = __initShader(gl, pass, textures);
-		m.uniforms = { ...pass.uniformVals };
-		pass.inputs.length > 0 &&
-			(m.textures = pass.inputs.map((id) => textures[id]));
-		return m;
+		const shader = __initShader(gl, pass, textures);
+		return compileModel(gl, {
+			...(pass.model ?? model),
+			shader,
+			uniforms: { ...pass.uniformVals },
+			textures: pass.inputs.length
+				? pass.inputs.map((id) => textures[id])
+				: undefined,
+		});
 	});
 };
 
@@ -139,6 +146,7 @@ const __initShader = (
 		fs: pass.fs,
 		attribs: pass.attribs || { position: V2 },
 		varying: pass.varying,
+		feedbackVaryings: pass.feedbackVaryings,
 		uniforms: <ShaderUniformSpecs>{
 			...pass.uniforms,
 			...transduce(
@@ -203,7 +211,7 @@ const __initTextures = (opts: MultipassOpts) =>
 	);
 
 /** @internal */
-const __initBuffers = (
+const __initFrameBuffers = (
 	opts: MultipassOpts,
 	textures: IObjectOf<ITexture>,
 	useMainBuffer: boolean
@@ -212,7 +220,9 @@ const __initBuffers = (
 		? opts.passes.slice(0, opts.passes.length - 1)
 		: opts.passes
 	).map((pass) =>
-		defFBO(opts.gl, { tex: pass.outputs.map((id) => textures[id]) })
+		pass.outputs.length
+			? defFBO(opts.gl, { tex: pass.outputs.map((id) => textures[id]) })
+			: undefined
 	);
 
 /**

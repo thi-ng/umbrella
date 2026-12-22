@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
-import type { IObjectOf } from "@thi.ng/api";
+import type { IObjectOf, Maybe } from "@thi.ng/api";
 import type { AttribPool } from "@thi.ng/vector-pools";
 import type { IFbo, IndexBufferSpec } from "./buffers.js";
 import type { ExtensionBehaviors } from "./ext.js";
@@ -7,6 +7,7 @@ import type {
 	InstancingSpec,
 	ModelAttributeSpecs,
 	ModelSpec,
+	TransformFeedbackSpec,
 	UncompiledInstancingSpec,
 	UncompiledModelAttributeSpecs,
 } from "./model.js";
@@ -32,7 +33,7 @@ export interface Multipass {
 	 */
 	singlePass(id: number, time: number): void;
 
-	fbos: IFbo[];
+	fbos: Maybe<IFbo>[];
 	models: ModelSpec[];
 	passes: PassOpts[];
 	textures: IObjectOf<ITexture>;
@@ -57,6 +58,7 @@ export interface PassOpts {
 	outputs: string[];
 	attribs?: ShaderAttribSpecs;
 	varying?: ShaderVaryingSpecs;
+	feedbackVaryings?: string[];
 	uniforms?: Partial<PassUniforms>;
 	uniformVals?: UniformValues;
 	pre?: string;
@@ -89,6 +91,7 @@ export interface UncompiledPassModelSpec {
 	attribPool?: AttribPool;
 	indices?: IndexBufferSpec;
 	instances?: UncompiledInstancingSpec;
+	feedback?: TransformFeedbackSpec;
 	mode?: GLenum;
 	num: number;
 }

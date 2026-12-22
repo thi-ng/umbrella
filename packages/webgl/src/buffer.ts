@@ -7,13 +7,19 @@ import {
 } from "@thi.ng/api/typedarray";
 import { isArray } from "@thi.ng/checks/is-array";
 import { isPlainObject } from "@thi.ng/checks/is-plain-object";
+import { unsupportedFeature } from "@thi.ng/errors/unsupported";
 import type { AttribPool } from "@thi.ng/vector-pools";
-import type { IWebGLBuffer, IndexBufferSpec } from "./api/buffers.js";
+import type {
+	BaseWebGLBufferSpec,
+	IWebGLBuffer,
+	IndexBufferSpec,
+} from "./api/buffers.js";
 import {
 	DrawMode,
-	type ModelAttributeSpec,
 	type ModelAttributeSpecs,
 	type ModelSpec,
+	type TransformFeedbackSpec,
+	type UncompiledModelAttributeSpecs,
 	type UncompiledModelSpec,
 } from "./api/model.js";
 import type { ShaderSpec } from "./api/shader.js";
@@ -161,19 +167,23 @@ const __compileModel = (
 	} else if (spec.instances) {
 		__compileAttribs(gl, spec.instances.attribs, mode);
 	}
-	compileIndices(gl, spec.indices, mode);
 	spec.mode == null && (spec.mode = DrawMode.TRIANGLES);
-	// TODO auto-create VAO & inject into model spec?
+	compileIndices(gl, spec.indices, mode);
+	if (spec.feedback) {
+		if (!isGL2Context(gl)) unsupportedFeature("transform feedback");
+		compileTransformFeedback(gl, spec.feedback);
+	}
 	if (isPlainObject(spec.shader)) {
 		spec.shader = defShader(gl, <ShaderSpec>spec.shader);
 	}
+	// TODO auto-create VAO & inject into model spec?
 	return <ModelSpec>spec;
 };
 
 /** @internal */
 const __initBuffer = (
 	gl: WebGLRenderingContext,
-	src: ModelAttributeSpec | IndexBufferSpec,
+	src: BaseWebGLBufferSpec<any>,
 	type: GLenum,
 	mode: GLenum
 ) => {
@@ -187,15 +197,42 @@ const __initBuffer = (
 /** @internal */
 const __compileAttribs = (
 	gl: WebGLRenderingContext,
-	attribs: ModelAttributeSpecs,
+	attribs: UncompiledModelAttributeSpecs,
 	mode: GLenum
 ) => {
 	if (attribs) {
 		for (const id in attribs) {
-			__initBuffer(gl, attribs[id], gl.ARRAY_BUFFER, mode);
+			__initBuffer(
+				gl,
+				attribs[id],
+				gl.ARRAY_BUFFER,
+				attribs[id].mode ?? mode
+			);
 		}
 	}
 	return attribs;
+};
+
+export const compileAttribPool = (
+	gl: WebGLRenderingContext,
+	pool: AttribPool,
+	ids?: string[],
+	target: GLenum = gl.ARRAY_BUFFER,
+	mode: GLenum = gl.STATIC_DRAW
+) => {
+	const buf = defBuffer(gl, pool.bytes(), target, mode, true);
+	const spec = <ModelAttributeSpecs>{};
+	for (const id of ids || Object.keys(pool.specs)) {
+		const attr = pool.specs[id];
+		spec[id] = {
+			buffer: buf,
+			size: attr.size,
+			type: asGLType(attr.type),
+			stride: pool.byteStride,
+			offset: attr.byteOffset,
+		};
+	}
+	return spec;
 };
 
 export const compileIndices = (
@@ -207,6 +244,19 @@ export const compileIndices = (
 		__initBuffer(gl, index, gl.ELEMENT_ARRAY_BUFFER, mode);
 	}
 	return index;
+};
+
+export const compileTransformFeedback = (
+	gl: WebGL2RenderingContext,
+	spec: TransformFeedbackSpec
+) => {
+	if (!spec.feedback) {
+		spec.feedback = gl.createTransformFeedback();
+	}
+	for (let b of spec.buffers) {
+		__initBuffer(gl, b, gl.ARRAY_BUFFER, gl.DYNAMIC_COPY);
+	}
+	return spec;
 };
 
 export const compileVAO = (gl: WebGLRenderingContext, spec: ModelSpec) => {
@@ -236,26 +286,4 @@ export const compileVAO = (gl: WebGLRenderingContext, spec: ModelSpec) => {
 			return vao;
 		}
 	}
-};
-
-export const compileAttribPool = (
-	gl: WebGLRenderingContext,
-	pool: AttribPool,
-	ids?: string[],
-	target: GLenum = gl.ARRAY_BUFFER,
-	mode: GLenum = gl.STATIC_DRAW
-) => {
-	const buf = defBuffer(gl, pool.bytes(), target, mode, true);
-	const spec = <ModelAttributeSpecs>{};
-	for (const id of ids || Object.keys(pool.specs)) {
-		const attr = pool.specs[id];
-		spec[id] = {
-			buffer: buf,
-			size: attr.size,
-			type: asGLType(attr.type),
-			stride: pool.byteStride,
-			offset: attr.byteOffset,
-		};
-	}
-	return spec;
 };

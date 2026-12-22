@@ -177,7 +177,7 @@ export class Shader implements IShader {
 		}
 	}
 
-	prepareState(state = this.state) {
+	applyState(state = this.state) {
 		const gl = this.gl;
 		state.depth !== undefined && this.setState(gl.DEPTH_TEST, state.depth);
 		if (state.cull !== undefined) {
@@ -206,6 +206,26 @@ export class Shader implements IShader {
 			state.stencilMask !== undefined &&
 				gl.stencilMask(state.stencilMask);
 		}
+		if (state.rasterize !== undefined) {
+			this.setState(
+				(<WebGL2RenderingContext>gl).RASTERIZER_DISCARD,
+				!state.rasterize
+			);
+		}
+	}
+
+	unapplyState(state = this.state) {
+		const gl = this.gl;
+		// TODO: is it worth disabling depth/cull/blend too?
+		if (state.stencil === true) {
+			this.setState(gl.STENCIL_TEST, false);
+		}
+		if (state.rasterize === false) {
+			this.setState(
+				(<WebGL2RenderingContext>gl).RASTERIZER_DISCARD,
+				state.rasterize
+			);
+		}
 	}
 
 	protected setState(id: number, val: GLenum | boolean) {
@@ -222,9 +242,8 @@ export const defShader = (
 	spec: ShaderSpec,
 	opts?: Partial<DefShaderOpts>
 ) => {
-	const version = isGL2Context(gl)
-		? GLSLVersion.GLES_300
-		: GLSLVersion.GLES_100;
+	const isGL2 = isGL2Context(gl);
+	const version = isGL2 ? GLSLVersion.GLES_300 : GLSLVersion.GLES_100;
 	const srcVS = isFunction(spec.vs)
 		? shaderSourceFromAST(spec, "vs", version, opts)
 		: prepareShaderSource(spec, "vs", version);
@@ -241,6 +260,14 @@ export const defShader = (
 		gl.createProgram() || error("error creating shader program");
 	gl.attachShader(program, vs);
 	gl.attachShader(program, fs);
+	if (spec.feedbackVaryings) {
+		if (!isGL2) unsupportedFeature("transform feedback");
+		gl.transformFeedbackVaryings(
+			program,
+			spec.feedbackVaryings,
+			gl.INTERLEAVED_ATTRIBS
+		);
+	}
 	gl.linkProgram(program);
 	if (gl.getProgramParameter(program, gl.LINK_STATUS)) {
 		const attribs = __initAttributes(gl, program, spec.attribs);

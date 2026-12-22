@@ -74,8 +74,7 @@ export type UniformValues = IObjectOf<
 >;
 
 export type UniformDefault<T> =
-	| T
-	| Fn2<ShaderUniforms, IObjectOf<number | ReadonlyVec>, T>;
+	T | Fn2<ShaderUniforms, IObjectOf<number | ReadonlyVec>, T>;
 
 export type UniformDecl =
 	| GLSL
@@ -196,6 +195,10 @@ export interface ShaderSpec {
 	 */
 	uniforms?: ShaderUniformSpecs;
 	/**
+	 * WebGL2 only. Varying variables names to declare for WebGL transform feedback.
+	 */
+	feedbackVaryings?: string[];
+	/**
 	 * WebGL2 only. Fragment shader output variable type declarations.
 	 * Default: `{ fragColor: GLSL.vec4 }`
 	 */
@@ -285,6 +288,11 @@ export interface ShaderState {
 	 * glStencilMask arg
 	 */
 	stencilMask: number;
+	/**
+	 * WebGL2 only. Used for transform feedback (if false, enables
+	 * `RASTERIZER_DISCARD` state)
+	 */
+	rasterize: boolean;
 }
 
 export interface ShaderPresetOpts<T> {
@@ -314,5 +322,6 @@ export interface IShader extends IBind<ModelSpec>, IRelease {
 
 	bindAttribs(specAttribs: ModelAttributeSpecs): void;
 	bindUniforms(specUnis: UniformValues): void;
-	prepareState(state?: Partial<ShaderState>): void;
+	applyState(state?: Partial<ShaderState>): void;
+	unapplyState(state?: Partial<ShaderState>): void;
 }
