@@ -7,6 +7,8 @@ import type {
 	InstancingSpec,
 	ModelAttributeSpecs,
 	ModelSpec,
+	UncompiledInstancingSpec,
+	UncompiledModelAttributeSpecs,
 } from "./model.js";
 import type {
 	ShaderAttribSpecs,
@@ -50,7 +52,7 @@ export interface MultipassOpts {
 export interface PassOpts {
 	vs?: string | ShaderFn;
 	fs: string | ShaderFn;
-	model?: PassModelSpec;
+	model?: UncompiledPassModelSpec;
 	inputs: string[];
 	outputs: string[];
 	attribs?: ShaderAttribSpecs;
@@ -76,8 +78,17 @@ export interface PassUniforms {
 export interface PassModelSpec {
 	attribs: ModelAttributeSpecs;
 	attribPool?: AttribPool;
-	indices?: IndexBufferSpec;
+	indices?: Required<IndexBufferSpec>;
 	instances?: InstancingSpec;
+	mode?: GLenum;
+	num: number;
+}
+
+export interface UncompiledPassModelSpec {
+	attribs: UncompiledModelAttributeSpecs;
+	attribPool?: AttribPool;
+	indices?: IndexBufferSpec;
+	instances?: UncompiledInstancingSpec;
 	mode?: GLenum;
 	num: number;
 }

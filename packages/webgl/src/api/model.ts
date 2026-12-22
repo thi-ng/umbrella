@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: Apache-2.0
-import type { GLType, IObjectOf, Type } from "@thi.ng/api";
+import type { IObjectOf, SomeRequired } from "@thi.ng/api";
 import type { AttribPool } from "@thi.ng/vector-pools";
-import type { IndexBufferSpec, IWebGLBuffer } from "./buffers.js";
+import type { BaseWebGLBufferSpec, IndexBufferSpec } from "./buffers.js";
 import type {
 	AttribBufferData,
 	IShader,
@@ -20,7 +20,10 @@ export enum DrawMode {
 	TRIANGLE_FAN = 6,
 }
 
-export type ModelAttributeSpecs = IObjectOf<ModelAttributeSpec>;
+export type ModelAttributeSpecs = IObjectOf<
+	SomeRequired<ModelAttributeSpec, "buffer">
+>;
+export type UncompiledModelAttributeSpecs = IObjectOf<ModelAttributeSpec>;
 
 export interface ModelSpec {
 	/**
@@ -44,7 +47,7 @@ export interface ModelSpec {
 	/**
 	 * Buffer spec for indexed geometry
 	 */
-	indices?: IndexBufferSpec;
+	indices?: Required<IndexBufferSpec>;
 	/**
 	 * Array of initialized {@link ITexture} instances.
 	 * Each non-null item will be auto-bound to its respective texture unit,
@@ -62,6 +65,10 @@ export interface ModelSpec {
 	 */
 	instancePool?: AttribPool;
 	/**
+	 * WebGL2 only. Transform feedback spec
+	 */
+	feedback?: Required<TransformFeedbackSpec>;
+	/**
 	 * WebGL draw mode. Defaults to `TRIANGLES`
 	 */
 	mode?: DrawMode;
@@ -75,65 +82,65 @@ export interface ModelSpec {
  * Version of {@link ModelSpec} in which neither any buffers nor the shader have
  * been compiled yet and the latter is only specified as {@link ShaderSpec}.
  */
-export interface UncompiledModelSpec extends Omit<ModelSpec, "shader"> {
+export interface UncompiledModelSpec extends Omit<
+	ModelSpec,
+	"attribs" | "feedback" | "indices" | "instances" | "shader"
+> {
+	attribs: UncompiledModelAttributeSpecs;
+	feedback?: TransformFeedbackSpec;
+	indices?: IndexBufferSpec;
+	instances?: UncompiledInstancingSpec;
 	shader: ShaderSpec | IShader;
 }
 
 /**
  * Data specification of a single WebGL attribute
  */
-export interface ModelAttributeSpec {
-	/**
-	 * Backing {@link WebGLArrayBuffer} instance. Usually this will be
-	 * auto-initialized by {@link compileModel}.
-	 */
-	buffer?: IWebGLBuffer<AttribBufferData>;
-	/**
-	 * Raw attribute data from which `buffer` will be initialized
-	 */
-	data?: AttribBufferData;
+export interface ModelAttributeSpec extends BaseWebGLBufferSpec<AttribBufferData> {
 	/**
 	 * Attribute element size (in component values, not bytes).
-	 * Default: 3
+	 *
+	 * @defaultValue 3
 	 */
 	size?: number;
 	/**
 	 * Auto-normalization flag when writing buffer data.
-	 * Default: false
+	 *
+	 * @defaultValue false
 	 */
 	normalized?: boolean;
 	/**
 	 * Byte offset of 1st attrib component.
-	 * Default: 0
+	 *
+	 * @defaultValue 0
 	 */
 	offset?: number;
 	/**
 	 * Attribute stride in bytes.
-	 * Default: 0 = densely packed
+	 *
+	 * @defaultValue 0 (densely packed)
 	 */
 	stride?: number;
-	/**
-	 * Attribute's WebGL data type.
-	 * Default: gl.FLOAT
-	 */
-	type?: Type | GLType;
 	/**
 	 * Only used for instanced attributes. See:
 	 * https://www.khronos.org/registry/OpenGL/extensions/ANGLE/ANGLE_instanced_arrays.txt
 	 */
 	divisor?: number;
-	/**
-	 * Only used if {@link ModelAttributeSpec.buffer} is being auto-generated.
-	 * If true (default: false), the buffer will retain a handler to the given
-	 * {@link ModelAttributeSpec.data} array and can be later conveniently
-	 * updated via {@link WebGLArrayBuffer.update}.
-	 *
-	 * @defaultValue false
-	 */
-	retain?: boolean;
 }
 
 export interface InstancingSpec {
-	attribs: IObjectOf<ModelAttributeSpec>;
+	attribs: ModelAttributeSpecs;
 	num: number;
 }
+
+export interface UncompiledInstancingSpec {
+	attribs: UncompiledModelAttributeSpecs;
+	num: number;
+}
+
+export interface TransformFeedbackSpec {
+	feedback?: WebGLTransformFeedback;
+	buffers: TransformFeedbackBufferSpec[];
+}
+
+export type TransformFeedbackBufferSpec = BaseWebGLBufferSpec<AttribBufferData>;

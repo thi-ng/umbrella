@@ -1,10 +1,11 @@
 // SPDX-License-Identifier: Apache-2.0
-import type { IBind, IRelease } from "@thi.ng/api";
+import type { GLType, IBind, IRelease, Type, TypedArray } from "@thi.ng/api";
 import type { ITexture } from "./texture.js";
 
 export type IndexBufferData = Uint16Array | Uint32Array;
 
 export interface IWebGLBuffer<T> extends IBind<void>, IRelease {
+	buffer: WebGLBuffer;
 	set(data: T, mode?: GLenum): void;
 	setChunk(data: T, byteOffset: number): void;
 	update(): void;
@@ -24,26 +25,40 @@ export interface IRenderBuffer extends IBind<void>, IRelease {
 	height: number;
 }
 
-export interface IndexBufferSpec {
+export interface BaseWebGLBufferSpec<T extends TypedArray> {
 	/**
-	 * Backing WebGLBuffer instance. Usually this will be
-	 * auto-initialized by `makeBuffersInSpec`
+	 * Backing {@link WebGLArrayBuffer} instance. Usually this will be
+	 * auto-initialized by {@link compileModel}.
 	 */
-	buffer?: IWebGLBuffer<IndexBufferData>;
+	buffer?: IWebGLBuffer<T>;
 	/**
 	 * Raw attribute data from which `buffer` will be initialized
 	 */
-	data: IndexBufferData;
+	data?: T;
 	/**
-	 * Only used if {@link IndexBufferSpec.buffer} is being auto-generated.
+	 * Attribute's WebGL data type.
+	 *
+	 * @defaultValue gl.FLOAT
+	 */
+	type?: Type | GLType;
+	/**
+	 * WebGL buffer mode
+	 *
+	 * @defaultValue gl.STATIC_DRAW
+	 */
+	mode?: GLenum;
+	/**
+	 * Only used if {@link BaseWebGLBufferSpec.buffer} is being auto-generated.
 	 * If true (default: false), the buffer will retain a handler to the given
-	 * {@link IndexBufferSpec.data} array and can be later conveniently
+	 * {@link BaseWebGLBufferSpec.data} array and can be later conveniently
 	 * updated via {@link WebGLArrayBuffer.update}.
 	 *
 	 * @defaultValue false
 	 */
 	retain?: boolean;
 }
+
+export interface IndexBufferSpec extends BaseWebGLBufferSpec<IndexBufferData> {}
 
 export interface FboOpts {
 	/**
