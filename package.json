@@ -10,7 +10,7 @@
 		"bun-types": "^1.4.5",
 		"esbuild": "^0.28.2",
 		"html-minifier-terser": "^7.2.0",
-		"prettier": "^3.9.10",
+		"prettier": "^3.10.3",
 		"tools": "workspace:^",
 		"typedoc": "^0.28.20",
 		"typescript": "^6.0.3"

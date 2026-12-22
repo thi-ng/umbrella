@@ -1,0 +1,7197 @@
+[
+	{
+		"id": "@thi.ng/adjacency",
+		"desc": "Sparse & bitwise adjacency matrices, lists and selected traversal algorithms for directed & undirected graphs",
+		"tags": [
+			"adjacency",
+			"bidirectional",
+			"binary",
+			"dag",
+			"datastructure",
+			"degree",
+			"directed",
+			"graph",
+			"laplacian",
+			"list",
+			"matrix",
+			"neighborhood",
+			"path",
+			"query",
+			"search",
+			"span",
+			"sparse",
+			"tree",
+			"typescript",
+			"undirected",
+			"valence",
+			"vertex"
+		]
+	},
+	{
+		"id": "@thi.ng/api",
+		"desc": "Common, generic types, interfaces & mixins",
+		"tags": [
+			"constants",
+			"decorators",
+			"generic",
+			"interfaces",
+			"mixins",
+			"typedarray",
+			"types",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/arcball",
+		"desc": "3D arcball controller for intuitive click & drag gesture-based camera view rotations. Quaternion-based.",
+		"tags": [
+			"3d",
+			"arcball",
+			"gesture",
+			"interactive",
+			"matrix",
+			"quaternion",
+			"rotation",
+			"typescript",
+			"ui"
+		]
+	},
+	{
+		"id": "@thi.ng/args",
+		"desc": "Declarative, functional CLI argument/options parser, app framework, arg value coercions, multi/sub-commands, usage generation, error handling etc.",
+		"tags": [
+			"ansi",
+			"argument",
+			"cli",
+			"coerce",
+			"color",
+			"conversion",
+			"declarative",
+			"functional",
+			"hex",
+			"logger",
+			"no-browser",
+			"nodejs",
+			"parser",
+			"tuple",
+			"typescript",
+			"validate"
+		]
+	},
+	{
+		"id": "@thi.ng/arrays",
+		"desc": "Array / Arraylike utilities",
+		"tags": [
+			"aos",
+			"array",
+			"binary",
+			"distance",
+			"fill",
+			"floyd-rivest",
+			"fuzzy",
+			"levenshtein",
+			"lookup",
+			"permutation",
+			"range",
+			"search",
+			"sequence",
+			"shuffle",
+			"sort",
+			"swap",
+			"swizzle",
+			"topology",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/associative",
+		"desc": "ES Map/Set-compatible implementations with customizable equality semantics & supporting operations",
+		"tags": [
+			"cache",
+			"datastructure",
+			"difference",
+			"equality",
+			"hash",
+			"intersection",
+			"join",
+			"map",
+			"object",
+			"set",
+			"sparse",
+			"trie",
+			"typescript",
+			"union"
+		]
+	},
+	{
+		"id": "@thi.ng/atom",
+		"desc": "Mutable wrappers for nested immutable values with optional undo/redo history and transaction support",
+		"tags": [
+			"clojure",
+			"cursor",
+			"datastructure",
+			"history",
+			"immutable",
+			"object",
+			"path",
+			"redo",
+			"state",
+			"subscription",
+			"transaction",
+			"typescript",
+			"undo",
+			"wrapper"
+		]
+	},
+	{
+		"id": "@thi.ng/axidraw",
+		"desc": "Minimal AxiDraw plotter/drawing machine controller for Node.js",
+		"tags": [
+			"2d",
+			"async",
+			"axidraw",
+			"driver",
+			"geometry",
+			"io",
+			"logger",
+			"no-browser",
+			"nodejs",
+			"penplotter",
+			"polyline",
+			"serialport",
+			"typescript"
+		],
+		"img": "axidraw/axiscape-1280.jpg"
+	},
+	{
+		"id": "@thi.ng/base-n",
+		"desc": "Arbitrary base-n conversions w/ presets for base8/16/32/36/58/62/64/83/85, support for bigints and encoding/decoding of byte arrays",
+		"tags": [
+			"array",
+			"base10",
+			"base16",
+			"base26",
+			"base32",
+			"base36",
+			"base58",
+			"base62",
+			"base64",
+			"base8",
+			"base83",
+			"base85",
+			"bigint",
+			"binary",
+			"conversion",
+			"decode",
+			"encode",
+			"string",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/bench",
+		"desc": "Async/sync benchmarking & profiling utilities with various statistics & formatters (CSV, JSON, Markdown etc.)",
+		"tags": [
+			"async",
+			"benchmark",
+			"bigint",
+			"csv",
+			"format",
+			"functional",
+			"markdown",
+			"measure",
+			"statistics",
+			"table",
+			"time",
+			"timestamp",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/bencode",
+		"desc": "Bencode binary encoder / decoder with optional UTF8 encoding & floating point support",
+		"tags": [
+			"array",
+			"bencode",
+			"binary",
+			"decode",
+			"encode",
+			"fileformat",
+			"transducer",
+			"typescript",
+			"utf8"
+		]
+	},
+	{
+		"id": "@thi.ng/bidir-index",
+		"desc": "Bi-directional index mapping arbitrary keys to numeric IDs & vice versa",
+		"tags": [
+			"bidirectional",
+			"datastructure",
+			"decode",
+			"encode",
+			"identifier",
+			"invert",
+			"iterator",
+			"keys",
+			"map",
+			"number",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/binary",
+		"desc": "100+ assorted binary / bitwise operations, conversions, utilities, lookup tables",
+		"tags": [
+			"8bit",
+			"16bit",
+			"32bit",
+			"64bit",
+			"align",
+			"binary",
+			"conversion",
+			"count",
+			"dataview",
+			"float",
+			"graycode",
+			"integer",
+			"logic",
+			"lut",
+			"mask",
+			"math",
+			"shift",
+			"splat",
+			"swap",
+			"swizzle",
+			"typedarray",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/bitfield",
+		"desc": "1D / 2D bit field implementations",
+		"tags": [
+			"1d",
+			"2d",
+			"array",
+			"binary",
+			"bitfield",
+			"datastructure",
+			"matrix",
+			"typedarray",
+			"typescript",
+			"vector"
+		]
+	},
+	{
+		"id": "@thi.ng/bitstream",
+		"desc": "ES6 iterator based read/write bit streams with support for variable word widths",
+		"tags": [
+			"binary",
+			"datastructure",
+			"iterator",
+			"stream",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/block-fs",
+		"desc": "Customizable block-based storage, adapters & file system layer",
+		"tags": [
+			"async",
+			"binary",
+			"block",
+			"cli",
+			"conversion",
+			"file",
+			"filesystem",
+			"memory",
+			"memory-mapped",
+			"mime",
+			"nodejs",
+			"path",
+			"storage",
+			"typedarray",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/blurhash",
+		"desc": "Fast, optimized TS implementation of the Wolt Blurhash algorithm",
+		"tags": [
+			"blur",
+			"blurhash",
+			"canvas",
+			"color",
+			"decode",
+			"encode",
+			"image",
+			"pixel",
+			"typescript"
+		],
+		"img": "blurhash/thumb.png"
+	},
+	{
+		"id": "@thi.ng/boids",
+		"desc": "n-dimensional boids simulation with modular behavior system",
+		"tags": [
+			"2d",
+			"3d",
+			"acceleration",
+			"agent",
+			"align",
+			"attractor",
+			"behavior",
+			"boids",
+			"braitenberg",
+			"constraint",
+			"flocking",
+			"follow",
+			"force",
+			"modular",
+			"nd",
+			"particles",
+			"path",
+			"physics",
+			"points",
+			"polygon",
+			"polyline",
+			"separation",
+			"simulation",
+			"spatial",
+			"steering",
+			"time",
+			"typescript",
+			"vector"
+		]
+	},
+	{
+		"id": "@thi.ng/buffers",
+		"desc": "General purpose and generic read/write buffer implementations with different behaviors/orderings",
+		"tags": [
+			"behavior",
+			"buffer",
+			"dropping",
+			"fifo",
+			"lifo",
+			"ring",
+			"sliding-window",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/cache",
+		"desc": "In-memory cache implementations with ES6 Map-like API and different eviction strategies",
+		"tags": [
+			"acceleration",
+			"cache",
+			"datastructure",
+			"lru",
+			"map",
+			"mru",
+			"tlru",
+			"ttl",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/canvas",
+		"desc": "Canvas creation & HDPI support helpers",
+		"tags": [
+			"browser",
+			"canvas",
+			"hdpi",
+			"html",
+			"pixel",
+			"retina",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/cellular",
+		"desc": "Highly customizable 1D cellular automata, shared env, multiple rules, arbitrary sized/shaped neighborhoods, short term memory, cell states etc.",
+		"tags": [
+			"1d",
+			"automata",
+			"bigint",
+			"cellular",
+			"evolutionary",
+			"generative",
+			"kernel",
+			"neighborhood",
+			"pixel",
+			"rulebased",
+			"simulation",
+			"typescript"
+		],
+		"img": "cellular/hero.png"
+	},
+	{
+		"id": "@thi.ng/checks",
+		"desc": "Collection of 70+ type, feature & value checks",
+		"tags": [
+			"async",
+			"detect",
+			"feature",
+			"functional",
+			"reflect",
+			"predicate",
+			"typescript",
+			"validate"
+		]
+	},
+	{
+		"id": "@thi.ng/color",
+		"desc": "Array-based color types, CSS parsing, conversions, transformations, declarative theme generation, gradients, presets",
+		"tags": [
+			"color",
+			"conversion",
+			"cosine",
+			"css",
+			"distance",
+			"filter",
+			"gamma",
+			"generator",
+			"gradient",
+			"hcy",
+			"hsi",
+			"hsl",
+			"hsv",
+			"interpolation",
+			"iterator",
+			"lab",
+			"lch",
+			"matrix",
+			"oklab",
+			"palette",
+			"random",
+			"rgb",
+			"sort",
+			"srgb",
+			"swatches",
+			"theme",
+			"typescript",
+			"xyy",
+			"xyz",
+			"ycbcr",
+			"ycc"
+		]
+	},
+	{
+		"id": "@thi.ng/color-palettes",
+		"desc": "Collection of 200+ image based color themes & composable theme query filters",
+		"tags": [
+			"color",
+			"css",
+			"dominant",
+			"image",
+			"palette",
+			"rgb",
+			"swatches",
+			"theme",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/colored-noise",
+		"desc": "Customizable O(1) ES6 generators for colored noise",
+		"tags": [
+			"1d",
+			"blue",
+			"brown",
+			"fft",
+			"filter",
+			"generator",
+			"green",
+			"noise",
+			"random",
+			"red",
+			"sample",
+			"spectrum",
+			"typescript",
+			"white"
+		]
+	},
+	{
+		"id": "@thi.ng/column-store",
+		"desc": "In-memory column store database with customizable column types, extensible query engine with support for nested queries, bitfield indexing for query acceleration, JSON serialization with optional RLE compression",
+		"tags": [
+			"acceleration",
+			"binary",
+			"bitmap",
+			"column",
+			"compression",
+			"database",
+			"indexed",
+			"intersection",
+			"json",
+			"memory",
+			"nested",
+			"predicate",
+			"query",
+			"rle",
+			"set",
+			"tree",
+			"typedarray",
+			"typescript",
+			"union"
+		]
+	},
+	{
+		"id": "@thi.ng/compare",
+		"desc": "Comparators with support for types implementing the @thi.ng/api/ICompare interface",
+		"tags": [
+			"comparator",
+			"sort",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/complex",
+		"desc": "Array-based complex number algebra",
+		"tags": [
+			"algebra",
+			"complex",
+			"math",
+			"number",
+			"trigonometry",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/compose",
+		"desc": "Optimized functional composition helpers",
+		"tags": [
+			"async",
+			"composition",
+			"functional",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/csp",
+		"desc": "Primitives & operators for Communicating Sequential Processes based on async/await and async iterables",
+		"tags": [
+			"async",
+			"blocking",
+			"channel",
+			"communication",
+			"csp",
+			"datastructure",
+			"iterator",
+			"merge",
+			"multiplex",
+			"multitasking",
+			"pipeline",
+			"promise",
+			"pubsub",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/csv",
+		"desc": "Customizable, transducer-based CSV parser/object mapper and transformer",
+		"tags": [
+			"csv",
+			"fileformat",
+			"parser",
+			"string",
+			"transducer",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/date",
+		"desc": "Datetime types, relative dates, math, iterators, composable formatters, locales",
+		"tags": [
+			"datastructure",
+			"date",
+			"format",
+			"i18n",
+			"interval",
+			"iterator",
+			"math",
+			"offset",
+			"parser",
+			"precision",
+			"relative",
+			"smpte",
+			"string",
+			"time",
+			"typescript",
+			"utc"
+		]
+	},
+	{
+		"id": "@thi.ng/dcons",
+		"desc": "Double-linked lists with comprehensive set of operations (incl. optional self-organizing behaviors)",
+		"tags": [
+			"acceleration",
+			"datastructure",
+			"heuristic",
+			"iterator",
+			"linkedlist",
+			"list",
+			"queue",
+			"self-organizing",
+			"stack",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/defmulti",
+		"desc": "Dynamic, extensible multiple dispatch via user supplied dispatch function.",
+		"tags": [
+			"agent",
+			"arity",
+			"clojure",
+			"functional",
+			"hierarchy",
+			"inheritance",
+			"multiple-dispatch",
+			"polymorphic",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/dgraph",
+		"desc": "Type-agnostic directed acyclic graph (DAG) & graph operations",
+		"tags": [
+			"adjacency",
+			"dag",
+			"datastructure",
+			"dependency",
+			"graph",
+			"query",
+			"sort",
+			"topology",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/dgraph-dot",
+		"desc": "Customizable Graphviz DOT serialization for @thi.ng/dgraph",
+		"tags": [
+			"2d",
+			"dependency",
+			"export",
+			"fileformat",
+			"graph",
+			"graphviz",
+			"typescript",
+			"visualization"
+		]
+	},
+	{
+		"id": "@thi.ng/diff",
+		"desc": "Customizable diff implementations for arrays (sequential) & objects (associative), with or without linear edit logs",
+		"tags": [
+			"array",
+			"diff",
+			"edit",
+			"object",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/disjoint-set",
+		"desc": "TypedArray-based disjoint set implementation with quick union & path compression",
+		"tags": [
+			"datastructure",
+			"disjoint-set",
+			"graph",
+			"query",
+			"set",
+			"typedarray",
+			"typescript",
+			"unionfind"
+		]
+	},
+	{
+		"id": "@thi.ng/distance",
+		"desc": "N-dimensional distance metrics & K-nearest neighborhoods for point queries",
+		"tags": [
+			"2d",
+			"3d",
+			"4d",
+			"distance",
+			"eucledian",
+			"haversine",
+			"jaccard",
+			"k-nearest",
+			"manhattan",
+			"metric",
+			"nd",
+			"neighborhood",
+			"points",
+			"query",
+			"region",
+			"spatial",
+			"typescript",
+			"vector"
+		]
+	},
+	{
+		"id": "@thi.ng/distance-transform",
+		"desc": "Binary image to Distance Field transformation",
+		"tags": [
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/dl-asset",
+		"desc": "Canvas, video recording & file asset download helpers for web apps",
+		"tags": [
+			"browser",
+			"canvas",
+			"download",
+			"file",
+			"mediarecorder",
+			"mime",
+			"typescript",
+			"video"
+		]
+	},
+	{
+		"id": "@thi.ng/dlogic",
+		"desc": "Assorted digital logic ops / constructs",
+		"tags": [
+			"boolean",
+			"digital",
+			"functional",
+			"logic",
+			"simulation",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/dot",
+		"desc": "Graphviz document abstraction & serialization to DOT format",
+		"tags": [
+			"2d",
+			"export",
+			"fileformat",
+			"graph",
+			"graphviz",
+			"style",
+			"typescript",
+			"visualization"
+		]
+	},
+	{
+		"id": "@thi.ng/dsp",
+		"desc": "Composable signal generators, oscillators, filters, FFT, spectrum, windowing & related DSP utils",
+		"tags": [
+			"allpass",
+			"analysis",
+			"audio",
+			"biquad",
+			"channel",
+			"clipping",
+			"composition",
+			"datastructure",
+			"delay",
+			"dsp",
+			"envelope",
+			"feedback",
+			"fft",
+			"filter",
+			"frequency",
+			"generator",
+			"impulse",
+			"iterator",
+			"lfo",
+			"math",
+			"noise",
+			"oscillator",
+			"signal",
+			"svf",
+			"synthesis",
+			"typescript",
+			"waveform",
+			"waveshaper",
+			"windowing"
+		],
+		"img": "dsp/dsf-allpass1.png"
+	},
+	{
+		"id": "@thi.ng/dsp-io-wav",
+		"desc": "WAV file format generation",
+		"tags": [
+			"16bit",
+			"24bit",
+			"32bit",
+			"8bit",
+			"audio",
+			"binary",
+			"channel",
+			"dsp",
+			"export",
+			"fileformat",
+			"mono",
+			"stereo",
+			"typescript",
+			"wav"
+		]
+	},
+	{
+		"id": "@thi.ng/dual-algebra",
+		"desc": "Multivariate dual number algebra, automatic differentiation",
+		"tags": [
+			"algebra",
+			"datastructure",
+			"derivative",
+			"descend",
+			"differentiation",
+			"dual",
+			"gradient",
+			"math",
+			"multivariate",
+			"typescript",
+			"vector"
+		]
+	},
+	{
+		"id": "@thi.ng/dynvar",
+		"desc": "Dynamically scoped variable bindings",
+		"tags": [
+			"clojure",
+			"datastructure",
+			"dynamic",
+			"scope",
+			"state",
+			"typescript",
+			"variable"
+		]
+	},
+	{
+		"id": "@thi.ng/ecs",
+		"desc": "Entity Component System based around typed arrays & sparse sets",
+		"tags": [
+			"acceleration",
+			"animation",
+			"aos",
+			"array",
+			"cache",
+			"component",
+			"data-oriented",
+			"datastructure",
+			"ecs",
+			"entity",
+			"memory",
+			"memory-mapped",
+			"typedarray",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/egf",
+		"desc": "Extensible Graph Format",
+		"tags": [
+			"conversion",
+			"datastructure",
+			"fileformat",
+			"graph",
+			"graphviz",
+			"json",
+			"linked-data",
+			"lpg",
+			"rdf",
+			"semantic-web",
+			"tags",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/emoji",
+		"desc": "Bi-directional lookup tables mapping emoji names & their characters",
+		"tags": [
+			"bidirectional",
+			"database",
+			"emoji",
+			"lut",
+			"name",
+			"shortcode",
+			"typescript",
+			"unicode"
+		]
+	},
+	{
+		"id": "@thi.ng/equiv",
+		"desc": "Extensible deep value equivalence checking for any data types",
+		"tags": [
+			"array",
+			"deep",
+			"equality",
+			"map",
+			"object",
+			"set",
+			"typescript",
+			"value-semantics"
+		]
+	},
+	{
+		"id": "@thi.ng/errors",
+		"desc": "Custom error types and error factory functions",
+		"tags": [
+			"assert",
+			"errors",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/expose",
+		"desc": "Conditional global variable exposition",
+		"tags": [
+			"global",
+			"scope",
+			"typescript",
+			"variable"
+		]
+	},
+	{
+		"id": "@thi.ng/fibers",
+		"desc": "Process hierarchies & operators for cooperative multitasking",
+		"tags": [
+			"blocking",
+			"buffer",
+			"cancel",
+			"channel",
+			"communication",
+			"composition",
+			"coroutines",
+			"csp",
+			"event",
+			"fiber",
+			"fork-join",
+			"generator",
+			"logger",
+			"multitasking",
+			"process",
+			"promise",
+			"scheduler",
+			"shuffle",
+			"time",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/file-io",
+		"desc": "Assorted file I/O utils (w/ logging support) for NodeJS/Bun",
+		"tags": [
+			"async",
+			"delete",
+			"directory",
+			"file",
+			"hash",
+			"iterator",
+			"json",
+			"logger",
+			"no-browser",
+			"nodejs",
+			"stream",
+			"text",
+			"typescript",
+			"watch"
+		]
+	},
+	{
+		"id": "@thi.ng/fuzzy",
+		"desc": "Fuzzy logic operators & configurable rule inferencing engine",
+		"tags": [
+			"agent",
+			"functional",
+			"fuzzy",
+			"inference",
+			"logic",
+			"math",
+			"rule",
+			"t-norm",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/fuzzy-viz",
+		"desc": "Visualization, instrumentation & introspection utils for @thi.ng/fuzzy",
+		"tags": [
+			"area",
+			"ascii",
+			"debug",
+			"fuzzy",
+			"hiccup",
+			"inspect",
+			"instrumentation",
+			"logic",
+			"plot",
+			"svg",
+			"typescript",
+			"visualization"
+		]
+	},
+	{
+		"id": "@thi.ng/geom",
+		"desc": "Functional, polymorphic API for 2D geometry types & SVG generation",
+		"tags": [
+			"2d",
+			"3d",
+			"analysis",
+			"arc",
+			"area",
+			"bbox",
+			"bezier",
+			"centroid",
+			"circle",
+			"clipping",
+			"conversion",
+			"datastructure",
+			"edge",
+			"ellipse",
+			"geometry",
+			"graph",
+			"graphics",
+			"group",
+			"intersection",
+			"parser",
+			"path",
+			"polygon",
+			"polyline",
+			"polymorphic",
+			"sample",
+			"scatter",
+			"shape",
+			"spline",
+			"svg",
+			"tessellation",
+			"triangulation",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/geom-accel",
+		"desc": "n-D spatial indexing data structures with a shared ES6 Map/Set-like API",
+		"tags": [
+			"2d",
+			"3d",
+			"acceleration",
+			"datastructure",
+			"graphics",
+			"grid",
+			"kd-tree",
+			"map",
+			"nd",
+			"octtree",
+			"points",
+			"quadtree",
+			"query",
+			"set",
+			"spatial",
+			"tree",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/geom-arc",
+		"desc": "2D circular / elliptic arc operations",
+		"tags": [
+			"2d",
+			"arc",
+			"bbox",
+			"circle",
+			"circumcenter",
+			"clipping",
+			"ellipse",
+			"geometry",
+			"interpolation",
+			"sample",
+			"shape",
+			"svg",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/geom-axidraw",
+		"desc": "Conversion and preparation of thi.ng/geom shapes & shape groups to/from AxiDraw pen plotter draw commands",
+		"tags": [
+			"2d",
+			"arc",
+			"axidraw",
+			"bezier",
+			"circle",
+			"clipping",
+			"conversion",
+			"cubic",
+			"curve",
+			"ellipse",
+			"geometry",
+			"group",
+			"iterator",
+			"path",
+			"penplotter",
+			"points",
+			"polygon",
+			"polyline",
+			"polymorphic",
+			"quadratic",
+			"sample",
+			"shape",
+			"sort",
+			"triangle",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/geom-clip-line",
+		"desc": "2D line clipping (Liang-Barsky)",
+		"tags": [
+			"2d",
+			"bbox",
+			"clipping",
+			"geometry",
+			"graphics",
+			"liang-barsky",
+			"line",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/geom-clip-poly",
+		"desc": "2D polygon clipping / offsetting (Sutherland-Hodgeman, Grainer-Hormann)",
+		"tags": [
+			"2d",
+			"bbox",
+			"clipping",
+			"convex",
+			"geometry",
+			"graphics",
+			"offset",
+			"polygon",
+			"rect",
+			"sutherland-hodgeman",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/geom-closest-point",
+		"desc": "2D / 3D closest point / proximity helpers",
+		"tags": [
+			"2d",
+			"3d",
+			"bbox",
+			"circle",
+			"distance",
+			"ellipse",
+			"geometry",
+			"line",
+			"points",
+			"polygon",
+			"polyline",
+			"proximity",
+			"rect",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/geom-fuzz",
+		"desc": "Highly configurable, fuzzy line & polygon creation with presets and composable fill & stroke styles. Canvas & SVG support",
+		"tags": [
+			"2d",
+			"animation",
+			"canvas",
+			"datastructure",
+			"dots",
+			"drawing",
+			"fuzzy",
+			"geometry",
+			"graphics",
+			"hatching",
+			"hiccup",
+			"noise",
+			"npr",
+			"polygon",
+			"random",
+			"shape",
+			"svg",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/geom-hull",
+		"desc": "Fast 2D convex hull (Graham Scan)",
+		"tags": [
+			"2d",
+			"convex",
+			"geometry",
+			"graphics",
+			"hull",
+			"points",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/geom-io-obj",
+		"desc": "Wavefront OBJ parser (& exporter soon)",
+		"tags": [
+			"3d",
+			"async",
+			"datastructure",
+			"fileformat",
+			"geometry",
+			"iterator",
+			"mesh",
+			"obj",
+			"parser",
+			"points",
+			"polygon",
+			"polyline",
+			"stream",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/geom-isec",
+		"desc": "2D/3D shape intersection checks",
+		"tags": [
+			"2d",
+			"3d",
+			"bbox",
+			"circle",
+			"geometry",
+			"intersection",
+			"line",
+			"ray",
+			"rect",
+			"sphere",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/geom-isoline",
+		"desc": "Fast 2D contour line extraction / generation",
+		"tags": [
+			"2d",
+			"binary",
+			"clipping",
+			"contours",
+			"isoline",
+			"iterator",
+			"marchingsquares",
+			"polygon",
+			"threshold",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/geom-mesh",
+		"desc": "Mesh data structures with support for incremental construction, spatial indexing, conversion/serialization for thi.ng/webgl",
+		"tags": [
+			"3d",
+			"accel",
+			"geometry",
+			"indexed",
+			"mesh",
+			"normal",
+			"spatial",
+			"typescript",
+			"uv",
+			"vertex",
+			"weld"
+		]
+	},
+	{
+		"id": "@thi.ng/geom-poly-utils",
+		"desc": "2D polygon/polyline analysis & processing utilities",
+		"tags": [
+			"2d",
+			"area",
+			"bbox",
+			"centroid",
+			"circumcenter",
+			"geometry",
+			"perimeter",
+			"polygon",
+			"polyline",
+			"triangle",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/geom-resample",
+		"desc": "Customizable nD polyline interpolation, re-sampling, splitting & nearest point computation",
+		"tags": [
+			"2d",
+			"3d",
+			"curve",
+			"datastructure",
+			"distance",
+			"geometry",
+			"interpolation",
+			"line",
+			"nd",
+			"points",
+			"polygon",
+			"polyline",
+			"proximity",
+			"sample",
+			"tangent",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/geom-sdf",
+		"desc": "2D Signed Distance Field creation from @thi.ng/geom shapes, conversions, sampling, combinators",
+		"tags": [
+			"2d",
+			"arc",
+			"bezier",
+			"circle",
+			"conversion",
+			"distance",
+			"field",
+			"geometry",
+			"line",
+			"rect",
+			"sdf",
+			"shape",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/geom-splines",
+		"desc": "nD cubic & quadratic curve analysis, conversion, interpolation, splitting",
+		"tags": [
+			"2d",
+			"3d",
+			"arc",
+			"bbox",
+			"bezier",
+			"conversion",
+			"cubic",
+			"curve",
+			"ellipse",
+			"geometry",
+			"interpolation",
+			"nd",
+			"proximity",
+			"quadratic",
+			"sample",
+			"shape",
+			"spline",
+			"split",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/geom-subdiv-curve",
+		"desc": "Freely customizable, iterative nD subdivision curves for open / closed geometries",
+		"tags": [
+			"2d",
+			"3d",
+			"bezier",
+			"chaikin",
+			"cubic",
+			"curve",
+			"iterative",
+			"polyline",
+			"recursion",
+			"spline",
+			"subdivision",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/geom-tessellate",
+		"desc": "2D/3D convex polygon tessellators",
+		"tags": [
+			"2d",
+			"3d",
+			"convex",
+			"geometry",
+			"polygon",
+			"recursion",
+			"shape",
+			"subdivision",
+			"tessellation",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/geom-trace-bitmap",
+		"desc": "Bitmap image to hairline vector and point cloud conversions",
+		"tags": [
+			"bitmap",
+			"conversion",
+			"image",
+			"line",
+			"pixel",
+			"pointcloud",
+			"trace",
+			"typescript",
+			"vector"
+		]
+	},
+	{
+		"id": "@thi.ng/geom-voronoi",
+		"desc": "Fast, incremental 2D Delaunay & Voronoi mesh implementation",
+		"tags": [
+			"2d",
+			"bbox",
+			"clipping",
+			"datastructure",
+			"delaunay",
+			"dual",
+			"edge",
+			"geometry",
+			"graph",
+			"incremental",
+			"mesh",
+			"quadedge",
+			"typescript",
+			"voronoi"
+		]
+	},
+	{
+		"id": "@thi.ng/geom-webgl",
+		"desc": "WebGL geometry/shape conversion & interop",
+		"tags": [
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/gp",
+		"desc": "Genetic programming helpers & strategies (tree based & multi-expression programming)",
+		"tags": [
+			"agent",
+			"array",
+			"ast",
+			"codegen",
+			"crossover",
+			"datastructure",
+			"evolutionary",
+			"generative",
+			"genetic",
+			"mep",
+			"multi-expression",
+			"mutation",
+			"phenotype",
+			"self-organizing",
+			"tree",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/grid-iterators",
+		"desc": "2D grid and shape iterators w/ multiple orderings",
+		"tags": [
+			"2d",
+			"binary",
+			"circle",
+			"clipping",
+			"diagonal",
+			"floodfill",
+			"grid",
+			"hilbert",
+			"iterator",
+			"line",
+			"morton",
+			"random",
+			"spiral",
+			"typescript",
+			"z-curve",
+			"zigzag"
+		]
+	},
+	{
+		"id": "@thi.ng/hdiff",
+		"desc": "String diffing w/ hiccup output for further processing, e.g. with @thi.ng/hdom, @thi.ng/hiccup. Includes CLI util to generate HTML, with theme support and code folding",
+		"tags": [
+			"cli",
+			"css",
+			"diff",
+			"file",
+			"git",
+			"hiccup",
+			"html",
+			"theme",
+			"tool",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/hdom",
+		"desc": "Lightweight vanilla ES6 UI component trees with customizable branch-local behaviors",
+		"tags": [
+			"array",
+			"browser",
+			"component",
+			"datadriven",
+			"declarative",
+			"diff",
+			"dom",
+			"functional",
+			"ioc",
+			"iterator",
+			"reactive",
+			"tree",
+			"typescript",
+			"ui",
+			"vdom"
+		]
+	},
+	{
+		"id": "@thi.ng/hdom-canvas",
+		"desc": "@thi.ng/hdom component wrapper for declarative canvas scenegraphs",
+		"tags": [
+			"array",
+			"browser",
+			"canvas",
+			"circle",
+			"datadriven",
+			"drawing",
+			"graphics",
+			"hdom",
+			"hiccup",
+			"scenegraph",
+			"tree",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/hdom-components",
+		"desc": "Raw, skinnable UI & SVG components for @thi.ng/hdom",
+		"tags": [
+			"browser",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/hdom-mock",
+		"desc": "Mock base implementation for @thi.ng/hdom API",
+		"tags": [
+			"datastructure",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/heaps",
+		"desc": "Various heap implementations for arbitrary values and with customizable ordering",
+		"tags": [
+			"array",
+			"d-heap",
+			"datastructure",
+			"heap",
+			"pairing-heap",
+			"priority-queue",
+			"sort",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/hex",
+		"desc": "Hex string formatters for 4/8/16/24/32/48/64bit words, hexdump formatting of binary data",
+		"tags": [
+			"base16",
+			"binary",
+			"format",
+			"hex",
+			"hexdump",
+			"string",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/hiccup",
+		"desc": "HTML/SVG/XML serialization of nested data structures, iterables & closures",
+		"tags": [
+			"array",
+			"clojure",
+			"component",
+			"export",
+			"fileformat",
+			"functional",
+			"hiccup",
+			"html",
+			"iterator",
+			"json",
+			"svg",
+			"template",
+			"tree",
+			"typescript",
+			"xml"
+		]
+	},
+	{
+		"id": "@thi.ng/hiccup-canvas",
+		"desc": "Hiccup shape tree renderer for vanilla Canvas 2D contexts",
+		"tags": [
+			"2d",
+			"arc",
+			"array",
+			"bezier",
+			"blend",
+			"canvas",
+			"circle",
+			"conversion",
+			"declarative",
+			"drawing",
+			"gradient",
+			"graphics",
+			"group",
+			"hiccup",
+			"particles",
+			"scenegraph",
+			"svg",
+			"tree",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/hiccup-carbon-icons",
+		"desc": "Full set of IBM's Carbon icons in hiccup format",
+		"tags": [
+			"graphics",
+			"hdom",
+			"hiccup",
+			"ibm",
+			"icon",
+			"svg",
+			"typescript",
+			"ui"
+		]
+	},
+	{
+		"id": "@thi.ng/hiccup-css",
+		"desc": "CSS from nested JS data structures",
+		"tags": [
+			"array",
+			"browser",
+			"codegen",
+			"component",
+			"css",
+			"dsl",
+			"export",
+			"fileformat",
+			"hiccup",
+			"json",
+			"typescript",
+			"ui"
+		]
+	},
+	{
+		"id": "@thi.ng/hiccup-html",
+		"desc": "100+ type-checked HTML5 element functions for @thi.ng/hiccup related infrastructure",
+		"tags": [
+			"browser",
+			"component",
+			"dsl",
+			"fileformat",
+			"hiccup",
+			"html",
+			"typecheck",
+			"typescript",
+			"ui",
+			"wrapper"
+		]
+	},
+	{
+		"id": "@thi.ng/hiccup-html-parse",
+		"desc": "Well-formed HTML parsing and customizable transformation to nested JS arrays in @thi.ng/hiccup format",
+		"tags": [
+			"ast",
+			"hiccup",
+			"html",
+			"parser",
+			"tree",
+			"typescript",
+			"xml"
+		]
+	},
+	{
+		"id": "@thi.ng/hiccup-markdown",
+		"desc": "Markdown parser & serializer from/to Hiccup format",
+		"tags": [
+			"ast",
+			"conversion",
+			"dom",
+			"export",
+			"fileformat",
+			"hiccup",
+			"markdown",
+			"parser",
+			"transducer",
+			"tree",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/hiccup-sanitize",
+		"desc": "Helper package to remove user defined attributes and elements from a @thi.ng/hiccup tree",
+		"tags": [
+			"dom",
+			"hiccup",
+			"html",
+			"sanitize",
+			"tree",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/hiccup-svg",
+		"desc": "SVG element functions for @thi.ng/hiccup & related tooling",
+		"tags": [
+			"arc",
+			"bezier",
+			"circle",
+			"color",
+			"conversion",
+			"export",
+			"fileformat",
+			"gradient",
+			"hdom",
+			"hiccup",
+			"shape",
+			"svg",
+			"tree",
+			"typescript",
+			"ui",
+			"visualization",
+			"xml"
+		]
+	},
+	{
+		"id": "@thi.ng/idgen",
+		"desc": "Generator of opaque numeric identifiers with optional support for ID versioning and efficient re-use",
+		"tags": [
+			"binary",
+			"counter",
+			"datastructure",
+			"free-list",
+			"identifier",
+			"typescript",
+			"version"
+		]
+	},
+	{
+		"id": "@thi.ng/iges",
+		"desc": "IGES 5.3 serializer for (currently only) polygonal geometry, both open & closed",
+		"tags": [
+			"2d",
+			"bezier",
+			"export",
+			"fileformat",
+			"geometry",
+			"graphics",
+			"iges",
+			"polygon",
+			"polyline",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/imago",
+		"desc": "JSON & API-based declarative and extensible image processing trees/pipelines",
+		"tags": [
+			"avif",
+			"batch",
+			"bitmap",
+			"blur",
+			"color",
+			"composition",
+			"conversion",
+			"crop",
+			"dither",
+			"exif",
+			"fileformat",
+			"gif",
+			"grayscale",
+			"icc",
+			"image",
+			"jpeg",
+			"nested",
+			"no-browser",
+			"nodejs",
+			"pipeline",
+			"png",
+			"process",
+			"resize",
+			"svg",
+			"tiff",
+			"tool",
+			"transformation",
+			"tree",
+			"typescript",
+			"webp"
+		]
+	},
+	{
+		"id": "@thi.ng/imgui",
+		"desc": "Immediate mode GUI with flexible state handling & data only shape output",
+		"tags": [
+			"browser",
+			"canvas",
+			"component",
+			"datastructure",
+			"gui",
+			"hiccup",
+			"imgui",
+			"typescript",
+			"ui"
+		]
+	},
+	{
+		"id": "@thi.ng/interceptors",
+		"desc": "Interceptor based event bus, side effect & immutable state handling",
+		"tags": [
+			"async",
+			"browser",
+			"event",
+			"functional",
+			"queue",
+			"side-effect",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/intervals",
+		"desc": "Closed/open/semi-open interval data type, queries & operations",
+		"tags": [
+			"1d",
+			"datastructure",
+			"difference",
+			"intersection",
+			"interval",
+			"math",
+			"parser",
+			"query",
+			"typescript",
+			"union"
+		]
+	},
+	{
+		"id": "@thi.ng/k-means",
+		"desc": "k-means & k-medians with customizable distance functions and centroid initializations for n-D vectors",
+		"tags": [
+			"centroid",
+			"cluster",
+			"distance",
+			"eucledian",
+			"haversine",
+			"k-means",
+			"k-means++",
+			"k-medians",
+			"mean",
+			"median",
+			"nd",
+			"partition",
+			"self-organizing",
+			"typescript"
+		],
+		"img": "examples/kmeans-viz.jpg"
+	},
+	{
+		"id": "@thi.ng/ksuid",
+		"desc": "Configurable K-sortable unique IDs, ULIDs, binary & base-N encoded, 32/48/64bit time resolutions",
+		"tags": [
+			"32bit",
+			"64bit",
+			"base62",
+			"bigint",
+			"binary",
+			"bytes",
+			"cli",
+			"crypto",
+			"database",
+			"dynamodb",
+			"encode",
+			"epoch",
+			"generator",
+			"id",
+			"millisecond",
+			"random",
+			"sort",
+			"timestamp",
+			"tool",
+			"typescript",
+			"ulid",
+			"uuid"
+		]
+	},
+	{
+		"id": "@thi.ng/layout",
+		"desc": "Configurable nested 2D grid layout generators",
+		"tags": [
+			"2d",
+			"align",
+			"datastructure",
+			"design",
+			"grid",
+			"gui",
+			"layout",
+			"recursion",
+			"tree",
+			"typescript",
+			"ui"
+		]
+	},
+	{
+		"id": "@thi.ng/leaky-bucket",
+		"desc": "Configurable, counter-based Leaky Bucket abstractions for generalized rate-limiting purposes",
+		"tags": [
+			"associative",
+			"bucket",
+			"counter",
+			"datastructure",
+			"map",
+			"rate-limit",
+			"time",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/leb128",
+		"desc": "WASM based LEB128 encoder / decoder (signed & unsigned)",
+		"tags": [
+			"64bit",
+			"bigint",
+			"binary",
+			"conversion",
+			"integer",
+			"interop",
+			"typedarray",
+			"typescript",
+			"varint",
+			"wasm",
+			"zig"
+		]
+	},
+	{
+		"id": "@thi.ng/lispy",
+		"desc": "Lightweight, extensible, interpreted Lisp-style DSL for embedding in other projects",
+		"tags": [
+			"array",
+			"clojure",
+			"composition",
+			"dsl",
+			"functional",
+			"interpreter",
+			"language",
+			"lisp",
+			"parser",
+			"regexp",
+			"runtime",
+			"s-expression",
+			"string",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/logger",
+		"desc": "Basis types for arbitrary & hierarchical logging",
+		"tags": [
+			"console",
+			"filter",
+			"hierarchy",
+			"logger",
+			"memory",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/lowdisc",
+		"desc": "n-dimensional low-discrepancy sequence generators/iterators",
+		"tags": [
+			"golden-ratio",
+			"halton",
+			"iterator",
+			"kronecker",
+			"low-discrepancy",
+			"monte-carlo",
+			"nd",
+			"plastic-number",
+			"random",
+			"sample",
+			"sequence",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/lsys",
+		"desc": "Functional, extensible L-System architecture w/ support for probabilistic rules",
+		"tags": [
+			"1d",
+			"2d",
+			"3d",
+			"datastructure",
+			"generative",
+			"geometry",
+			"l-system",
+			"probabilistic",
+			"random",
+			"rulebased",
+			"turtle",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/malloc",
+		"desc": "ArrayBuffer based malloc() impl for hybrid JS/WASM use cases, based on thi.ng/tinyalloc",
+		"tags": [
+			"acceleration",
+			"align",
+			"allocator",
+			"array",
+			"datastructure",
+			"interop",
+			"memory",
+			"memory-mapped",
+			"pool",
+			"simd",
+			"typedarray",
+			"typescript",
+			"wasm"
+		]
+	},
+	{
+		"id": "@thi.ng/markdown-table",
+		"desc": "Markdown table formatter/generator with support for column alignments",
+		"tags": [
+			"align",
+			"ascii",
+			"fileformat",
+			"format",
+			"generator",
+			"markdown",
+			"table",
+			"text",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/math",
+		"desc": "Assorted common math functions & utilities",
+		"tags": [
+			"animation",
+			"bezier",
+			"cubic",
+			"easing",
+			"hermite",
+			"interpolation",
+			"interval",
+			"math",
+			"prime",
+			"quadratic",
+			"smoothmax",
+			"smoothstep",
+			"solver",
+			"trigonometry",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/matrices",
+		"desc": "Matrix & quaternion operations for 2D/3D geometry processing",
+		"tags": [
+			"2d",
+			"3d",
+			"algebra",
+			"array",
+			"codegen",
+			"conversion",
+			"frustum",
+			"geometry",
+			"invert",
+			"linear",
+			"lookat",
+			"math",
+			"matrix",
+			"ortho",
+			"perspective",
+			"projection",
+			"quaternion",
+			"rotation",
+			"shear",
+			"skew",
+			"typescript",
+			"vector",
+			"webgl"
+		]
+	},
+	{
+		"id": "@thi.ng/memoize",
+		"desc": "Function memoization with configurable caching and support for async functions",
+		"tags": [
+			"async",
+			"cache",
+			"functional",
+			"memoization",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/meta-css",
+		"desc": "Data-driven CSS framework codegen, transpiler & bundler",
+		"tags": [
+			"browser",
+			"bun",
+			"bundler",
+			"cli",
+			"codegen",
+			"compiler",
+			"component",
+			"css",
+			"export",
+			"fileformat",
+			"generative",
+			"generator",
+			"json",
+			"no-browser",
+			"tool",
+			"transpiler",
+			"typescript",
+			"ui"
+		]
+	},
+	{
+		"id": "@thi.ng/metrics",
+		"desc": "Utilities for computing & aggregating value metrics (mean, median, min/max, sd), incl. support for circular domains",
+		"tags": [
+			"aggregation",
+			"circular",
+			"interval",
+			"mean",
+			"median",
+			"range",
+			"standard-deviation",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/mime",
+		"desc": "650+ file extension to MIME type mappings, based on mime-db",
+		"tags": [
+			"conversion",
+			"database",
+			"fileformat",
+			"mime",
+			"mimedb",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/morton",
+		"desc": "Z-order curve / Morton encoding, decoding & range extraction for arbitrary dimensions",
+		"tags": [
+			"2d",
+			"3d",
+			"acceleration",
+			"bbox",
+			"bigint",
+			"binary",
+			"conversion",
+			"datastructure",
+			"decode",
+			"encode",
+			"hash",
+			"morton",
+			"nd",
+			"query",
+			"sort",
+			"spatial",
+			"typescript",
+			"z-curve"
+		]
+	},
+	{
+		"id": "@thi.ng/msgpack",
+		"desc": "Small & fast msgpack serialization & deserialization",
+		"tags": [
+			"binary",
+			"decode",
+			"encode",
+			"fileformat",
+			"msgpack",
+			"typescript",
+			"utf8"
+		]
+	},
+	{
+		"id": "@thi.ng/object-utils",
+		"desc": "Utilities for manipulating plain JS objects & maps",
+		"tags": [
+			"conversion",
+			"invert",
+			"keys",
+			"map",
+			"merge",
+			"object",
+			"partition",
+			"rename",
+			"select",
+			"sort",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/oquery",
+		"desc": "Datalog-inspired, optimized pattern/predicate query engine for JS objects & arrays of objects",
+		"tags": [
+			"array",
+			"datalog",
+			"graph",
+			"intersection",
+			"object",
+			"pattern",
+			"predicate",
+			"query",
+			"select",
+			"triples",
+			"typescript",
+			"union",
+			"wildcard"
+		]
+	},
+	{
+		"id": "@thi.ng/parse",
+		"desc": "Purely functional parser combinators & AST generation for generic inputs",
+		"tags": [
+			"ast",
+			"combinator",
+			"compiler",
+			"composition",
+			"datastructure",
+			"dsl",
+			"functional",
+			"grammar",
+			"parser",
+			"peg",
+			"recursion",
+			"regexp",
+			"string",
+			"text",
+			"tree",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/paths",
+		"desc": "Immutable, optimized and optionally typed path-based object property / array accessors with structural sharing",
+		"tags": [
+			"array",
+			"clojure",
+			"datastructure",
+			"deep",
+			"delete",
+			"immutable",
+			"nested",
+			"object",
+			"path",
+			"property",
+			"setter",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/pixel",
+		"desc": "Typedarray integer & float pixel buffers w/ customizable formats, blitting, drawing, convolution",
+		"tags": [
+			"16bit",
+			"24bit",
+			"32bit",
+			"8bit",
+			"aces",
+			"alpha",
+			"array",
+			"binary",
+			"blend",
+			"blit",
+			"canvas",
+			"channel",
+			"color",
+			"conversion",
+			"datastructure",
+			"filter",
+			"float",
+			"format",
+			"grayscale",
+			"hdr",
+			"image",
+			"interpolation",
+			"palette",
+			"pixel",
+			"resize",
+			"rgb565",
+			"sample",
+			"tonemap",
+			"typedarray",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/pixel-analysis",
+		"desc": "Image color & feature analysis utilities",
+		"tags": [
+			"analysis",
+			"area",
+			"color",
+			"contrast",
+			"dominant",
+			"edge",
+			"gradient",
+			"grayscale",
+			"hsv",
+			"hue",
+			"luminance",
+			"mean",
+			"oklch",
+			"rgb",
+			"saturation",
+			"standard-deviation",
+			"statistics",
+			"temperature",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/pixel-convolve",
+		"desc": "Extensible bitmap image convolution, kernel presets, normal map & image pyramid generation",
+		"tags": [
+			"blur",
+			"channel",
+			"convolution",
+			"edge",
+			"float",
+			"gaussian",
+			"kernel",
+			"mean",
+			"normal",
+			"pixel",
+			"pool",
+			"pyramid",
+			"resize",
+			"sample",
+			"sharpen",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/pixel-dither",
+		"desc": "Extensible image dithering w/ various algorithm presets",
+		"tags": [
+			"1bit",
+			"2bit",
+			"4bit",
+			"8bit",
+			"dither",
+			"image",
+			"kernel",
+			"palette",
+			"pixel",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/pixel-dominant-colors",
+		"desc": "k-means based dominant color extraction from images/pixel buffers",
+		"tags": [
+			"analysis",
+			"cluster",
+			"color",
+			"dominant",
+			"image",
+			"k-means",
+			"mean",
+			"median",
+			"palette",
+			"quantize",
+			"typescript"
+		],
+		"img": "pixel/dominant-colors-01.jpg"
+	},
+	{
+		"id": "@thi.ng/pixel-flow",
+		"desc": "Naive, lightweight CPU-based dense optical flow implementation",
+		"tags": [
+			"analysis",
+			"grayscale",
+			"image",
+			"field",
+			"flow",
+			"interpolation",
+			"optical",
+			"typescript",
+			"vector",
+			"video"
+		]
+	},
+	{
+		"id": "@thi.ng/pixel-io-geotiff",
+		"desc": "GeoTIFF reader support for @thi.ng/pixel",
+		"tags": [
+			"conversion",
+			"dem",
+			"fileformat",
+			"float",
+			"geotiff",
+			"gis",
+			"grayscale",
+			"image",
+			"pixel",
+			"terrain",
+			"tiff",
+			"typescript"
+		],
+		"img": "pixel-io-geotiff/20230109-n45w121-crop-1280.jpg"
+	},
+	{
+		"id": "@thi.ng/pixel-io-netpbm",
+		"desc": "Multi-format NetPBM reader & writer support for @thi.ng/pixel",
+		"tags": [
+			"16bit",
+			"1bit",
+			"24bit",
+			"8bit",
+			"binary",
+			"bitmap",
+			"color",
+			"fileformat",
+			"grayscale",
+			"image",
+			"pbm",
+			"pixel",
+			"rgb",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/pixel-io-pfm",
+		"desc": "Portable FloatMap image format support for @thi.ng/pixel",
+		"tags": [
+			"binary",
+			"color",
+			"fileformat",
+			"float",
+			"image",
+			"pfm",
+			"pixel",
+			"rgb",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/pixel-io-tiff",
+		"desc": "Basic TIFF image format support for @thi.ng/pixel",
+		"tags": [
+			"16bit",
+			"24bit",
+			"32bit",
+			"8bit",
+			"binary",
+			"color",
+			"compression",
+			"deflate",
+			"exif",
+			"fileformat",
+			"gps",
+			"grayscale",
+			"image",
+			"metadata",
+			"parser",
+			"pixel",
+			"rgb",
+			"tiff",
+			"tiles",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/pointfree",
+		"desc": "Pointfree functional composition / Forth style stack execution engine",
+		"tags": [
+			"binary",
+			"composition",
+			"concatenative",
+			"dataflow",
+			"datastructure",
+			"dsl",
+			"forth",
+			"functional",
+			"pipeline",
+			"pointfree",
+			"stack",
+			"transformation",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/pointfree-lang",
+		"desc": "Forth style syntax layer/compiler & CLI for the @thi.ng/pointfree DSL",
+		"tags": [
+			"ast",
+			"cli",
+			"compiler",
+			"concatenative",
+			"dataflow",
+			"dsl",
+			"forth",
+			"functional",
+			"grammar",
+			"language",
+			"parser",
+			"peg",
+			"pipeline",
+			"pointfree",
+			"rpn",
+			"syntax",
+			"tool",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/poisson",
+		"desc": "nD Stratified grid and Poisson-disc sampling w/ support for spatial density functions and custom PRNGs",
+		"tags": [
+			"2d",
+			"3d",
+			"density",
+			"grid",
+			"nd",
+			"noise",
+			"points",
+			"poisson",
+			"random",
+			"sample",
+			"scatter",
+			"stratified",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/porter-duff",
+		"desc": "Porter-Duff operators for packed ints & float-array alpha compositing",
+		"tags": [
+			"alpha",
+			"blend",
+			"channel",
+			"color",
+			"composition",
+			"float",
+			"image",
+			"pixel",
+			"porter-duff",
+			"premultiply",
+			"rgb",
+			"typescript"
+		],
+		"img": "porter-duff/porter-duff2.png"
+	},
+	{
+		"id": "@thi.ng/prefixes",
+		"desc": "50+ Linked Data vocabulary prefixes and their namespace URLs",
+		"tags": [
+			"linked-data",
+			"namespace",
+			"prefix",
+			"rdf",
+			"semantic-web",
+			"uri",
+			"vocabulary",
+			"xml"
+		]
+	},
+	{
+		"id": "@thi.ng/proctext",
+		"desc": "Extensible procedural text generation engine with dynamic, mutable state, indirection, randomizable & recursive variable expansions",
+		"tags": [
+			"ast",
+			"bindings",
+			"generative",
+			"generator",
+			"grammar",
+			"parser",
+			"recursion",
+			"rewrite",
+			"syntax",
+			"template",
+			"text",
+			"typescript",
+			"variable"
+		]
+	},
+	{
+		"id": "@thi.ng/quad-edge",
+		"desc": "Quadedge data structure after Guibas & Stolfi",
+		"tags": [
+			"2d",
+			"3d",
+			"adjacency",
+			"datastructure",
+			"dual",
+			"geometry",
+			"graph",
+			"mesh",
+			"quadedge",
+			"topology",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/ramp",
+		"desc": "Extensible keyframe interpolation/tweening of arbitrary, nested types",
+		"tags": [
+			"1d",
+			"2d",
+			"3d",
+			"4d",
+			"animation",
+			"cubic",
+			"curve",
+			"datastructure",
+			"envelope",
+			"hermite",
+			"interpolation",
+			"interval",
+			"keyframe",
+			"linear",
+			"lut",
+			"nd",
+			"nested",
+			"object",
+			"ramp",
+			"spline",
+			"timeline",
+			"tween",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/random",
+		"desc": "Pseudo-random number generators w/ unified API, distributions, weighted choices, ID generation",
+		"tags": [
+			"binary",
+			"crypto",
+			"datastructure",
+			"distribution",
+			"exponential",
+			"gaussian",
+			"generator",
+			"geometric",
+			"normal",
+			"prng",
+			"random",
+			"typedarray",
+			"typescript",
+			"uniform",
+			"weighted"
+		]
+	},
+	{
+		"id": "@thi.ng/random-fxhash",
+		"desc": "@thi.ng/random compatible wrapper & utilities for fxhash's PRNG",
+		"tags": [
+			"fxhash",
+			"prng",
+			"random",
+			"typescript",
+			"wrapper"
+		]
+	},
+	{
+		"id": "@thi.ng/range-coder",
+		"desc": "Binary data range encoder / decoder",
+		"tags": [
+			"array",
+			"binary",
+			"compression",
+			"entropy",
+			"packer",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/rasterize",
+		"desc": "Headless 2D shape drawing, filling & rasterization for arbitrary targets/purposes (no canvas required)",
+		"tags": [
+			"2d",
+			"bitmap",
+			"circle",
+			"clipping",
+			"drawing",
+			"floodfill",
+			"grid",
+			"iterator",
+			"line",
+			"pattern",
+			"pixel",
+			"polygon",
+			"polyline",
+			"rect",
+			"shader",
+			"shape",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/rdom",
+		"desc": "Lightweight, reactive, VDOM-less UI/DOM components with async lifecycle and @thi.ng/hiccup compatible",
+		"tags": [
+			"async",
+			"browser",
+			"compiler",
+			"component",
+			"css",
+			"datastructure",
+			"diff",
+			"dom",
+			"hiccup",
+			"html",
+			"lifecycle",
+			"list",
+			"reactive",
+			"rstream",
+			"svg",
+			"tree",
+			"typescript",
+			"ui",
+			"wrapper"
+		]
+	},
+	{
+		"id": "@thi.ng/rdom-canvas",
+		"desc": "@thi.ng/rdom component wrapper for @thi.ng/hiccup-canvas and declarative canvas drawing",
+		"tags": [
+			"animation",
+			"browser",
+			"canvas",
+			"component",
+			"declarative",
+			"graphics",
+			"hiccup",
+			"rdom",
+			"reactive",
+			"scenegraph",
+			"typescript",
+			"ui",
+			"wrapper"
+		]
+	},
+	{
+		"id": "@thi.ng/rdom-components",
+		"desc": "Collection of unstyled, customizable components for @thi.ng/rdom",
+		"tags": [
+			"browser",
+			"component",
+			"dom",
+			"hiccup",
+			"html",
+			"rdom",
+			"reactive",
+			"rstream",
+			"typescript",
+			"ui"
+		]
+	},
+	{
+		"id": "@thi.ng/rdom-forms",
+		"desc": "Data-driven declarative & extensible HTML form generation",
+		"tags": [
+			"browser",
+			"component",
+			"declarative",
+			"dom",
+			"form",
+			"hiccup",
+			"html",
+			"rdom",
+			"reactive",
+			"rstream",
+			"typescript",
+			"ui"
+		]
+	},
+	{
+		"id": "@thi.ng/resolve-map",
+		"desc": "DAG resolution of vanilla objects & arrays with internally linked values",
+		"tags": [
+			"configuration",
+			"dag",
+			"datastructure",
+			"graph",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/rle-pack",
+		"desc": "Binary run-length encoding packer w/ flexible repeat bit widths and a naive RLE encoder/decoder for arrays of arbitrary typed values",
+		"tags": [
+			"array",
+			"binary",
+			"compression",
+			"packer",
+			"rle",
+			"typescript",
+			"wordsize"
+		]
+	},
+	{
+		"id": "@thi.ng/router",
+		"desc": "Generic trie-based router with support for wildcards, route param validation/coercion, auth",
+		"tags": [
+			"browser",
+			"datastructure",
+			"declarative",
+			"history",
+			"html",
+			"parametric",
+			"pattern",
+			"router",
+			"server",
+			"spa",
+			"trie",
+			"typescript",
+			"ui",
+			"validate",
+			"wildcard"
+		]
+	},
+	{
+		"id": "@thi.ng/rstream",
+		"desc": "Reactive streams & subscription primitives for constructing dataflow graphs / pipelines",
+		"tags": [
+			"async",
+			"datastructure",
+			"event",
+			"fork-join",
+			"graph",
+			"pipeline",
+			"pubsub",
+			"reactive",
+			"rstream",
+			"state",
+			"stream",
+			"subscription",
+			"transducer",
+			"transformation",
+			"typescript",
+			"worker"
+		]
+	},
+	{
+		"id": "@thi.ng/rstream-csp",
+		"desc": "@thi.ng/csp bridge module for @thi.ng/rstream",
+		"tags": [
+			"async",
+			"csp",
+			"reactive",
+			"rstream",
+			"stream",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/rstream-dot",
+		"desc": "Graphviz DOT conversion of @thi.ng/rstream dataflow graph topologies",
+		"tags": [
+			"conversion",
+			"dataflow",
+			"fileformat",
+			"graph",
+			"graphviz",
+			"reactive",
+			"rstream",
+			"stream",
+			"topology",
+			"typescript",
+			"visualization"
+		]
+	},
+	{
+		"id": "@thi.ng/rstream-gestures",
+		"desc": "Unified mouse, mouse wheel & multi-touch event stream abstraction",
+		"tags": [
+			"animation",
+			"dataflow",
+			"event",
+			"interactive",
+			"mouse",
+			"mousewheel",
+			"multitouch",
+			"reactive",
+			"rstream",
+			"stream",
+			"touch",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/rstream-graph",
+		"desc": "Declarative dataflow graph construction for @thi.ng/rstream",
+		"tags": [
+			"animation",
+			"async",
+			"compute",
+			"dataflow",
+			"datastructure",
+			"graph",
+			"reactive",
+			"rstream",
+			"stream",
+			"topology",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/rstream-log",
+		"desc": "Structured, multilevel & hierarchical loggers based on @thi.ng/rstream",
+		"tags": [
+			"datastructure",
+			"hierarchy",
+			"logger",
+			"multiplex",
+			"pipeline",
+			"rstream",
+			"stream",
+			"transducer",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/rstream-log-file",
+		"desc": "File output handler for structured, multilevel & hierarchical loggers based on @thi.ng/rstream",
+		"tags": [
+			"file",
+			"logger",
+			"nodejs",
+			"output",
+			"rstream",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/rstream-query",
+		"desc": "@thi.ng/rstream based triple store & reactive query engine",
+		"tags": [
+			"database",
+			"dataflow",
+			"datalog",
+			"datastructure",
+			"graph",
+			"query",
+			"reactive",
+			"rstream",
+			"semantic-web",
+			"stream",
+			"subscription",
+			"triples",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/sax",
+		"desc": "Transducer-based, SAX-like, non-validating, speedy & tiny XML parser",
+		"tags": [
+			"async",
+			"fsm",
+			"parser",
+			"transducer",
+			"tree",
+			"typescript",
+			"xml"
+		]
+	},
+	{
+		"id": "@thi.ng/scenegraph",
+		"desc": "Extensible 2D/3D scene graph with @thi.ng/hiccup-canvas support",
+		"tags": [
+			"2d",
+			"3d",
+			"animation",
+			"canvas",
+			"datastructure",
+			"scenegraph",
+			"tree",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/seq",
+		"desc": "Various implementations of the @thi.ng/api `ISeq` interface / sequence abstraction",
+		"tags": [
+			"clojure",
+			"datastructure",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/server",
+		"desc": "Minimal HTTP server with declarative routing, static file serving and freely extensible via pre/post interceptors",
+		"tags": [
+			"cookie",
+			"compression",
+			"file",
+			"formdata",
+			"headers",
+			"http",
+			"https",
+			"interceptors",
+			"logger",
+			"multipart",
+			"nodejs",
+			"querystring",
+			"security",
+			"server",
+			"session",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/sexpr",
+		"desc": "Extensible S-Expression parser & runtime infrastructure",
+		"tags": [
+			"ast",
+			"clojure",
+			"dsl",
+			"interpreter",
+			"lisp",
+			"parser",
+			"runtime",
+			"s-expression",
+			"tokenizer",
+			"typescript",
+			"wasm"
+		]
+	},
+	{
+		"id": "@thi.ng/shader-ast",
+		"desc": "DSL to define shader code in TypeScript and cross-compile to GLSL, JS and other targets",
+		"tags": [
+			"ast",
+			"canvas",
+			"codegen",
+			"compiler",
+			"dag",
+			"datastructure",
+			"dce",
+			"dsl",
+			"glsl",
+			"gpgpu",
+			"interval",
+			"optimization",
+			"shader",
+			"shader-ast",
+			"tree",
+			"tree-shaking",
+			"typecheck",
+			"typescript",
+			"webgl"
+		]
+	},
+	{
+		"id": "@thi.ng/shader-ast-glsl",
+		"desc": "Customizable GLSL codegen for @thi.ng/shader-ast",
+		"tags": [
+			"ast",
+			"canvas",
+			"codegen",
+			"dsl",
+			"glsl",
+			"gpgpu",
+			"shader",
+			"shader-ast",
+			"typescript",
+			"webgl"
+		]
+	},
+	{
+		"id": "@thi.ng/shader-ast-js",
+		"desc": "Customizable JS codegen, compiler & runtime for @thi.ng/shader-ast",
+		"tags": [
+			"2d",
+			"3d",
+			"4d",
+			"ast",
+			"canvas",
+			"codegen",
+			"compiler",
+			"dsl",
+			"emulator",
+			"glsl",
+			"headless",
+			"pixel",
+			"render",
+			"rgb565",
+			"runtime",
+			"shader",
+			"shader-ast",
+			"texture",
+			"transpiler",
+			"typescript",
+			"webgl"
+		]
+	},
+	{
+		"id": "@thi.ng/shader-ast-optimize",
+		"desc": "Shader AST code/tree optimization passes/strategies",
+		"tags": [
+			"ast",
+			"compiler",
+			"constant-folding",
+			"optimization",
+			"rewrite",
+			"shader",
+			"shader-ast",
+			"tree",
+			"typescript",
+			"webgl"
+		]
+	},
+	{
+		"id": "@thi.ng/shader-ast-stdlib",
+		"desc": "Function collection for modular GPGPU / shader programming with @thi.ng/shader-ast",
+		"tags": [
+			"ast",
+			"blend",
+			"blur",
+			"canvas",
+			"codegen",
+			"dsl",
+			"easing",
+			"fog",
+			"functional",
+			"glsl",
+			"gpgpu",
+			"higher-order",
+			"inline",
+			"interval",
+			"kernel",
+			"lighting",
+			"math",
+			"matrix",
+			"noise",
+			"random",
+			"raymarch",
+			"rgb",
+			"sdf",
+			"shader",
+			"texture",
+			"typescript",
+			"webgl"
+		]
+	},
+	{
+		"id": "@thi.ng/simd",
+		"desc": "WASM based SIMD vector operations for batch processing",
+		"tags": [
+			"acceleration",
+			"array",
+			"assemblyscript",
+			"data-oriented",
+			"interval",
+			"simd",
+			"soa",
+			"typedarray",
+			"typescript",
+			"vector",
+			"wasm"
+		]
+	},
+	{
+		"id": "@thi.ng/soa",
+		"desc": "SOA & AOS memory mapped structured views with optional & extensible serialization",
+		"tags": [
+			"acceleration",
+			"aos",
+			"array",
+			"binary",
+			"data-oriented",
+			"datastructure",
+			"interop",
+			"layout",
+			"memory-mapped",
+			"simd",
+			"soa",
+			"typedarray",
+			"typescript",
+			"wasm",
+			"webgl"
+		]
+	},
+	{
+		"id": "@thi.ng/sorted-map",
+		"desc": "Skiplist-based sorted map & set implementation",
+		"tags": [
+			"datastructure",
+			"equality",
+			"iterator",
+			"keys",
+			"map",
+			"query",
+			"set",
+			"skiplist",
+			"sort",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/sparse",
+		"desc": "Sparse vector & matrix implementations",
+		"tags": [
+			"adjacency",
+			"coo",
+			"csc",
+			"csr",
+			"datastructure",
+			"graph",
+			"matrix",
+			"sparse",
+			"typescript",
+			"vector"
+		]
+	},
+	{
+		"id": "@thi.ng/sparse-set",
+		"desc": "TypedArray-based sparse set implementations with extended ES Set API",
+		"tags": [
+			"binary",
+			"datastructure",
+			"identifier",
+			"iterator",
+			"set",
+			"sparse",
+			"typedarray",
+			"typescript",
+			"unique"
+		]
+	},
+	{
+		"id": "@thi.ng/strings",
+		"desc": "Various string formatting & utility functions",
+		"tags": [
+			"ansi",
+			"balance",
+			"composition",
+			"conversion",
+			"cursor",
+			"escape",
+			"float",
+			"format",
+			"functional",
+			"hex",
+			"hollerith",
+			"interpolation",
+			"number",
+			"padding",
+			"percent",
+			"radix",
+			"slugify",
+			"split",
+			"string",
+			"tab",
+			"text",
+			"trim",
+			"typescript",
+			"unicode",
+			"utf8",
+			"validate",
+			"wordwrap"
+		]
+	},
+	{
+		"id": "@thi.ng/system",
+		"desc": "Minimal and explicit dependency-injection & lifecycle container for stateful app components",
+		"tags": [
+			"clojure",
+			"component",
+			"dag",
+			"datastructure",
+			"dependency",
+			"graph",
+			"ioc",
+			"lifecycle",
+			"sort",
+			"topology",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/tangle",
+		"desc": "Literate programming code block tangling / codegen utility, inspired by org-mode & noweb",
+		"tags": [
+			"cli",
+			"codegen",
+			"generator",
+			"literate-programming",
+			"markdown",
+			"org-mode",
+			"parser",
+			"rewrite",
+			"tangle",
+			"template",
+			"text",
+			"tool",
+			"transclusion",
+			"typescript",
+			"variable"
+		]
+	},
+	{
+		"id": "@thi.ng/tensors",
+		"desc": "0D/1D/2D/3D/4D tensors with extensible polymorphic operations and customizable storage",
+		"tags": [
+			"1d",
+			"2d",
+			"3d",
+			"4d",
+			"activation",
+			"algebra",
+			"array",
+			"blur",
+			"broadcast",
+			"conversion",
+			"convolution",
+			"data-oriented",
+			"datastructure",
+			"decomposition",
+			"detect",
+			"diagonal",
+			"dotproduct",
+			"edge",
+			"equality",
+			"filter",
+			"gaussian",
+			"gradient",
+			"interval",
+			"math",
+			"matrix",
+			"memory-mapped",
+			"nd",
+			"polymorphic",
+			"pool",
+			"presets",
+			"random",
+			"smoothstep",
+			"step",
+			"svd",
+			"tensor",
+			"typedarray",
+			"typescript",
+			"vector"
+		]
+	},
+	{
+		"id": "@thi.ng/text-analysis",
+		"desc": "Text tokenization, transformation & analysis transducers, utilities, stop words, porter stemming, vector encodings, similarities",
+		"tags": [
+			"analysis",
+			"centroid",
+			"cluster",
+			"composition",
+			"decode",
+			"dense",
+			"encode",
+			"frequency",
+			"functional",
+			"histogram",
+			"k-means",
+			"ngram",
+			"pipeline",
+			"similarity",
+			"sparse",
+			"stem",
+			"text",
+			"tf-idf",
+			"tokenizer",
+			"transducer",
+			"typescript",
+			"vocabulary",
+			"vector"
+		]
+	},
+	{
+		"id": "@thi.ng/text-canvas",
+		"desc": "Text based canvas, drawing, plotting, tables with arbitrary formatting (incl. ANSI/HTML)",
+		"tags": [
+			"16bit",
+			"24bit",
+			"4bit",
+			"8bit",
+			"ansi",
+			"area",
+			"array",
+			"ascii",
+			"bar",
+			"binary",
+			"bitmap",
+			"blit",
+			"braille",
+			"canvas",
+			"circle",
+			"clipping",
+			"color",
+			"datastructure",
+			"dataviz",
+			"drawing",
+			"format",
+			"image",
+			"line",
+			"plot",
+			"rect",
+			"rgb",
+			"shape",
+			"table",
+			"text",
+			"theme",
+			"typescript",
+			"visualization",
+			"wordwrap"
+		]
+	},
+	{
+		"id": "@thi.ng/text-format",
+		"desc": "Customizable color text formatting with presets for ANSI & HTML",
+		"tags": [
+			"16bit",
+			"4bit",
+			"8bit",
+			"ansi",
+			"color",
+			"css",
+			"format",
+			"html",
+			"presets",
+			"rgb565",
+			"text",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/text-format-image",
+		"desc": "Bitmap image formatting for CLI/Terminal",
+		"tags": [
+			"ansi",
+			"bitmap",
+			"buffer",
+			"cli",
+			"conversion",
+			"format",
+			"image",
+			"jpeg",
+			"png",
+			"pixel",
+			"sixel",
+			"text",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/timestamp",
+		"desc": "Timestamp getter wrapping (in order of preference) `process.hrtime.bigint()`, `performance.now()` or `Date.now()`",
+		"tags": [
+			"benchmark",
+			"bigint",
+			"measure",
+			"millisecond",
+			"nanosecond",
+			"time",
+			"timestamp",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/timestep",
+		"desc": "Deterministic fixed timestep simulation updates with state interpolation",
+		"tags": [
+			"deterministic",
+			"fractional",
+			"interpolation",
+			"physics",
+			"simulation",
+			"time",
+			"typescript",
+			"vector"
+		]
+	},
+	{
+		"id": "@thi.ng/transclude",
+		"desc": "Extensible functional template engine for text document generation, incl. various high-level Markdown features",
+		"tags": [
+			"functional",
+			"generator",
+			"json",
+			"markdown",
+			"no-browser",
+			"nodejs",
+			"npm",
+			"parser",
+			"template",
+			"text",
+			"tool",
+			"transclusion",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/transducers",
+		"desc": "Collection of ~170 lightweight, composable transducers, reducers, generators, iterators for functional data transformations",
+		"tags": [
+			"1d",
+			"2d",
+			"3d",
+			"array",
+			"benchmark",
+			"clojure",
+			"composition",
+			"convolution",
+			"cycle",
+			"filter",
+			"flatten",
+			"frequency",
+			"functional",
+			"fuzzy",
+			"generator",
+			"group",
+			"histogram",
+			"interleave",
+			"interpolation",
+			"iterator",
+			"kernel",
+			"nd",
+			"partition",
+			"permutation",
+			"pipeline",
+			"random",
+			"range",
+			"reducer",
+			"sample",
+			"set",
+			"sliding-window",
+			"stream",
+			"throttle",
+			"time",
+			"transducer",
+			"transformation",
+			"tween",
+			"typescript",
+			"wordwrap"
+		]
+	},
+	{
+		"id": "@thi.ng/transducers-async",
+		"desc": "Async versions of various highly composable transducers, reducers and iterators",
+		"tags": [
+			"async",
+			"composition",
+			"cycle",
+			"functional",
+			"generator",
+			"infinite",
+			"iterator",
+			"lazy",
+			"multitasking",
+			"partition",
+			"pipeline",
+			"reducer",
+			"stream",
+			"throttle",
+			"time",
+			"transducer",
+			"transformation",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/transducers-binary",
+		"desc": "Binary data related transducers & reducers",
+		"tags": [
+			"array",
+			"base64",
+			"binary",
+			"decode",
+			"encode",
+			"hexdump",
+			"iterator",
+			"partition",
+			"stream",
+			"transducer",
+			"typedarray",
+			"typescript",
+			"utf8"
+		]
+	},
+	{
+		"id": "@thi.ng/transducers-fsm",
+		"desc": "Transducer-based Finite State Machine transformer",
+		"tags": [
+			"fsm",
+			"transducer",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/transducers-hdom",
+		"desc": "Transducer based UI updater for @thi.ng/hdom",
+		"tags": [
+			"diff",
+			"hdom",
+			"rstream",
+			"transducer",
+			"typescript",
+			"ui",
+			"vdom"
+		]
+	},
+	{
+		"id": "@thi.ng/transducers-patch",
+		"desc": "Reducers for patch-based, immutable-by-default array & object editing",
+		"tags": [
+			"array",
+			"diff",
+			"immutable",
+			"object",
+			"patch",
+			"transducer",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/transducers-stats",
+		"desc": "Transducers for statistical / technical analysis",
+		"tags": [
+			"analysis",
+			"array",
+			"average",
+			"bollinger",
+			"donchian",
+			"ema",
+			"interval",
+			"macd",
+			"math",
+			"mean",
+			"momentum",
+			"moving-average",
+			"roc",
+			"sma",
+			"standard-deviation",
+			"statistics",
+			"stochastic",
+			"trix",
+			"typescript",
+			"wma"
+		]
+	},
+	{
+		"id": "@thi.ng/trie",
+		"desc": "Trie-based ES6-like Map data structures with prefix search/query support",
+		"tags": [
+			"associative",
+			"datastructure",
+			"iterator",
+			"keys",
+			"map",
+			"prefix",
+			"query",
+			"search",
+			"set",
+			"string",
+			"text",
+			"tree",
+			"trie",
+			"typescript"
+		]
+	},
+	{
+		"id": "@thi.ng/tsne",
+		"desc": "Highly configurable t-SNE implementation for arbitrary dimensions",
+		"tags": [
+			"2d",
+			"3d",
+			"cluster",
+			"compression",
+			"dataviz",
+			"nd",
+			"tsne",
+			"typescript",
+			"vector",
+			"visualization"
+		]
+	},
+	{
+		"id": "@thi.ng/unionstruct",
+		"desc": "C-style struct, union and bitfield read/write views of ArrayBuffers",
+		"tags": [
+			"align",
+			"aos",
+			"array",
+			"binary",
+			"bitfield",
+			"c",
+			"codegen",
+			"cpp",
+			"datastructure",
+			"interop",
+			"struct",
+			"typedarray",
+			"typescript",
+			"union",
+			"wasm"
+		]
+	},
+	{
+		"id": "@thi.ng/units",
+		"desc": "Extensible SI unit creation, conversions, quantities & calculations, CLI calculator (incl. Lisp-like DSL and ~170 predefined units & constants)",
+		"tags": [
+			"acceleration",
+			"angle",
+			"area",
+			"bits",
+			"bytes",
+			"calculation",
+			"capacitance",
+			"cli",
+			"conversion",
+			"current",
+			"dsl",
+			"energy",
+			"force",
+			"frequency",
+			"length",
+			"lisp",
+			"mass",
+			"math",
+			"power",
+			"resistance",
+			"s-expression",
+			"si",
+			"speed",
+			"symbolic",
+			"temperature",
+			"time",
+			"typescript",
+			"units",
+			"velocity",
+			"voltage",
+			"volume"
+		]
+	},
+	{
+		"id": "@thi.ng/uuid",
+		"desc": "Fast binary & string-based UUID v4 generation",
+		"tags": [
+			"binary",
+			"random",
+			"string",
+			"typescript",
+			"uuid"
+		]
+	},
+	{
+		"id": "@thi.ng/validate",
+		"desc": "Functional, composable, fully extensible, predicate-based value validation with customizable error messages",
+		"tags": [
+			"composition",
+			"functional",
+			"predicate",
+			"typescript",
+			"validate"
+		]
+	},
+	{
+		"id": "@thi.ng/validate-schema",
+		"desc": "JSON schema validation layer for @thi.ng/validate",
+		"tags": [
+			"json",
+			"schema",
+			"typescript",
+			"validate"
+		]
+	},
+	{
+		"id": "@thi.ng/vclock",
+		"desc": "Vector clock functions for synchronizing distributed states & processes",
+		"tags": [
+			"clock",
+			"compare",
+			"datastructure",
+			"diff",
+			"distributed",
+			"immutable",
+			"sort",
+			"state",
+			"time",
+			"typescript",
+			"vector",
+			"version"
+		]
+	},
+	{
+		"id": "@thi.ng/vector-pools",
+		"desc": "Data structures for managing & working with strided, memory mapped vectors",
+		"tags": [
+			"align",
+			"aos",
+			"array",
+			"data-oriented",
+			"datastructure",
+			"interop",
+			"memory",
+			"memory-mapped",
+			"pool",
+			"simd",
+			"typedarray",
+			"typescript",
+			"wasm",
+			"webgl"
+		]
+	},
+	{
+		"id": "@thi.ng/vectors",
+		"desc": "Optimized 2d/3d/4d and arbitrary length vector operations, support for memory mapping/layouts",
+		"tags": [
+			"2d",
+			"3d",
+			"4d",
+			"acceleration",
+			"algebra",
+			"aos",
+			"array",
+			"average",
+			"bezier",
+			"binary",
+			"cartesian",
+			"codegen",
+			"comparator",
+			"cubic",
+			"data-oriented",
+			"datastructure",
+			"distance",
+			"dotproduct",
+			"equality",
+			"geometry",
+			"glsl",
+			"graphics",
+			"hash",
+			"heading",
+			"homogeneous",
+			"interpolation",
+			"interval",
+			"manhattan",
+			"math",
+			"mean",
+			"median",
+			"memory-mapped",
+			"nd",
+			"polar",
+			"polymorphic",
+			"projection",
+			"quadratic",
+			"random",
+			"reflect",
+			"refract",
+			"rotation",
+			"smoothstep",
+			"soa",
+			"statistics",
+			"step",
+			"typescript",
+			"variance",
+			"vector",
+			"wasm",
+			"webgl"
+		]
+	},
+	{
+		"id": "@thi.ng/viz",
+		"desc": "Declarative, functional & multi-format data visualization toolkit based around @thi.ng/hiccup",
+		"tags": [
+			"2d",
+			"analysis",
+			"area",
+			"bar",
+			"candle",
+			"canvas",
+			"chart",
+			"clipping",
+			"dataviz",
+			"declarative",
+			"hiccup",
+			"interval",
+			"line",
+			"plot",
+			"scatter",
+			"svg",
+			"timeline",
+			"transducer",
+			"typescript",
+			"visualization"
+		]
+	},
+	{
+		"id": "@thi.ng/wasm-api",
+		"desc": "Generic, modular, extensible API bridge and infrastructure for hybrid JS & WebAssembly projects",
+		"tags": [
+			"allocator",
+			"api",
+			"async",
+			"bigint",
+			"bindings",
+			"browser",
+			"c",
+			"event",
+			"free-list",
+			"hex",
+			"interop",
+			"logger",
+			"memory",
+			"memory-mapped",
+			"modular",
+			"polyglot",
+			"shared-memory",
+			"string",
+			"typedarray",
+			"typescript",
+			"utf8",
+			"wasm",
+			"zig"
+		]
+	},
+	{
+		"id": "@thi.ng/wasm-api-bindgen",
+		"desc": "Polyglot bindings code generators (TS/JS, Zig, C11) for hybrid WebAssembly projects",
+		"tags": [
+			"bindings",
+			"c",
+			"cli",
+			"codegen",
+			"interop",
+			"json",
+			"memory",
+			"polyglot",
+			"schema",
+			"shared-memory",
+			"string",
+			"tool",
+			"typescript",
+			"wasm",
+			"zig"
+		]
+	},
+	{
+		"id": "@thi.ng/wasm-api-canvas",
+		"desc": "HTML Canvas2D bridge API for hybrid TypeScript & WASM (Zig) applications",
+		"tags": [
+			"2d",
+			"browser",
+			"codegen",
+			"canvas",
+			"drawing",
+			"interop",
+			"typescript",
+			"wasm",
+			"zig"
+		],
+		"img": "wasm-api-canvas/readme.png"
+	},
+	{
+		"id": "@thi.ng/wasm-api-dom",
+		"desc": "Browser DOM bridge API for hybrid TypeScript & WASM (Zig) applications",
+		"tags": [
+			"api",
+			"browser",
+			"codegen",
+			"dom",
+			"event",
+			"html",
+			"interop",
+			"svg",
+			"typescript",
+			"ui",
+			"wasm",
+			"zig"
+		]
+	},
+	{
+		"id": "@thi.ng/wasm-api-schedule",
+		"desc": "Delayed & scheduled function execution (via setTimeout() etc.) for hybrid WASM apps",
+		"tags": [
+			"browser",
+			"codegen",
+			"delay",
+			"interop",
+			"interval",
+			"node",
+			"scheduler",
+			"time",
+			"timeout",
+			"typescript",
+			"wasm",
+			"zig"
+		]
+	},
+	{
+		"id": "@thi.ng/wasm-api-webgl",
+		"desc": "WebGL bridge API for hybrid TypeScript & WASM (Zig) applications",
+		"tags": [
+			"browser",
+			"codegen",
+			"interop",
+			"shader",
+			"typescript",
+			"wasm",
+			"webgl",
+			"zig"
+		]
+	},
+	{
+		"id": "@thi.ng/webgl",
+		"desc": "WebGL & GLSL abstraction layer",
+		"tags": [
+			"2d",
+			"3d",
+			"animation",
+			"blend",
+			"browser",
+			"buffer",
+			"canvas",
+			"datastructure",
+			"declarative",
+			"fbo",
+			"glsl",
+			"gpgpu",
+			"graphics",
+			"multipass",
+			"pipeline",
+			"shader",
+			"shader-ast",
+			"texture",
+			"typedarray",
+			"typescript",
+			"webgl"
+		]
+	},
+	{
+		"id": "@thi.ng/webgl-msdf",
+		"desc": "Multi-channel SDF font rendering & basic text layout for WebGL",
+		"tags": [
+			"browser",
+			"canvas",
+			"font",
+			"layout",
+			"msdf",
+			"sdf",
+			"shader",
+			"text",
+			"typescript",
+			"typography",
+			"webgl"
+		]
+	},
+	{
+		"id": "@thi.ng/webgl-shadertoy",
+		"desc": "Basic WebGL scaffolding for running interactive fragment shaders via @thi.ng/shader-ast",
+		"tags": [
+			"animation",
+			"browser",
+			"canvas",
+			"graphics",
+			"shader-ast",
+			"shadertoy",
+			"texture",
+			"typescript",
+			"webgl"
+		]
+	},
+	{
+		"id": "@thi.ng/zipper",
+		"desc": "Functional tree editing, manipulation & navigation",
+		"tags": [
+			"adjacency",
+			"agent",
+			"array",
+			"clojure",
+			"datastructure",
+			"edit",
+			"functional",
+			"immutable",
+			"navigation",
+			"tree",
+			"typescript",
+			"zipper"
+		]
+	},
+	{
+		"id": "@example/adaptive-threshold",
+		"desc": "Interactive image processing (adaptive threshold)",
+		"tags": [
+			"1bit",
+			"browser",
+			"convolution",
+			"example",
+			"image",
+			"interactive",
+			"io",
+			"kernel",
+			"pixel",
+			"reactive",
+			"threshold",
+			"tool",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/adaptive-threshold.png"
+	},
+	{
+		"id": "@example/ascii-raymarch",
+		"desc": "ASCII art raymarching with thi.ng/shader-ast & thi.ng/text-canvas",
+		"tags": [
+			"3d",
+			"animation",
+			"ansi",
+			"ascii",
+			"browser",
+			"canvas",
+			"dsl",
+			"example",
+			"fiber",
+			"pixel",
+			"raymarch",
+			"render",
+			"sdf",
+			"shader",
+			"shader-ast",
+			"text",
+			"transducer",
+			"vector"
+		],
+		"img": "examples/ascii-raymarch.jpg"
+	},
+	{
+		"id": "@example/async-effect",
+		"desc": "Minimal demo using interceptors with an async side effect",
+		"tags": [
+			"async",
+			"browser",
+			"event",
+			"example",
+			"hdom",
+			"interceptors",
+			"io",
+			"json",
+			"ui"
+		]
+	},
+	{
+		"id": "@example/big-font",
+		"desc": "Large ASCII font text generator using @thi.ng/rdom",
+		"tags": [
+			"ascii",
+			"browser",
+			"example",
+			"font",
+			"generator",
+			"interactive",
+			"reactive",
+			"text",
+			"tool",
+			"transducer",
+			"typography",
+			"ui"
+		],
+		"img": "examples/big-font.png"
+	},
+	{
+		"id": "@example/bitmap-font",
+		"desc": "Figlet-style bitmap font creation with transducers",
+		"tags": [
+			"ascii",
+			"binary",
+			"browser",
+			"component",
+			"example",
+			"font",
+			"generator",
+			"hiccup",
+			"pixel",
+			"rdom",
+			"reactive",
+			"text",
+			"transducer",
+			"typography",
+			"ui"
+		],
+		"img": "examples/bitmap-font.gif"
+	},
+	{
+		"id": "@example/blurhash",
+		"desc": "Interactive & reactive image blurhash generator",
+		"tags": [
+			"blur",
+			"blurhash",
+			"browser",
+			"canvas",
+			"decode",
+			"encode",
+			"example",
+			"form",
+			"image",
+			"interactive",
+			"io",
+			"pixel",
+			"rdom",
+			"reactive",
+			"tool",
+			"ui"
+		],
+		"img": "examples/blurhash.jpg"
+	},
+	{
+		"id": "@example/boid-basics",
+		"desc": "Basic 2D boid simulation and spatial indexing neighbor lookups",
+		"tags": [
+			"2d",
+			"acceleration",
+			"agent",
+			"animation",
+			"behavior",
+			"boids",
+			"browser",
+			"canvas",
+			"color",
+			"distance",
+			"example",
+			"geometry",
+			"hash",
+			"particles",
+			"reactive",
+			"simulation",
+			"timestep",
+			"transducer",
+			"vector"
+		],
+		"img": "examples/boid-basics.png"
+	},
+	{
+		"id": "@example/calibration-sheet",
+		"desc": "Parametrically design calibration sheet for B&W photography",
+		"tags": [],
+		"img": "examples/calibration-sheet.avif"
+	},
+	{
+		"id": "@example/canvas-dial",
+		"desc": "Canvas based dial widget",
+		"tags": [
+			"browser",
+			"example",
+			"reactive",
+			"transducer",
+			"ui",
+			"vector"
+		],
+		"img": "examples/canvas-dial.png"
+	},
+	{
+		"id": "@example/canvas-recorder",
+		"desc": "Self-modifying, animated typographic grid with emergent complex patterns",
+		"tags": [
+			"browser",
+			"canvas",
+			"download",
+			"example",
+			"export",
+			"geometry",
+			"reactive",
+			"transducer",
+			"ui",
+			"vector"
+		],
+		"img": "examples/canvas-recorder.png"
+	},
+	{
+		"id": "@example/cellular-automata",
+		"desc": "2D transducer based cellular automata",
+		"tags": [
+			"2d",
+			"ascii",
+			"automata",
+			"binary",
+			"browser",
+			"cellular",
+			"evolutionary",
+			"example",
+			"generative",
+			"interactive",
+			"text",
+			"transducer",
+			"ui",
+			"visualization"
+		],
+		"img": "examples/cellular-automata.png"
+	},
+	{
+		"id": "@example/color-contrast",
+		"desc": "Tool to interactively compute & visualize color contrasts against WCAG threshold",
+		"tags": [
+			"accessibility",
+			"browser",
+			"color",
+			"contrast",
+			"example",
+			"interactive",
+			"reactive",
+			"svg",
+			"tool",
+			"ui",
+			"visualization"
+		],
+		"img": "examples/color-contrast.avif"
+	},
+	{
+		"id": "@example/color-themes",
+		"desc": "Probabilistic color theme generator",
+		"tags": [
+			"2d",
+			"browser",
+			"color",
+			"download",
+			"example",
+			"export",
+			"form",
+			"generator",
+			"interactive",
+			"palette",
+			"random",
+			"reactive",
+			"svg",
+			"transducer",
+			"ui",
+			"visualization"
+		],
+		"img": "examples/color-themes.png"
+	},
+	{
+		"id": "@example/commit-heatmap",
+		"desc": "Heatmap visualization of this mono-repo's commits",
+		"tags": [
+			"2d",
+			"cli",
+			"color",
+			"example",
+			"generator",
+			"git",
+			"heatmap",
+			"hiccup",
+			"svg",
+			"tool",
+			"transducer",
+			"visualization"
+		],
+		"img": "examples/commit-heatmap.png"
+	},
+	{
+		"id": "@example/commit-table-ssr",
+		"desc": "Filterable commit log UI w/ minimal server to provide commit history",
+		"tags": [
+			"browser",
+			"example",
+			"hiccup",
+			"reactive",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/commit-table-ssr.png"
+	},
+	{
+		"id": "@example/crypto-chart",
+		"desc": "Basic crypto-currency candle chart with multiple moving averages plots",
+		"tags": [
+			"2d",
+			"browser",
+			"candle",
+			"example",
+			"interactive",
+			"moving-average",
+			"reactive",
+			"svg",
+			"tool",
+			"transducer",
+			"ui",
+			"visualization"
+		],
+		"img": "examples/crypto-chart.png"
+	},
+	{
+		"id": "@example/csp-bus",
+		"desc": "CSP channel-based event handling, async transducers & reactive UI components",
+		"tags": [
+			"async",
+			"browser",
+			"csp",
+			"example",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/csp-bus.png"
+	},
+	{
+		"id": "@example/darkroom-calc",
+		"desc": "Useful small calculators for darkroom processing",
+		"tags": [
+			"browser",
+			"calculator",
+			"example",
+			"darkroom",
+			"form",
+			"math",
+			"rdom",
+			"reactive",
+			"transducer",
+			"tool",
+			"ui"
+		],
+		"img": "examples/darkroom-calc.avif"
+	},
+	{
+		"id": "@example/devcards",
+		"desc": "BMI calculator in a devcards format",
+		"tags": [
+			"atom",
+			"browser",
+			"example",
+			"ui"
+		]
+	},
+	{
+		"id": "@example/dominant-colors",
+		"desc": "Color palette generation via dominant color extraction from uploaded images",
+		"tags": [
+			"browser",
+			"cluster",
+			"color",
+			"component",
+			"dominant",
+			"download",
+			"example",
+			"export",
+			"form",
+			"image",
+			"interactive",
+			"k-means",
+			"pixel",
+			"rdom",
+			"reactive",
+			"rstream",
+			"svg",
+			"tool",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/dominant-colors.png"
+	},
+	{
+		"id": "@example/ellipse-proximity",
+		"desc": "Interactive visualization of closest points on ellipses",
+		"tags": [
+			"browser",
+			"canvas",
+			"example",
+			"reactive",
+			"transducer",
+			"ui",
+			"vector"
+		],
+		"img": "examples/ellipse-proximity.png"
+	},
+	{
+		"id": "@example/fft-synth",
+		"desc": "Interactive inverse FFT toy synth",
+		"tags": [
+			"atom",
+			"audio",
+			"browser",
+			"canvas",
+			"delay",
+			"dsp",
+			"example",
+			"fft",
+			"frequency",
+			"imgui",
+			"interactive",
+			"oscillator",
+			"reactive",
+			"sequencer",
+			"synth",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/fft-synth.png"
+	},
+	{
+		"id": "@example/fiber-basics",
+		"desc": "Fiber-based cooperative multitasking basics",
+		"tags": [
+			"2d",
+			"animation",
+			"browser",
+			"canvas",
+			"color",
+			"download",
+			"dsp",
+			"example",
+			"export",
+			"fiber",
+			"geometry",
+			"recursion",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/fiber-basics.png"
+	},
+	{
+		"id": "@example/fisheye-menu",
+		"desc": "Fisheye menu list component for thi.ng/rdom",
+		"tags": [],
+		"img": "examples/fisheye-menu.avif"
+	},
+	{
+		"id": "@example/geom-classify-point",
+		"desc": "Polygon point classification (inside/boundary/outside)",
+		"tags": [
+			"2d",
+			"browser",
+			"canvas",
+			"example",
+			"geometry",
+			"transducer",
+			"vector"
+		],
+		"img": "examples/geom-classify-point.png"
+	},
+	{
+		"id": "@example/geom-complex-poly",
+		"desc": "Shape conversions & operations using polygons with holes",
+		"tags": [
+			"2d",
+			"browser",
+			"canvas",
+			"color",
+			"example",
+			"geometry",
+			"transducer"
+		],
+		"img": "examples/geom-complex-poly.png"
+	},
+	{
+		"id": "@example/geom-convex-hull",
+		"desc": "Convex hull & shape clipping of 2D polygons",
+		"tags": [
+			"2d",
+			"browser",
+			"canvas",
+			"example",
+			"geometry"
+		],
+		"img": "examples/geom-convex-hull.png"
+	},
+	{
+		"id": "@example/geom-csv-piechart",
+		"desc": "Piechart visualization of CSV data",
+		"tags": [
+			"2d",
+			"browser",
+			"color",
+			"csv",
+			"example",
+			"geometry",
+			"transducer",
+			"vector",
+			"visualization"
+		],
+		"img": "examples/geom-csv-piechart.png"
+	},
+	{
+		"id": "@example/geom-extra-hiccup",
+		"desc": "Embedding thi.ng/hiccup data/elements in thi.ng/geom shape hierarchies",
+		"tags": [
+			"2d",
+			"browser",
+			"canvas",
+			"example",
+			"geometry",
+			"gradient",
+			"svg"
+		],
+		"img": "examples/geom-extra-hiccup.jpg"
+	},
+	{
+		"id": "@example/geom-fuzz-basics",
+		"desc": "geom-fuzz basic shape & fill examples",
+		"tags": [
+			"2d",
+			"browser",
+			"canvas",
+			"example",
+			"fuzzy",
+			"geometry",
+			"hatch",
+			"line",
+			"polygon",
+			"reactive"
+		],
+		"img": "geom/geom-fuzz.png"
+	},
+	{
+		"id": "@example/geom-hexgrid",
+		"desc": "Hex grid generation & tessellations",
+		"tags": [
+			"2d",
+			"browser",
+			"example",
+			"generative",
+			"geometry",
+			"grid",
+			"recursion",
+			"subdivision",
+			"transducer",
+			"vector"
+		],
+		"img": "examples/geom-hexgrid.png"
+	},
+	{
+		"id": "@example/geom-knn",
+		"desc": "Doodle w/ K-nearest neighbor search result visualization",
+		"tags": [
+			"2d",
+			"acceleration",
+			"browser",
+			"canvas",
+			"distance",
+			"example",
+			"geometry",
+			"interactive",
+			"neighborhood",
+			"query",
+			"random",
+			"reactive",
+			"spatial",
+			"transducer",
+			"tree",
+			"ui",
+			"vector"
+		],
+		"img": "examples/geom-knn.jpg"
+	},
+	{
+		"id": "@example/geom-knn-hash",
+		"desc": "K-nearest neighbor search in an hash grid",
+		"tags": [
+			"2d",
+			"acceleration",
+			"browser",
+			"canvas",
+			"distance",
+			"example",
+			"geometry",
+			"grid",
+			"hash",
+			"interactive",
+			"neighborhood",
+			"poisson",
+			"query",
+			"random",
+			"reactive",
+			"spatial",
+			"transducer",
+			"ui",
+			"vector"
+		],
+		"img": "examples/geom-knn-hash.jpg"
+	},
+	{
+		"id": "@example/geom-sdf-logo",
+		"desc": "(Re)Constructing the thi.ng logo using a 2D signed-distance field",
+		"tags": [
+			"2d",
+			"browser",
+			"color",
+			"example",
+			"geometry",
+			"matrix",
+			"palette",
+			"sdf",
+			"svg",
+			"typography",
+			"vector"
+		],
+		"img": "examples/geom-sdf-logo.jpg"
+	},
+	{
+		"id": "@example/geom-sdf-path",
+		"desc": "SVG path to SDF, applying deformation and converting back to SVG",
+		"tags": [
+			"2d",
+			"animation",
+			"browser",
+			"example",
+			"geometry",
+			"sdf",
+			"vector"
+		],
+		"img": "examples/geom-sdf-path.png"
+	},
+	{
+		"id": "@example/geom-terrain-viz",
+		"desc": "2.5D hidden line visualization of digital elevation files (DEM)",
+		"tags": [
+			"2d",
+			"3d",
+			"browser",
+			"canvas",
+			"download",
+			"example",
+			"export",
+			"geometry",
+			"gis",
+			"image",
+			"line",
+			"reactive",
+			"render",
+			"svg",
+			"tool",
+			"transducer",
+			"vector",
+			"visualization"
+		],
+		"img": "examples/geom-terrain-viz.jpg"
+	},
+	{
+		"id": "@example/geom-tessel",
+		"desc": "Animated, recursive polygon tessellations",
+		"tags": [
+			"2d",
+			"animation",
+			"browser",
+			"canvas",
+			"example",
+			"geometry",
+			"reactive",
+			"recursion",
+			"subdivision",
+			"tessellation",
+			"transducer",
+			"ui",
+			"vector"
+		],
+		"img": "geom/tessel.png"
+	},
+	{
+		"id": "@example/geom-unique-edges",
+		"desc": "Iterating the unique edges of a tessellation",
+		"tags": [
+			"2d",
+			"animation",
+			"browser",
+			"canvas",
+			"color",
+			"example",
+			"fiber",
+			"geometry",
+			"graph",
+			"iterator",
+			"line",
+			"recursion",
+			"subdivision",
+			"tessellation",
+			"transducer"
+		],
+		"img": "examples/geom-unique-edges.png"
+	},
+	{
+		"id": "@example/geom-voronoi-mst",
+		"desc": "Poisson-disk shape-aware sampling, Voronoi & Minimum Spanning Tree visualization",
+		"tags": [
+			"2d",
+			"browser",
+			"canvas",
+			"example",
+			"geometry",
+			"graph",
+			"mst",
+			"poisson",
+			"random",
+			"span",
+			"transducer",
+			"tree",
+			"ui",
+			"vector",
+			"voronoi"
+		],
+		"img": "examples/geom-voronoi-mst.jpg"
+	},
+	{
+		"id": "@example/geom-webgl-attrib-pool",
+		"desc": "Augmenting thi.ng/geom shapes for WebGL, using instancing & attribute buffers",
+		"tags": [
+			"2d",
+			"animation",
+			"browser",
+			"color",
+			"conversion",
+			"example",
+			"geometry",
+			"instancing",
+			"matrix",
+			"memory-mapped",
+			"pool",
+			"shader",
+			"vector",
+			"webgl"
+		],
+		"img": "examples/geom-webgl-attrib-pool.jpg"
+	},
+	{
+		"id": "@example/geom-webgl-basics",
+		"desc": "Converting thi.ng/geom shape types for WebGL",
+		"tags": [
+			"2d",
+			"browser",
+			"color",
+			"conversion",
+			"example",
+			"geometry",
+			"matrix",
+			"pool",
+			"random",
+			"webgl"
+		],
+		"img": "examples/geom-webgl-basics.jpg"
+	},
+	{
+		"id": "@example/gesture-analysis",
+		"desc": "Mouse gesture / stroke analysis, simplification, corner detection",
+		"tags": [
+			"2d",
+			"analysis",
+			"browser",
+			"drawing",
+			"example",
+			"geometry",
+			"gesture",
+			"interactive",
+			"reactive",
+			"svg",
+			"transducer",
+			"ui",
+			"vector"
+		],
+		"img": "examples/gesture-analysis.png"
+	},
+	{
+		"id": "@example/gpgpu-reduce",
+		"desc": "GPU-based data reduction using thi.ng/shader-ast & WebGL multi-pass pipeline",
+		"tags": [
+			"browser",
+			"dsl",
+			"example",
+			"gpgpu",
+			"multipass",
+			"pipeline",
+			"shader",
+			"shader-ast",
+			"transducer",
+			"webgl"
+		]
+	},
+	{
+		"id": "@example/grid-iterators",
+		"desc": "Visualization of different grid iterator strategies",
+		"tags": [
+			"browser",
+			"canvas",
+			"color",
+			"example",
+			"hilbert",
+			"transducer",
+			"z-curve"
+		],
+		"img": "examples/grid-iterators.png"
+	},
+	{
+		"id": "@example/hdiff",
+		"desc": "Applying thi.ng/hdiff to generate static HTML diff output",
+		"tags": [
+			"browser",
+			"example"
+		],
+		"img": "examples/hdiff.avif"
+	},
+	{
+		"id": "@example/hdom-basics",
+		"desc": "Minimal hdom usage example",
+		"tags": [
+			"browser",
+			"example",
+			"ui"
+		]
+	},
+	{
+		"id": "@example/hdom-benchmark",
+		"desc": "hdom update performance benchmark (old version)",
+		"tags": [
+			"browser",
+			"example",
+			"reactive",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/hdom-benchmark.png"
+	},
+	{
+		"id": "@example/hdom-benchmark2",
+		"desc": "hdom update performance benchmark w/ config options",
+		"tags": [
+			"browser",
+			"example",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/hdom-benchmark2.png"
+	},
+	{
+		"id": "@example/hdom-canvas-clock",
+		"desc": "Realtime analog clock demo",
+		"tags": [
+			"animation",
+			"browser",
+			"canvas",
+			"example",
+			"hiccup",
+			"time",
+			"transducer",
+			"ui",
+			"vector"
+		],
+		"img": "examples/hdom-canvas-clock.png"
+	},
+	{
+		"id": "@example/hdom-canvas-draw",
+		"desc": "Interactive pattern drawing demo using transducers",
+		"tags": [
+			"browser",
+			"canvas",
+			"drawing",
+			"example",
+			"interactive",
+			"reactive",
+			"transducer",
+			"ui",
+			"vector"
+		],
+		"img": "examples/hdom-canvas-draw.jpg"
+	},
+	{
+		"id": "@example/hdom-canvas-particles",
+		"desc": "2D Bezier curve-guided particle system",
+		"tags": [
+			"animation",
+			"browser",
+			"canvas",
+			"example",
+			"geometry",
+			"particles",
+			"transducer",
+			"ui",
+			"vector"
+		],
+		"img": "examples/hdom-canvas-particles.jpg"
+	},
+	{
+		"id": "@example/hdom-canvas-shapes",
+		"desc": "Various hdom-canvas shape drawing examples & SVG conversion / export",
+		"tags": [
+			"2d",
+			"browser",
+			"canvas",
+			"color",
+			"download",
+			"example",
+			"export",
+			"geometry",
+			"hiccup",
+			"interactive",
+			"matrix",
+			"reactive",
+			"svg",
+			"transducer",
+			"ui",
+			"vector"
+		],
+		"img": "hdom-canvas/hdom-canvas-shapes-results.png"
+	},
+	{
+		"id": "@example/hdom-dropdown",
+		"desc": "Custom dropdown UI component for hdom",
+		"tags": [
+			"atom",
+			"browser",
+			"example",
+			"ui"
+		]
+	},
+	{
+		"id": "@example/hdom-dropdown-fuzzy",
+		"desc": "Custom dropdown UI component w/ fuzzy search",
+		"tags": [
+			"atom",
+			"browser",
+			"example",
+			"transducer",
+			"ui"
+		]
+	},
+	{
+		"id": "@example/hdom-dyn-context",
+		"desc": "Using custom hdom context for dynamic UI theming",
+		"tags": [
+			"atom",
+			"browser",
+			"example",
+			"ui"
+		]
+	},
+	{
+		"id": "@example/hdom-elm",
+		"desc": "Using hdom in an Elm-like manner",
+		"tags": [
+			"browser",
+			"example",
+			"hiccup",
+			"ui"
+		]
+	},
+	{
+		"id": "@example/hdom-inner-html",
+		"desc": "Higher-order component for rendering HTML strings",
+		"tags": [
+			"browser",
+			"example",
+			"ui"
+		]
+	},
+	{
+		"id": "@example/hdom-local-render",
+		"desc": "Isolated, component-local DOM updates",
+		"tags": [
+			"browser",
+			"example",
+			"reactive",
+			"transducer",
+			"ui"
+		]
+	},
+	{
+		"id": "@example/hdom-localstate",
+		"desc": "UI component w/ local state stored in hdom context",
+		"tags": [
+			"browser",
+			"example",
+			"ui"
+		]
+	},
+	{
+		"id": "@example/hdom-skip",
+		"desc": "Skipping UI updates for selected component(s)",
+		"tags": [
+			"browser",
+			"example",
+			"ui"
+		]
+	},
+	{
+		"id": "@example/hdom-skip-nested",
+		"desc": "Skipping UI updates for nested component(s)",
+		"tags": [
+			"browser",
+			"example",
+			"ui"
+		]
+	},
+	{
+		"id": "@example/hdom-theme",
+		"desc": "Example for themed components proposal",
+		"tags": [
+			"browser",
+			"example",
+			"ui"
+		]
+	},
+	{
+		"id": "@example/hdom-toggle",
+		"desc": "Customizable slide toggle component demo",
+		"tags": [
+			"browser",
+			"example",
+			"ui"
+		],
+		"img": "examples/hdom-toggle.png"
+	},
+	{
+		"id": "@example/hdom-vscroller",
+		"desc": "Virtual scroller component for large tables / lists",
+		"tags": [
+			"browser",
+			"example",
+			"transducer",
+			"ui"
+		]
+	},
+	{
+		"id": "@example/hiccup-canvas-arcs",
+		"desc": "Animated arcs & drawing using hiccup-canvas",
+		"tags": [
+			"browser",
+			"canvas",
+			"color",
+			"example",
+			"geometry",
+			"reactive",
+			"transducer",
+			"vector"
+		],
+		"img": "examples/hiccup-canvas-arcs.jpg"
+	},
+	{
+		"id": "@example/hiccup-canvas-basics",
+		"desc": "Basic hiccup-based canvas drawing",
+		"tags": [
+			"browser",
+			"canvas",
+			"color",
+			"example",
+			"palette",
+			"transducer",
+			"vector"
+		],
+		"img": "examples/hiccup-canvas-basics.png"
+	},
+	{
+		"id": "@example/hiccup-css-image-transition",
+		"desc": "Generating pure CSS image transitions",
+		"tags": [
+			"browser",
+			"example",
+			"hiccup",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/hiccup-css-image-transition.jpg"
+	},
+	{
+		"id": "@example/hydrate-basics",
+		"desc": "Hiccup / hdom DOM hydration example",
+		"tags": [
+			"atom",
+			"browser",
+			"example",
+			"hiccup",
+			"ui"
+		]
+	},
+	{
+		"id": "@example/ifs-fractal",
+		"desc": "Barnsley fern IFS fractal renderer",
+		"tags": [
+			"2d",
+			"browser",
+			"canvas",
+			"download",
+			"example",
+			"export",
+			"fiber",
+			"float",
+			"fractal",
+			"generative",
+			"image",
+			"math",
+			"matrix",
+			"random",
+			"visualization"
+		],
+		"img": "examples/ifs-fractal.jpg"
+	},
+	{
+		"id": "@example/imgui",
+		"desc": "Canvas based Immediate Mode GUI components",
+		"tags": [
+			"atom",
+			"browser",
+			"canvas",
+			"example",
+			"geometry",
+			"gesture",
+			"history",
+			"icon",
+			"imgui",
+			"interactive",
+			"layout",
+			"math",
+			"reactive",
+			"transducer",
+			"ui",
+			"undo",
+			"vector"
+		],
+		"img": "imgui/imgui-all.png"
+	},
+	{
+		"id": "@example/imgui-basics",
+		"desc": "Minimal IMGUI usage example",
+		"tags": [
+			"browser",
+			"canvas",
+			"example",
+			"reactive"
+		],
+		"img": "examples/imgui-basics.png"
+	},
+	{
+		"id": "@example/interceptor-basics",
+		"desc": "Event handling w/ interceptors and side effects",
+		"tags": [
+			"atom",
+			"browser",
+			"example",
+			"transducer",
+			"ui"
+		]
+	},
+	{
+		"id": "@example/interceptor-basics2",
+		"desc": "Event handling w/ interceptors and side effects",
+		"tags": [
+			"atom",
+			"browser",
+			"example",
+			"ui"
+		]
+	},
+	{
+		"id": "@example/iso-plasma",
+		"desc": "Animated sine plasma effect visualized using contour lines",
+		"tags": [
+			"2d",
+			"browser",
+			"canvas",
+			"contours",
+			"example",
+			"geometry",
+			"transducer",
+			"ui",
+			"vector"
+		],
+		"img": "geom/geom-isoline.png"
+	},
+	{
+		"id": "@example/json-components",
+		"desc": "Transforming JSON into UI components",
+		"tags": [
+			"browser",
+			"example",
+			"json",
+			"template",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/json-components.jpg"
+	},
+	{
+		"id": "@example/kmeans-viz",
+		"desc": "k-means clustering visualization",
+		"tags": [
+			"browser",
+			"color",
+			"example",
+			"geometry",
+			"k-means",
+			"transducer",
+			"vector"
+		],
+		"img": "examples/kmeans-viz.jpg"
+	},
+	{
+		"id": "@example/layout-gridgen",
+		"desc": "Randomized space-filling, nested grid layout generator",
+		"tags": [
+			"2d",
+			"browser",
+			"color",
+			"example",
+			"generator",
+			"grid",
+			"layout",
+			"random",
+			"recursion",
+			"subdivision",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/layout-gridgen.png"
+	},
+	{
+		"id": "@example/lispy-repl",
+		"desc": "Browser REPL for a Lispy S-expression based mini language",
+		"tags": [
+			"ast",
+			"browser",
+			"compiler",
+			"defmulti",
+			"dsl",
+			"functional",
+			"interactive",
+			"interpreter",
+			"lisp",
+			"parser",
+			"rdom",
+			"reactive",
+			"repl",
+			"s-expression",
+			"tool",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/lispy-repl.png"
+	},
+	{
+		"id": "@example/login-form",
+		"desc": "Basic SPA example with atom-based UI router",
+		"tags": [
+			"atom",
+			"browser",
+			"example",
+			"ui"
+		]
+	},
+	{
+		"id": "@example/mandelbrot",
+		"desc": "Worker based, interactive Mandelbrot visualization",
+		"tags": [
+			"browser",
+			"download",
+			"example",
+			"export",
+			"fork-join",
+			"fractal",
+			"generative",
+			"image",
+			"interactive",
+			"math",
+			"reactive",
+			"tool",
+			"transducer",
+			"ui",
+			"worker"
+		],
+		"img": "examples/mandelbrot.jpg"
+	},
+	{
+		"id": "@example/markdown",
+		"desc": "Markdown to Hiccup to HTML parser / transformer",
+		"tags": [
+			"browser",
+			"conversion",
+			"example",
+			"html",
+			"markdown",
+			"parser",
+			"reactive",
+			"text",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/markdown-parser.jpg"
+	},
+	{
+		"id": "@example/mastodon-feed",
+		"desc": "Mastodon API feed reader with support for different media types, fullscreen media modal, HTML rewriting",
+		"tags": [
+			"browser",
+			"example",
+			"reactive",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/mastodon-feed.jpg"
+	},
+	{
+		"id": "@example/meta-css-basics",
+		"desc": "Basic thi.ng/meta-css usage & testbed",
+		"tags": [
+			"browser",
+			"example",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/meta-css-basics.png"
+	},
+	{
+		"id": "@example/multitouch",
+		"desc": "Basic rstream-gestures multi-touch demo",
+		"tags": [
+			"browser",
+			"canvas",
+			"example",
+			"interactive",
+			"reactive",
+			"touch",
+			"transducer",
+			"ui"
+		]
+	},
+	{
+		"id": "@example/optical-flow",
+		"desc": "Optical flow analysis of web cam or video inputs",
+		"tags": [],
+		"img": "examples/optical-flow.avif"
+	},
+	{
+		"id": "@example/package-stats",
+		"desc": "CLI util to visualize umbrella pkg stats",
+		"tags": [
+			"2d",
+			"bar",
+			"cli",
+			"dag",
+			"dependency",
+			"example",
+			"file",
+			"graph",
+			"hiccup",
+			"plot",
+			"svg",
+			"tool",
+			"transducer",
+			"visualization"
+		],
+		"img": "examples/package-stats.png"
+	},
+	{
+		"id": "@example/parse-playground",
+		"desc": "Parser grammar livecoding editor/playground & codegen",
+		"tags": [
+			"ast",
+			"binary",
+			"browser",
+			"codegen",
+			"download",
+			"dsl",
+			"example",
+			"export",
+			"form",
+			"generator",
+			"parser",
+			"reactive",
+			"repl",
+			"tool",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/parse-playground.png"
+	},
+	{
+		"id": "@example/pixel-basics",
+		"desc": "Pixel buffer manipulations",
+		"tags": [
+			"browser",
+			"canvas",
+			"pixel"
+		],
+		"img": "pixel/pixel-basics.png"
+	},
+	{
+		"id": "@example/pixel-colormatrix",
+		"desc": "Matrix-based image color adjustments",
+		"tags": [
+			"2d",
+			"browser",
+			"color",
+			"form",
+			"image",
+			"interactive",
+			"matrix",
+			"pixel",
+			"reactive",
+			"tool",
+			"ui"
+		],
+		"img": "examples/pixel-colormatrix.jpg"
+	},
+	{
+		"id": "@example/pixel-dither",
+		"desc": "Showcase of various dithering algorithms",
+		"tags": [
+			"1bit",
+			"browser",
+			"dither",
+			"image",
+			"pixel"
+		],
+		"img": "examples/pixel-dither.jpg"
+	},
+	{
+		"id": "@example/pixel-gradients",
+		"desc": "Randomized 4-point 2D color gradient image generator",
+		"tags": [
+			"browser",
+			"color",
+			"download",
+			"export",
+			"gradient",
+			"palette",
+			"pixel",
+			"reactive",
+			"ui"
+		],
+		"img": "examples/pixel-gradients.jpg"
+	},
+	{
+		"id": "@example/pixel-indexed",
+		"desc": "Image dithering and remapping using indexed palettes",
+		"tags": [
+			"4bit",
+			"browser",
+			"canvas",
+			"color",
+			"dither",
+			"palette",
+			"pixel",
+			"transducer"
+		],
+		"img": "examples/pixel-indexed.jpg"
+	},
+	{
+		"id": "@example/pixel-normal-map",
+		"desc": "Normal map creation/conversion basics",
+		"tags": [
+			"browser",
+			"canvas",
+			"color",
+			"convolution",
+			"encode",
+			"generator",
+			"image",
+			"normal",
+			"pixel",
+			"texture"
+		],
+		"img": "examples/pixel-normal-map.jpg"
+	},
+	{
+		"id": "@example/pixel-sorting",
+		"desc": "Interactive pixel sorting tool using thi.ng/color & thi.ng/pixel",
+		"tags": [
+			"browser",
+			"color",
+			"form",
+			"image",
+			"import",
+			"pixel",
+			"reactive",
+			"sort",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/pixel-sorting.png"
+	},
+	{
+		"id": "@example/pixel-waveform",
+		"desc": "RGB waveform image analysis",
+		"tags": [
+			"browser",
+			"canvas",
+			"histogram",
+			"pixel",
+			"reactive",
+			"transducer",
+			"ui",
+			"waveform"
+		],
+		"img": "examples/pixel-waveform.jpg"
+	},
+	{
+		"id": "@example/pointfree-geom",
+		"desc": "Live coding playground for 2D geometry generation using @thi.ng/pointfree-lang",
+		"tags": [
+			"animation",
+			"browser",
+			"canvas",
+			"download",
+			"dsl",
+			"export",
+			"forth",
+			"geometry",
+			"matrix",
+			"pointfree",
+			"reactive",
+			"repl",
+			"svg",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/pointfree-geom.jpg"
+	},
+	{
+		"id": "@example/pointfree-svg",
+		"desc": "Generate SVG using pointfree DSL",
+		"tags": [
+			"2d",
+			"dsl",
+			"export",
+			"file",
+			"forth",
+			"generator",
+			"geometry",
+			"hiccup",
+			"pointfree",
+			"svg"
+		],
+		"img": "examples/pointfree-svg.png"
+	},
+	{
+		"id": "@example/poisson-circles",
+		"desc": "2D Poisson-disc sampler with procedural gradient map",
+		"tags": [
+			"browser",
+			"example",
+			"geometry",
+			"vector"
+		],
+		"img": "poisson/poisson.jpg"
+	},
+	{
+		"id": "@example/poisson-image",
+		"desc": "Image-based Poisson-disk sampling",
+		"tags": [
+			"2d",
+			"browser",
+			"canvas",
+			"conversion",
+			"example",
+			"image",
+			"particles",
+			"poisson",
+			"sample"
+		],
+		"img": "examples/poisson-image.avif"
+	},
+	{
+		"id": "@example/poly-spline",
+		"desc": "Polygon to cubic curve conversion & visualization",
+		"tags": [
+			"2d",
+			"animation",
+			"bezier",
+			"browser",
+			"conversion",
+			"dsp",
+			"example",
+			"geometry",
+			"interactive",
+			"polygon",
+			"reactive",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/poly-spline.png"
+	},
+	{
+		"id": "@example/poly-subdiv",
+		"desc": "Animated, iterative polygon subdivisions & visualization",
+		"tags": [
+			"browser",
+			"canvas",
+			"color",
+			"example",
+			"geometry",
+			"transducer",
+			"vector"
+		],
+		"img": "examples/poly-subdiv.jpg"
+	},
+	{
+		"id": "@example/porter-duff",
+		"desc": "Port-Duff image compositing / alpha blending",
+		"tags": [
+			"browser",
+			"canvas",
+			"example"
+		],
+		"img": "porter-duff/porter-duff2.png"
+	},
+	{
+		"id": "@example/procedural-text",
+		"desc": "Procedural stochastic text generation via custom DSL, parse grammar & AST transformation",
+		"tags": [
+			"binary",
+			"browser",
+			"codegen",
+			"dsl",
+			"example",
+			"generative",
+			"generator",
+			"parser",
+			"reactive",
+			"syntax",
+			"text",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/procedural-text.jpg"
+	},
+	{
+		"id": "@example/quasi-lattice",
+		"desc": "Quasi-random lattice generator",
+		"tags": [
+			"2d",
+			"animation",
+			"browser",
+			"canvas",
+			"example",
+			"generative",
+			"generator",
+			"geometry",
+			"low-discrepancy",
+			"reactive",
+			"transducer",
+			"vector",
+			"voronoi"
+		],
+		"img": "examples/quasi-lattice.png"
+	},
+	{
+		"id": "@example/ramp-scroll-anim",
+		"desc": "Scroll-based, reactive, multi-param CSS animation basics",
+		"tags": [
+			"browser",
+			"example",
+			"reactive",
+			"ui"
+		],
+		"img": "examples/ramp-scroll-anim.png"
+	},
+	{
+		"id": "@example/ramp-synth",
+		"desc": "Unison wavetable synth with waveform editor",
+		"tags": [
+			"browser",
+			"canvas",
+			"example",
+			"transducer",
+			"ui",
+			"vector"
+		],
+		"img": "examples/ramp-synth.png"
+	},
+	{
+		"id": "@example/rasterize-blend",
+		"desc": "Steering behavior drawing with alpha-blended shapes",
+		"tags": [
+			"browser",
+			"canvas",
+			"dsp",
+			"example",
+			"vector"
+		],
+		"img": "examples/rasterize-blend.jpg"
+	},
+	{
+		"id": "@example/rdom-async",
+		"desc": "Basic & barebones usage of async iterables in thi.ng/rdom",
+		"tags": [
+			"browser",
+			"example",
+			"ui"
+		]
+	},
+	{
+		"id": "@example/rdom-bare-lists",
+		"desc": "Basic usage of rdom bare list components in multiple scenarios",
+		"tags": [
+			"browser",
+			"example",
+			"list",
+			"reactive",
+			"ui"
+		],
+		"img": "examples/rdom-bare-lists.avif"
+	},
+	{
+		"id": "@example/rdom-basics",
+		"desc": "Demonstates various rdom usage patterns",
+		"tags": [
+			"browser",
+			"example",
+			"reactive",
+			"transducer",
+			"ui"
+		]
+	},
+	{
+		"id": "@example/rdom-canvas-basics",
+		"desc": "Minimal rdom-canvas animation",
+		"tags": [
+			"browser",
+			"canvas",
+			"dsp",
+			"example",
+			"geometry",
+			"reactive",
+			"transducer",
+			"vector"
+		],
+		"img": "examples/rdom-canvas-basics.jpg"
+	},
+	{
+		"id": "@example/rdom-delayed-update",
+		"desc": "Dynamically loaded images w/ preloader state",
+		"tags": [
+			"browser",
+			"example",
+			"reactive",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/rdom-delayed-update.jpg"
+	},
+	{
+		"id": "@example/rdom-dnd",
+		"desc": "rdom drag & drop example",
+		"tags": [
+			"browser",
+			"example",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/rdom-dnd.png"
+	},
+	{
+		"id": "@example/rdom-formgen",
+		"desc": "Basic usage of the declarative rdom-forms generator",
+		"tags": [
+			"browser",
+			"example",
+			"form",
+			"hiccup",
+			"rdom",
+			"reactive",
+			"ui"
+		],
+		"img": "examples/rdom-formgen.jpg"
+	},
+	{
+		"id": "@example/rdom-key-sequences",
+		"desc": "rstream & transducer-based FSM for converting key event sequences into high-level commands",
+		"tags": [
+			"browser",
+			"example",
+			"reactive",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/rdom-key-sequences.jpg"
+	},
+	{
+		"id": "@example/rdom-klist",
+		"desc": "Basic usage of thi.ng/rdom keyed list component wrapper",
+		"tags": [
+			"atom",
+			"browser",
+			"example",
+			"reactive",
+			"ui"
+		],
+		"img": "examples/rdom-klist.png"
+	},
+	{
+		"id": "@example/rdom-lazy-load",
+		"desc": "Lazy loading components via @thi.ng/rdom",
+		"tags": [
+			"browser",
+			"example",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/rdom-lazy-load.png"
+	},
+	{
+		"id": "@example/rdom-lissajous",
+		"desc": "rdom & hiccup-canvas interop test",
+		"tags": [
+			"browser",
+			"canvas",
+			"example",
+			"reactive",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/rdom-lissajous.png"
+	},
+	{
+		"id": "@example/rdom-reactive-svg",
+		"desc": "Animated SVG elements with reactive attributes",
+		"tags": [
+			"2d",
+			"animation",
+			"browser",
+			"circle",
+			"color",
+			"example",
+			"reactive",
+			"svg",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/rdom-reactive-svg.jpg"
+	},
+	{
+		"id": "@example/rdom-router",
+		"desc": "Basic thi.ng/router usage with thi.ng/rdom components",
+		"tags": [
+			"atom",
+			"browser",
+			"example",
+			"reactive",
+			"ui"
+		],
+		"img": "examples/rdom-router.jpg"
+	},
+	{
+		"id": "@example/rdom-search-docs",
+		"desc": "Full umbrella repo doc string search w/ paginated results",
+		"tags": [
+			"browser",
+			"example",
+			"reactive",
+			"transducer",
+			"ui"
+		]
+	},
+	{
+		"id": "@example/rdom-svg-nodes",
+		"desc": "rdom powered SVG graph with draggable nodes",
+		"tags": [
+			"2d",
+			"atom",
+			"browser",
+			"example",
+			"geometry",
+			"interactive",
+			"rdom",
+			"reactive",
+			"svg",
+			"transducer",
+			"ui",
+			"vector"
+		],
+		"img": "examples/rdom-svg-nodes.png"
+	},
+	{
+		"id": "@example/rdom-web-components",
+		"desc": "Defining & using basic Web Components (with shadow DOM) via @thi.ng/rdom & @thi.ng/meta-css",
+		"tags": [
+			"browser",
+			"example",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/rdom-web-components.png"
+	},
+	{
+		"id": "@example/related-images",
+		"desc": "Responsive image gallery with tag-based Jaccard similarity ranking",
+		"tags": [
+			"browser",
+			"example",
+			"reactive",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/related-images.jpg"
+	},
+	{
+		"id": "@example/render-audio",
+		"desc": "Generative audio synth offline renderer and WAV file export",
+		"tags": [
+			"audio",
+			"browser",
+			"download",
+			"dsp",
+			"example",
+			"export",
+			"form",
+			"generative",
+			"generator",
+			"reactive",
+			"synth",
+			"tool",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/render-audio.png"
+	},
+	{
+		"id": "@example/rotating-voronoi",
+		"desc": "Animated Voronoi diagram, cubic splines & SVG download",
+		"tags": [
+			"2d",
+			"animation",
+			"browser",
+			"canvas",
+			"delaunay",
+			"download",
+			"export",
+			"geometry",
+			"interactive",
+			"reactive",
+			"rstream",
+			"spline",
+			"svg",
+			"transducer",
+			"ui",
+			"vector",
+			"voronoi"
+		],
+		"img": "examples/rotating-voronoi.jpg"
+	},
+	{
+		"id": "@example/router-basics",
+		"desc": "Complete mini SPA app w/ router & async content loading",
+		"tags": [
+			"atom",
+			"browser",
+			"example",
+			"ui"
+		],
+		"img": "examples/router-basics.jpg"
+	},
+	{
+		"id": "@example/rstream-dataflow",
+		"desc": "Minimal rstream dataflow graph",
+		"tags": [
+			"atom",
+			"browser",
+			"example",
+			"reactive",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/rs-dflow.png"
+	},
+	{
+		"id": "@example/rstream-event-loop",
+		"desc": "Minimal demo of using rstream constructs to form an interceptor-style event loop",
+		"tags": [
+			"browser",
+			"example",
+			"reactive",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/rstream-event-loop.png"
+	},
+	{
+		"id": "@example/rstream-grid",
+		"desc": "Interactive grid generator, SVG generation & export, undo/redo support",
+		"tags": [
+			"2d",
+			"atom",
+			"browser",
+			"download",
+			"example",
+			"export",
+			"form",
+			"generator",
+			"geometry",
+			"hiccup",
+			"history",
+			"reactive",
+			"svg",
+			"transducer",
+			"ui",
+			"undo"
+		],
+		"img": "examples/rstream-grid.jpg"
+	},
+	{
+		"id": "@example/rstream-hdom",
+		"desc": "rstream based UI updates & state handling",
+		"tags": [
+			"browser",
+			"example",
+			"reactive",
+			"transducer",
+			"ui"
+		]
+	},
+	{
+		"id": "@example/rstream-spreadsheet",
+		"desc": "rstream based spreadsheet w/ S-expression formula DSL",
+		"tags": [
+			"atom",
+			"browser",
+			"example",
+			"lisp",
+			"parser",
+			"reactive",
+			"s-expression",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/rstream-spreadsheet.png"
+	},
+	{
+		"id": "@example/rstream-sync",
+		"desc": "Minimal rstream sync() example using rdom",
+		"tags": [
+			"browser",
+			"example",
+			"reactive",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/rstream-sync.png"
+	},
+	{
+		"id": "@example/rstream-system-bus",
+		"desc": "Declarative component-based system with central rstream-based pubsub event bus",
+		"tags": [
+			"atom",
+			"browser",
+			"example",
+			"reactive",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/rstream-system-bus.png"
+	},
+	{
+		"id": "@example/scenegraph",
+		"desc": "2D scenegraph & shape picking",
+		"tags": [
+			"2d",
+			"animation",
+			"browser",
+			"canvas",
+			"example",
+			"geometry",
+			"interactive",
+			"line",
+			"polygon",
+			"query",
+			"rect",
+			"scenegraph",
+			"transducer",
+			"ui",
+			"vector"
+		],
+		"img": "examples/scenegraph.png"
+	},
+	{
+		"id": "@example/scenegraph-image",
+		"desc": "2D scenegraph & image map based geometry manipulation",
+		"tags": [
+			"2d",
+			"animation",
+			"browser",
+			"canvas",
+			"dsp",
+			"example",
+			"geometry",
+			"image",
+			"interactive",
+			"line",
+			"matrix",
+			"scenegraph",
+			"transducer",
+			"ui",
+			"vector"
+		],
+		"img": "examples/scenegraph-image.png"
+	},
+	{
+		"id": "@example/scenegraph-pan-zoom",
+		"desc": "Basic 2D scenegraph example with pan/zoom functionality",
+		"tags": [
+			"2d",
+			"browser",
+			"canvas",
+			"example",
+			"geometry",
+			"grid",
+			"interactive",
+			"polygon",
+			"scenegraph",
+			"ui",
+			"vector"
+		],
+		"img": "examples/scenegraph-pan-zoom.avif"
+	},
+	{
+		"id": "@example/shader-ast-canvas2d",
+		"desc": "2D canvas shader emulation",
+		"tags": [
+			"2d",
+			"browser",
+			"canvas",
+			"dsl",
+			"example",
+			"shader",
+			"shader-ast",
+			"transpiler"
+		],
+		"img": "shader-ast/shader-ast-01.jpg"
+	},
+	{
+		"id": "@example/shader-ast-easings",
+		"desc": "Shader-AST meta-programming techniques for animated function plots",
+		"tags": [
+			"2d",
+			"animation",
+			"browser",
+			"dsl",
+			"example",
+			"interpolation",
+			"math",
+			"plot",
+			"shader",
+			"shader-ast",
+			"transducer",
+			"tween",
+			"visualization",
+			"webgl"
+		],
+		"img": "examples/shader-ast-easings.png"
+	},
+	{
+		"id": "@example/shader-ast-evo",
+		"desc": "Evolutionary shader generation using genetic programming",
+		"tags": [
+			"2d",
+			"animation",
+			"browser",
+			"codegen",
+			"dsl",
+			"evolutionary",
+			"example",
+			"generator",
+			"image",
+			"shader",
+			"shader-ast",
+			"texture",
+			"transpiler",
+			"webgl"
+		],
+		"img": "examples/shader-ast-evo.jpg"
+	},
+	{
+		"id": "@example/shader-ast-noise",
+		"desc": "HOF shader procedural noise function composition",
+		"tags": [
+			"2d",
+			"animation",
+			"browser",
+			"dsl",
+			"example",
+			"noise",
+			"shader",
+			"shader-ast",
+			"simplex",
+			"texture",
+			"transpiler",
+			"webgl"
+		],
+		"img": "examples/shader-ast-noise.jpg"
+	},
+	{
+		"id": "@example/shader-ast-raymarch",
+		"desc": "WebGL & JS canvas2D raymarch shader cross-compilation",
+		"tags": [
+			"3d",
+			"animation",
+			"browser",
+			"dsl",
+			"example",
+			"raymarch",
+			"render",
+			"sdf",
+			"shader",
+			"shader-ast",
+			"transpiler",
+			"webgl"
+		],
+		"img": "shader-ast/shader-ast-raymarch.jpg"
+	},
+	{
+		"id": "@example/shader-ast-sdf2d",
+		"desc": "WebGL & JS canvas 2D SDF",
+		"tags": [
+			"2d",
+			"browser",
+			"dsl",
+			"example",
+			"sdf",
+			"shader",
+			"shader-ast",
+			"transpiler",
+			"webgl"
+		],
+		"img": "examples/shader-ast-sdf2d.jpg"
+	},
+	{
+		"id": "@example/shader-ast-tunnel",
+		"desc": "WebGL & Canvas2D textured tunnel shader",
+		"tags": [
+			"3d",
+			"animation",
+			"browser",
+			"canvas",
+			"color",
+			"dsl",
+			"example",
+			"render",
+			"shader",
+			"shader-ast",
+			"texture",
+			"transpiler",
+			"tunnel",
+			"webgl"
+		],
+		"img": "examples/shader-ast-tunnel.jpg"
+	},
+	{
+		"id": "@example/shader-ast-workers",
+		"desc": "Fork-join worker-based raymarch renderer (JS/CPU only)",
+		"tags": [
+			"3d",
+			"animation",
+			"browser",
+			"canvas",
+			"color",
+			"dsl",
+			"example",
+			"fork-join",
+			"raymarch",
+			"reactive",
+			"render",
+			"sdf",
+			"shader",
+			"shader-ast",
+			"transducer",
+			"transpiler",
+			"visualization",
+			"webgl",
+			"worker"
+		],
+		"img": "examples/shader-ast-workers.jpg"
+	},
+	{
+		"id": "@example/shader-graph",
+		"desc": "Minimal shader graph developed during livestream #2",
+		"tags": [
+			"2d",
+			"browser",
+			"dsl",
+			"example",
+			"matrix",
+			"reactive",
+			"shader",
+			"shader-ast",
+			"tool",
+			"ui",
+			"vector",
+			"webgl"
+		],
+		"img": "examples/shader-graph.jpg"
+	},
+	{
+		"id": "@example/simd-plot",
+		"desc": "Fitting, transforming & plotting 10k data points per frame using SIMD",
+		"tags": [
+			"2d",
+			"animation",
+			"browser",
+			"canvas",
+			"color",
+			"example",
+			"geometry",
+			"gradient",
+			"matrix",
+			"memory",
+			"memory-mapped",
+			"noise",
+			"plot",
+			"reactive",
+			"simd",
+			"transducer",
+			"vector",
+			"visualization",
+			"wasm"
+		],
+		"img": "examples/simd-plot.png"
+	},
+	{
+		"id": "@example/soa-ecs",
+		"desc": "Entity Component System w/ 100k 3D particles",
+		"tags": [
+			"3d",
+			"browser",
+			"canvas",
+			"dsl",
+			"ecs",
+			"example",
+			"matrix",
+			"particles",
+			"shader",
+			"shader-ast",
+			"soa",
+			"ui",
+			"vector",
+			"webgl"
+		],
+		"img": "examples/soa-ecs-100k.png"
+	},
+	{
+		"id": "@example/spline-tangent",
+		"desc": "Compute cubic spline position & tangent using Dual Numbers",
+		"tags": [
+			"2d",
+			"analysis",
+			"animation",
+			"bezier",
+			"browser",
+			"example",
+			"geometry",
+			"vector",
+			"visualization"
+		],
+		"img": "examples/spline-tangent.png"
+	},
+	{
+		"id": "@example/stacked-layout",
+		"desc": "Responsive & reactively computed stacked column layout",
+		"tags": [
+			"browser",
+			"color",
+			"example",
+			"reactive",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/stacked-layout.png"
+	},
+	{
+		"id": "@example/stratified-grid",
+		"desc": "2D Stratified grid sampling example",
+		"tags": [
+			"browser",
+			"example",
+			"geometry",
+			"transducer"
+		],
+		"img": "poisson/stratified-grid.png"
+	},
+	{
+		"id": "@example/svg-barchart",
+		"desc": "Simplistic SVG bar chart component",
+		"tags": [
+			"browser",
+			"example",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/svg-barchart.png"
+	},
+	{
+		"id": "@example/svg-particles",
+		"desc": "Basic 2D particle system w/ SVG shapes",
+		"tags": [
+			"browser",
+			"example",
+			"transducer",
+			"ui"
+		]
+	},
+	{
+		"id": "@example/svg-resample",
+		"desc": "SVG path parsing & dynamic resampling",
+		"tags": [
+			"browser",
+			"example",
+			"geometry",
+			"reactive",
+			"svg",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/svg-resample.png"
+	},
+	{
+		"id": "@example/svg-waveform",
+		"desc": "Additive waveform synthesis & SVG visualization with undo/redo",
+		"tags": [
+			"2d",
+			"atom",
+			"browser",
+			"example",
+			"generator",
+			"interactive",
+			"reactive",
+			"svg",
+			"transducer",
+			"ui",
+			"visualization",
+			"waveform"
+		],
+		"img": "examples/svg-waveform.jpg"
+	},
+	{
+		"id": "@example/talk-slides",
+		"desc": "hdom based slide deck viewer & slides from my ClojureX 2018 keynote",
+		"tags": [
+			"browser",
+			"example",
+			"reactive",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/talk-slides.png"
+	},
+	{
+		"id": "@example/text-canvas",
+		"desc": "3D wireframe textmode demo",
+		"tags": [
+			"3d",
+			"animation",
+			"ansi",
+			"ascii",
+			"browser",
+			"canvas",
+			"dsp",
+			"example",
+			"geometry",
+			"line",
+			"matrix",
+			"text",
+			"vector"
+		],
+		"img": "examples/text-canvas.png"
+	},
+	{
+		"id": "@example/text-canvas-image",
+		"desc": "Textmode image warping w/ 16bit color output",
+		"tags": [
+			"2d",
+			"animation",
+			"ascii",
+			"browser",
+			"canvas",
+			"example",
+			"image",
+			"text"
+		],
+		"img": "examples/text-canvas-image.png"
+	},
+	{
+		"id": "@example/thing-browser",
+		"desc": "Tree-based UI to find & explore thi.ng projects via their associated keywords",
+		"tags": [
+			"browser",
+			"fuzzy",
+			"interactive",
+			"meta-css",
+			"query",
+			"rdom",
+			"reactive",
+			"search",
+			"tool",
+			"transducer",
+			"tree",
+			"ui"
+		],
+		"img": "examples/thing-browser.avif"
+	},
+	{
+		"id": "@example/thing-packages-quiz",
+		"desc": "thi.ng/rdom & thi.ng/rstream based quiz to guess thi.ng package names",
+		"tags": [
+			"browser",
+			"example",
+			"interactive",
+			"random",
+			"rdom",
+			"reactive",
+			"ui"
+		],
+		"img": "examples/thing-packages-quiz.avif"
+	},
+	{
+		"id": "@example/todo-list",
+		"desc": "Obligatory to-do list example with undo/redo",
+		"tags": [
+			"atom",
+			"browser",
+			"example",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/todo-list.png"
+	},
+	{
+		"id": "@example/trace-bitmap",
+		"desc": "Multi-layer vectorization & dithering of bitmap images",
+		"tags": [
+			"1bit",
+			"2d",
+			"art",
+			"atom",
+			"bitmap",
+			"browser",
+			"canvas",
+			"color",
+			"conversion",
+			"dither",
+			"download",
+			"example",
+			"export",
+			"form",
+			"generator",
+			"geometry",
+			"image",
+			"line",
+			"pattern",
+			"penplotter",
+			"rdom",
+			"reactive",
+			"svg",
+			"tool",
+			"transducer",
+			"ui",
+			"vector"
+		],
+		"img": "examples/trace-bitmap.jpg"
+	},
+	{
+		"id": "@example/transducers-hdom",
+		"desc": "Transducer & rstream based hdom UI updates",
+		"tags": [
+			"browser",
+			"example",
+			"reactive",
+			"transducer",
+			"ui"
+		]
+	},
+	{
+		"id": "@example/triple-query",
+		"desc": "Triple store query results & sortable table",
+		"tags": [
+			"atom",
+			"browser",
+			"example",
+			"query",
+			"transducer",
+			"triples",
+			"ui"
+		],
+		"img": "examples/triple-query.png"
+	},
+	{
+		"id": "@example/tsne-colors",
+		"desc": "Animated t-SNE visualization of 4D data",
+		"tags": [
+			"2d",
+			"4d",
+			"nd",
+			"browser",
+			"circle",
+			"cluster",
+			"color",
+			"example",
+			"plot",
+			"reactive",
+			"scatter",
+			"tsne",
+			"vector",
+			"visualization"
+		],
+		"img": "examples/tsne-colors.avif"
+	},
+	{
+		"id": "@example/unbiased-normals",
+		"desc": "Visual comparison of biased vs. unbiased normal vectors projected on the surface of a sphere",
+		"tags": [
+			"browser",
+			"canvas",
+			"dsp",
+			"example",
+			"matrix",
+			"transducer",
+			"vector"
+		],
+		"img": "examples/unbiased-normals.png"
+	},
+	{
+		"id": "@example/viz-ridge-lines",
+		"desc": "Interactive ridge-line plot",
+		"tags": [
+			"2d",
+			"area",
+			"browser",
+			"color",
+			"cursor",
+			"dsl",
+			"example",
+			"form",
+			"interactive",
+			"plot",
+			"reactive",
+			"shader",
+			"shader-ast",
+			"svg",
+			"transducer",
+			"ui",
+			"visualization"
+		],
+		"img": "examples/viz-ridge-lines.avif"
+	},
+	{
+		"id": "@example/viz-scatter-plot",
+		"desc": "Interactive scatter & line plot of low-discrepancy samples",
+		"tags": [
+			"2d",
+			"browser",
+			"example",
+			"form",
+			"interactive",
+			"low-discrepancy",
+			"math",
+			"nonlinear",
+			"plot",
+			"reactive",
+			"scatter",
+			"svg",
+			"transducer",
+			"ui",
+			"vector",
+			"visualization"
+		],
+		"img": "examples/viz-scatter-plot.avif"
+	},
+	{
+		"id": "@example/webgl-arcball",
+		"desc": "3D arcball controller to rotate the camera view of a colored cube",
+		"tags": [
+			"3d",
+			"arcball",
+			"browser",
+			"color",
+			"example",
+			"geometry",
+			"interactive",
+			"matrix",
+			"soa",
+			"transducer",
+			"ui",
+			"vector",
+			"webgl"
+		],
+		"img": "examples/webgl-cube.png"
+	},
+	{
+		"id": "@example/webgl-channel-mixer",
+		"desc": "rdom & WebGL-based image channel editor",
+		"tags": [
+			"2d",
+			"browser",
+			"color",
+			"component",
+			"download",
+			"dsl",
+			"example",
+			"export",
+			"form",
+			"image",
+			"import",
+			"interactive",
+			"rdom",
+			"reactive",
+			"shader",
+			"shader-ast",
+			"tool",
+			"transducer",
+			"ui",
+			"webgl"
+		],
+		"img": "examples/webgl-channel-mixer.jpg"
+	},
+	{
+		"id": "@example/webgl-cube",
+		"desc": "WebGL multi-colored cube mesh",
+		"tags": [
+			"3d",
+			"animation",
+			"browser",
+			"color",
+			"example",
+			"geometry",
+			"matrix",
+			"transducer",
+			"ui",
+			"vector",
+			"webgl"
+		],
+		"img": "examples/webgl-cube.png"
+	},
+	{
+		"id": "@example/webgl-cubemap",
+		"desc": "WebGL cube maps with async texture loading",
+		"tags": [
+			"3d",
+			"animation",
+			"blend",
+			"browser",
+			"canvas",
+			"cubemap",
+			"dsl",
+			"dsp",
+			"example",
+			"geometry",
+			"image",
+			"matrix",
+			"reactive",
+			"shader",
+			"shader-ast",
+			"texture",
+			"ui",
+			"webgl"
+		],
+		"img": "examples/webgl-cubemap.jpg"
+	},
+	{
+		"id": "@example/webgl-float-fbo",
+		"desc": "Drawing to floating point offscreen / multi-pass shader pipeline",
+		"tags": [
+			"2d",
+			"blend",
+			"browser",
+			"drawing",
+			"dsl",
+			"example",
+			"float",
+			"image",
+			"noise",
+			"random",
+			"shader",
+			"shader-ast",
+			"texture",
+			"transducer",
+			"vector",
+			"webgl"
+		],
+		"img": "examples/webgl-float-fbo.jpg"
+	},
+	{
+		"id": "@example/webgl-game-of-life",
+		"desc": "Game of Life implemented as WebGL2 multi-pass shader pipeline",
+		"tags": [
+			"2d",
+			"animation",
+			"automata",
+			"browser",
+			"cellular",
+			"dsl",
+			"example",
+			"gpgpu",
+			"grid",
+			"multipass",
+			"pipeline",
+			"pixel",
+			"shader",
+			"shader-ast",
+			"simulation",
+			"texture",
+			"transducer",
+			"webgl"
+		],
+		"img": "examples/webgl-game-of-life.png"
+	},
+	{
+		"id": "@example/webgl-grid",
+		"desc": "WebGL instancing, animated grid",
+		"tags": [
+			"animation",
+			"browser",
+			"canvas",
+			"example",
+			"matrix",
+			"shader",
+			"texture",
+			"transducer",
+			"ui",
+			"vector",
+			"webgl"
+		],
+		"img": "examples/webgl-grid.jpg"
+	},
+	{
+		"id": "@example/webgl-mesh",
+		"desc": "Basic thi.ng/geom-mesh creation and conversion from OBJ import",
+		"tags": [],
+		"img": "examples/webgl-mesh.avif"
+	},
+	{
+		"id": "@example/webgl-msdf",
+		"desc": "WebGL MSDF text rendering & particle system",
+		"tags": [
+			"animation",
+			"browser",
+			"canvas",
+			"dsl",
+			"example",
+			"font",
+			"matrix",
+			"msdf",
+			"reactive",
+			"sdf",
+			"shader",
+			"shader-ast",
+			"transducer",
+			"typography",
+			"ui",
+			"vector",
+			"webgl"
+		],
+		"img": "examples/webgl-msdf.jpg"
+	},
+	{
+		"id": "@example/webgl-multipass",
+		"desc": "Minimal multi-pass / GPGPU example",
+		"tags": [
+			"browser",
+			"canvas",
+			"dsl",
+			"example",
+			"shader",
+			"shader-ast",
+			"webgl"
+		]
+	},
+	{
+		"id": "@example/webgl-obj",
+		"desc": "Basic 3D OBJ model loading & interactive arcball camera control",
+		"tags": [
+			"3d",
+			"arcball",
+			"browser",
+			"camera",
+			"canvas",
+			"example",
+			"fileformat",
+			"geometry",
+			"interactive",
+			"mesh",
+			"obj",
+			"parser",
+			"shader",
+			"stream",
+			"typescript",
+			"webgl",
+			"zoom"
+		],
+		"img": "examples/webgl-obj.avif"
+	},
+	{
+		"id": "@example/webgl-shadertoy",
+		"desc": "Shadertoy-like WebGL setup",
+		"tags": [
+			"browser",
+			"dsl",
+			"example",
+			"shader",
+			"shader-ast",
+			"webgl"
+		],
+		"img": "examples/webgl-shadertoy.jpg"
+	},
+	{
+		"id": "@example/webgl-ssao",
+		"desc": "WebGL screenspace ambient occlusion",
+		"tags": [
+			"browser",
+			"dsl",
+			"dsp",
+			"example",
+			"matrix",
+			"reactive",
+			"shader",
+			"shader-ast",
+			"transducer",
+			"ui",
+			"vector",
+			"webgl"
+		],
+		"img": "examples/webgl-ssao.jpg"
+	},
+	{
+		"id": "@example/webgl-texture-paint",
+		"desc": "Interactively drawing to & reading from a WebGL offscreen render texture",
+		"tags": [
+			"browser",
+			"canvas",
+			"color",
+			"drawing",
+			"dsl",
+			"dsp",
+			"example",
+			"interactive",
+			"shader",
+			"shader-ast",
+			"texture",
+			"webgl"
+		],
+		"img": "examples/webgl-texture-paint.jpg"
+	},
+	{
+		"id": "@example/wolfram",
+		"desc": "1D Wolfram automata with OBJ point cloud export",
+		"tags": [
+			"1d",
+			"ascii",
+			"automata",
+			"binary",
+			"browser",
+			"cellular",
+			"download",
+			"evolutionary",
+			"example",
+			"export",
+			"generative",
+			"obj",
+			"reactive",
+			"text",
+			"transducer",
+			"ui"
+		],
+		"img": "examples/wolfram.png"
+	},
+	{
+		"id": "@example/xml-converter",
+		"desc": "XML/HTML/SVG to hiccup/JS conversion",
+		"tags": [
+			"browser",
+			"cli",
+			"conversion",
+			"example",
+			"export",
+			"form",
+			"hiccup",
+			"interactive",
+			"json",
+			"reactive",
+			"svg",
+			"syntax",
+			"tool",
+			"transducer",
+			"ui",
+			"xml"
+		],
+		"img": "examples/xml-converter.png"
+	},
+	{
+		"id": "@example/zig-canvas",
+		"desc": "Zig-based DOM creation & canvas drawing app",
+		"tags": [
+			"2d",
+			"browser",
+			"canvas",
+			"dom",
+			"download",
+			"drawing",
+			"example",
+			"export",
+			"history",
+			"interactive",
+			"interop",
+			"ui",
+			"undo",
+			"wasm",
+			"zig"
+		],
+		"img": "examples/zig-canvas.png"
+	},
+	{
+		"id": "@example/zig-cellular",
+		"desc": "Zig-based 2D multi-behavior cellular automata",
+		"tags": [
+			"2d",
+			"animation",
+			"automata",
+			"browser",
+			"canvas",
+			"cellular",
+			"evolutionary",
+			"example",
+			"generative",
+			"interop",
+			"wasm",
+			"zig"
+		],
+		"img": "examples/zig-cellular.jpg"
+	},
+	{
+		"id": "@example/zig-counter",
+		"desc": "Simple Zig/WASM click counter DOM component",
+		"tags": [
+			"browser",
+			"counter",
+			"delay",
+			"event",
+			"example",
+			"interop",
+			"time",
+			"ui",
+			"wasm",
+			"zig"
+		],
+		"img": "examples/zig-counter.png"
+	},
+	{
+		"id": "@example/zig-todo-list",
+		"desc": "Zig-based To-Do list, DOM creation, local storage task persistence",
+		"tags": [
+			"browser",
+			"codegen",
+			"example",
+			"interop",
+			"time",
+			"todo",
+			"tool",
+			"ui",
+			"wasm",
+			"zig"
+		],
+		"img": "examples/zig-todo-list.png"
+	},
+	{
+		"id": "@example/zig-webgl",
+		"desc": "Basic Zig/WebAssembly WebGL demo",
+		"tags": [
+			"2d",
+			"animation",
+			"browser",
+			"example",
+			"interop",
+			"shader",
+			"time",
+			"wasm",
+			"webgl",
+			"zig"
+		],
+		"img": "examples/zig-webgl.avif"
+	}
+]

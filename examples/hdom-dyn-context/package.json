@@ -22,7 +22,7 @@
 	},
 	"devDependencies": {
 		"typescript": "^6.0.3",
-		"vite": "^8.4.0"
+		"vite": "^8.4.3"
 	},
 	"thi.ng": {
 		"readme": [
