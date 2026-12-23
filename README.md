@@ -314,16 +314,17 @@ feature or `develop` branches)
 
 ### Latest updates
 
-As of: 2026-12-16
+As of: 2026-12-23
 
-| Status                                        | Package                                                 | Version                                                                                                                       | Changelog                                            |
-|:----------------------------------------------|:--------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------|
-| ![](https://img.shields.io/badge/-fix-orange) | [`@thi.ng/math`](./packages/math)                       | [![version](https://img.shields.io/npm/v/@thi.ng/math.svg)](https://www.npmjs.com/package/@thi.ng/math)                       | [changelog](./packages/math/CHANGELOG.md)            |
-| ![](https://img.shields.io/badge/-feat-green) | [`@thi.ng/pixel`](./packages/pixel)                     | [![version](https://img.shields.io/npm/v/@thi.ng/pixel.svg)](https://www.npmjs.com/package/@thi.ng/pixel)                     | [changelog](./packages/pixel/CHANGELOG.md)           |
-| ![](https://img.shields.io/badge/-fix-orange) | [`@thi.ng/pixel-io-netpbm`](./packages/pixel-io-netpbm) | [![version](https://img.shields.io/npm/v/@thi.ng/pixel-io-netpbm.svg)](https://www.npmjs.com/package/@thi.ng/pixel-io-netpbm) | [changelog](./packages/pixel-io-netpbm/CHANGELOG.md) |
-| ![](https://img.shields.io/badge/-fix-orange) | [`@thi.ng/pixel-io-tiff`](./packages/pixel-io-tiff)     | [![version](https://img.shields.io/npm/v/@thi.ng/pixel-io-tiff.svg)](https://www.npmjs.com/package/@thi.ng/pixel-io-tiff)     | [changelog](./packages/pixel-io-tiff/CHANGELOG.md)   |
-| ![](https://img.shields.io/badge/-fix-orange) | [`@thi.ng/server`](./packages/server)                   | [![version](https://img.shields.io/npm/v/@thi.ng/server.svg)](https://www.npmjs.com/package/@thi.ng/server)                   | [changelog](./packages/server/CHANGELOG.md)          |
-| ![](https://img.shields.io/badge/-fix-orange) | [`@thi.ng/transducers`](./packages/transducers)         | [![version](https://img.shields.io/npm/v/@thi.ng/transducers.svg)](https://www.npmjs.com/package/@thi.ng/transducers)         | [changelog](./packages/transducers/CHANGELOG.md)     |
+| Status                                           | Package                                                 | Version                                                                                                                       | Changelog                                            |
+|:-------------------------------------------------|:--------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------|
+| ![](https://img.shields.io/badge/-feat-green)    | [`@thi.ng/scenegraph`](./packages/scenegraph)           | [![version](https://img.shields.io/npm/v/@thi.ng/scenegraph.svg)](https://www.npmjs.com/package/@thi.ng/scenegraph)           | [changelog](./packages/scenegraph/CHANGELOG.md)      |
+| ![](https://img.shields.io/badge/-feat-green)    | [`@thi.ng/shader-ast`](./packages/shader-ast)           | [![version](https://img.shields.io/npm/v/@thi.ng/shader-ast.svg)](https://www.npmjs.com/package/@thi.ng/shader-ast)           | [changelog](./packages/shader-ast/CHANGELOG.md)      |
+| ![](https://img.shields.io/badge/-feat-green)    | [`@thi.ng/vectors`](./packages/vectors)                 | [![version](https://img.shields.io/npm/v/@thi.ng/vectors.svg)](https://www.npmjs.com/package/@thi.ng/vectors)                 | [changelog](./packages/vectors/CHANGELOG.md)         |
+| ![](https://img.shields.io/badge/-refactor-cyan) | [`@thi.ng/wasm-api-webgl`](./packages/wasm-api-webgl)   | [![version](https://img.shields.io/npm/v/@thi.ng/wasm-api-webgl.svg)](https://www.npmjs.com/package/@thi.ng/wasm-api-webgl)   | [changelog](./packages/wasm-api-webgl/CHANGELOG.md)  |
+| ![](https://img.shields.io/badge/-feat-green)    | [`@thi.ng/webgl`](./packages/webgl)                     | [![version](https://img.shields.io/npm/v/@thi.ng/webgl.svg)](https://www.npmjs.com/package/@thi.ng/webgl)                     | [changelog](./packages/webgl/CHANGELOG.md)           |
+| ![](https://img.shields.io/badge/-refactor-cyan) | [`@thi.ng/webgl-shadertoy`](./packages/webgl-shadertoy) | [![version](https://img.shields.io/npm/v/@thi.ng/webgl-shadertoy.svg)](https://www.npmjs.com/package/@thi.ng/webgl-shadertoy) | [changelog](./packages/webgl-shadertoy/CHANGELOG.md) |
+
 
 ### Algorithms & data structures
 
