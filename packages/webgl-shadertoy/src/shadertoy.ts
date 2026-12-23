@@ -2,12 +2,16 @@
 import { F, I, V2, V4 } from "@thi.ng/shader-ast/api/types";
 import { assign } from "@thi.ng/shader-ast/ast/assign";
 import { defMain, defn } from "@thi.ng/shader-ast/ast/function";
-import { FLOAT0, FLOAT1, vec4 } from "@thi.ng/shader-ast/ast/lit";
-import type { DefShaderOpts, ModelSpec } from "@thi.ng/webgl";
+import type {
+	DefShaderOpts,
+	ModelSpec,
+	UncompiledModelSpec,
+} from "@thi.ng/webgl";
 import { compileModel } from "@thi.ng/webgl/buffer";
 import { draw } from "@thi.ng/webgl/draw";
 import { defQuadModel } from "@thi.ng/webgl/geo/quad";
 import { defShader } from "@thi.ng/webgl/shader";
+import { PASSTHROUGH_VS } from "@thi.ng/webgl/shaders/pipeline";
 import type {
 	IShaderToy,
 	MainImageFn,
@@ -21,9 +25,9 @@ export class ShaderToy<U extends ShaderToyUniforms> implements IShaderToy<U> {
 	active = false;
 
 	constructor(public opts: ShaderToyOpts<U>) {
-		this.model = defQuadModel({ uv: false });
-		this.model.textures = opts.textures || [];
-		compileModel(opts.gl, this.model);
+		const model = defQuadModel({ uv: false });
+		model.textures = opts.textures || [];
+		this.model = compileModel(opts.gl, <UncompiledModelSpec>model);
 
 		opts.canvas.addEventListener("mousemove", (e) => {
 			const rect = opts.canvas.getBoundingClientRect();
@@ -77,14 +81,7 @@ export class ShaderToy<U extends ShaderToyUniforms> implements IShaderToy<U> {
 		model.shader = defShader(
 			opts.gl,
 			{
-				vs: (gl, _, ins) => [
-					defMain(() => [
-						assign(
-							gl.gl_Position,
-							vec4(ins.position, FLOAT0, FLOAT1)
-						),
-					]),
-				],
+				vs: PASSTHROUGH_VS,
 				fs: (gl, unis, _, outputs) => [
 					defMain(() => [
 						assign(
@@ -100,8 +97,8 @@ export class ShaderToy<U extends ShaderToyUniforms> implements IShaderToy<U> {
 				},
 				uniforms: {
 					resolution: V2,
-					mouse: [V2, [0, 0]],
-					mouseButtons: [I, 0],
+					mouse: V2,
+					mouseButtons: I,
 					time: F,
 					...opts.uniforms,
 				},
