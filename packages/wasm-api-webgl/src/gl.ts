@@ -24,9 +24,10 @@ import type {
 	ShaderVaryingSpec,
 	ShaderVaryingSpecs,
 	UniformDecl,
-	ModelAttributeSpecs as WEBGL_ModelAttributeSpecs,
 	ModelSpec as WEBGL_ModelSpec,
 	ShaderSpec as WEBGL_ShaderSpec,
+	UncompiledModelAttributeSpecs as WEBGL_UncompiledModelAttributeSpecs,
+	UncompiledModelSpec as WEBGL_UncompiledModelSpec,
 	UniformValue as WEBGL_UniformValue,
 	UniformValues as WEBGL_UniformValues,
 } from "@thi.ng/webgl";
@@ -188,7 +189,7 @@ export class WasmWebGL implements IWasmAPI<WasmWebGLExports> {
 
 			createModel: (ctxID, addr) => {
 				const buildAttribs = (specs: ModelAttribSpec[]) => {
-					const attribs: WEBGL_ModelAttributeSpecs = {};
+					const attribs: WEBGL_UncompiledModelAttributeSpecs = {};
 					for (const att of specs) {
 						attribs[att.name.deref()] = <ModelAttributeSpec>{
 							type: att.type,
@@ -217,7 +218,7 @@ export class WasmWebGL implements IWasmAPI<WasmWebGLExports> {
 
 				const gl = this.contexts.get(ctxID);
 				const spec = this.$ModelSpec.instance(addr);
-				const modelSpec: WEBGL_ModelSpec = {
+				const modelSpec: WEBGL_UncompiledModelSpec = {
 					shader: this.shaders.get(spec.shader),
 					attribs: buildAttribs(spec.attribs),
 					uniforms: buildUniforms(spec.uniforms),
