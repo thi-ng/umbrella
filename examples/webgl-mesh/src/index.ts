@@ -13,7 +13,6 @@ import {
 	glCanvas,
 	PHONG,
 	type GLMat4,
-	type UncompiledModelSpec,
 } from "@thi.ng/webgl";
 import MODEL_URL from "./bunny.obj?url";
 
@@ -84,7 +83,7 @@ const { canvas, gl } = glCanvas({
 const mesh = await objMesh();
 console.log(mesh, mesh.hashV.stats());
 
-const model = compileModel(gl, <UncompiledModelSpec>{
+const model = compileModel(gl, {
 	shader: PHONG({ color: "color" }),
 	uniforms: {
 		proj: <GLMat4>perspective([], 60, 1, 0.1, 10),

@@ -13,7 +13,7 @@ import {
 	LAMBERT,
 	type GLMat4,
 	type GLVec3,
-	type ModelSpec,
+	type UncompiledModelSpec,
 } from "@thi.ng/webgl";
 
 const W = Math.min(window.innerWidth - 32, window.innerHeight - 64);
@@ -29,7 +29,7 @@ const arcball = defArcBall(canvas.width, canvas.height, { eyeDist: 4 });
 
 // function to create a cube geometry assigning different nornals and colors to
 // each of the 6 faces...
-const cube = (): Partial<ModelSpec> => {
+const cube = (): Partial<UncompiledModelSpec> => {
 	const soa = new SOA(36, {
 		position: { size: 3 },
 		normal: { size: 3 },
@@ -63,7 +63,7 @@ const cube = (): Partial<ModelSpec> => {
 };
 
 // create WebGL geometry buffers, compile shader
-const model = compileModel(gl, <ModelSpec>{
+const model = compileModel(gl, <UncompiledModelSpec>{
 	shader: defShader(gl, LAMBERT({ color: "col" })),
 	uniforms: {
 		proj: <GLMat4>perspective([], 60, 1, 0.1, 10),

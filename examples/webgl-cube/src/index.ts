@@ -24,7 +24,7 @@ import {
 
 const BG_COL = [0, 0, 0, 1];
 
-const cube = (): Partial<ModelSpec> => {
+const cube = () => {
 	const soa = new SOA(36, {
 		pos: { size: 3 },
 		normal: { size: 3 },
@@ -62,7 +62,7 @@ const app = () => {
 	let model: ModelSpec;
 	const canvas = canvasWebGL({
 		init(_, gl) {
-			model = compileModel(gl, <ModelSpec>{
+			model = compileModel(gl, {
 				shader: defShader(gl, LAMBERT({ color: "col" })),
 				uniforms: {
 					proj: <GLMat4>perspective([], 60, 1, 0.1, 10),
