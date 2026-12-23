@@ -23,3 +23,15 @@ test("padRight", () => {
 	expect(str.padRight(4)(12345)).toBe("12345");
 	expect(str.padRight(5)).toBe(str.padRight(5));
 });
+
+test("units round up to the next unit", () => {
+	expect(str.bytes(1023)).toBe("1023 bytes");
+	expect(str.bytes(1536)).toBe("1.50 KB");
+	expect(str.bytes(1048575)).toBe("1.00 MB");
+	expect(str.bytes(-1048575)).toBe("-1.00 MB");
+	expect(str.bytes(1048570)).toBe("1023.99 KB");
+	expect(str.seconds(59.9996)).toBe("1.000 mins");
+	expect(str.meters(0.99996)).toBe("1.00 m");
+	expect(str.unitless(999.96)).toBe("1.0k");
+	expect(str.grams(999999)).toBe("1.00 t");
+});
