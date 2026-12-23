@@ -26,15 +26,23 @@ export class Node2D
 {
 	translate: Vec;
 	rotate: number;
-	scale: Vec | number;
+	protected _scale: Vec;
 
 	constructor(opts: Node2DOpts) {
 		super(opts);
 		this.translate = opts.translate ?? [0, 0];
 		this.rotate = opts.rotate ?? 0;
 		const scale = opts.scale ?? 1;
-		this.scale = isNumber(scale) ? [scale, scale] : scale;
+		this._scale = isNumber(scale) ? [scale, scale] : scale;
 		this.update();
+	}
+
+	get scale(): Vec {
+		return this._scale;
+	}
+
+	set scale(s: Vec | number) {
+		this._scale = isNumber(s) ? [s, s] : s;
 	}
 
 	copy() {
@@ -43,14 +51,19 @@ export class Node2D
 			parent: this.parent,
 			translate: set2([], this.translate),
 			rotate: this.rotate,
-			scale: set2([], <Vec>this.scale),
+			scale: set2([], <Vec>this._scale),
 			body: this.body,
 		});
 	}
 
 	update() {
 		if (this.enabled) {
-			this.mat = transform23([], this.translate, this.rotate, this.scale);
+			this.mat = transform23(
+				[],
+				this.translate,
+				this.rotate,
+				this._scale
+			);
 			if (this.parent) {
 				mulM23(this.mat, this.parent.mat, this.mat);
 			}
@@ -75,12 +88,10 @@ export class Node2D
 
 	scaleWithReferencePoint(ref: ReadonlyVec, scale: ReadonlyVec | number) {
 		if (this.enabled) {
-			const currScale = isNumber(this.scale)
-				? setN2([], this.scale)
-				: this.scale;
+			const currScale = this._scale;
 			const newScale = isNumber(scale) ? setN2([], scale) : scale;
 			const delta = sub2([], currScale, newScale);
-			this.scale = newScale;
+			this._scale = newScale;
 			this.translate = madd2([], ref, delta, this.translate);
 			this.update();
 		}

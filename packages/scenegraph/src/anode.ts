@@ -1,12 +1,12 @@
 // SPDX-License-Identifier: Apache-2.0
-import type { Maybe, Nullable } from "@thi.ng/api";
+import type { IDeref, Maybe, Nullable } from "@thi.ng/api";
 import { isNumber } from "@thi.ng/checks/is-number";
 import { assert } from "@thi.ng/errors/assert";
 import type { Mat } from "@thi.ng/matrices";
 import type { ReadonlyVec, Vec } from "@thi.ng/vectors";
 import type { CommonNodeOpts, ISceneNode, NodeInfo } from "./api.js";
 
-export abstract class ANode<T extends ISceneNode<any>> {
+export abstract class ANode<T extends ISceneNode<any>> implements IDeref<Mat> {
 	id: string;
 	parent: Nullable<T>;
 	children: T[];
@@ -37,6 +37,10 @@ export abstract class ANode<T extends ISceneNode<any>> {
 		this.invMat = [];
 		this.enabled = enabled;
 		this.display = display;
+	}
+
+	deref() {
+		return this.mat;
 	}
 
 	appendChild(node: T) {
@@ -75,7 +79,7 @@ export abstract class ANode<T extends ISceneNode<any>> {
 	childForPoint(p: ReadonlyVec): Maybe<NodeInfo<T>> {
 		if (this.enabled) {
 			const children = this.children;
-			for (let i = children.length; i-- > 0; ) {
+			for (let i = children.length; i-- > 0;) {
 				const n = children[i].childForPoint(p);
 				if (n) {
 					return n;

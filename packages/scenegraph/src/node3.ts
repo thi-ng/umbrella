@@ -26,15 +26,23 @@ export class Node3D
 {
 	translate: Vec;
 	rotate: Vec;
-	scale: Vec | number;
+	protected _scale: Vec;
 
 	constructor(opts: Node3DOpts) {
 		super(opts);
 		this.translate = opts.translate ?? [0, 0, 0];
 		this.rotate = opts.rotate ?? [0, 0, 0];
 		const scale = opts.scale ?? 1;
-		this.scale = isNumber(scale) ? [scale, scale, scale] : scale;
+		this._scale = isNumber(scale) ? [scale, scale, scale] : scale;
 		this.update();
+	}
+
+	get scale(): Vec {
+		return this._scale;
+	}
+
+	set scale(s: Vec | number) {
+		this._scale = isNumber(s) ? [s, s, s] : s;
 	}
 
 	copy() {
@@ -43,14 +51,19 @@ export class Node3D
 			parent: this.parent,
 			translate: set3([], this.translate),
 			rotate: set3([], this.rotate),
-			scale: set3([], <Vec>this.scale),
+			scale: set3([], this._scale),
 			body: this.body,
 		});
 	}
 
 	update() {
 		if (this.enabled) {
-			this.mat = transform44([], this.translate, this.rotate, this.scale);
+			this.mat = transform44(
+				[],
+				this.translate,
+				this.rotate,
+				this._scale
+			);
 			if (this.parent) {
 				mulM44(this.mat, this.parent.mat, this.mat);
 			}
@@ -75,12 +88,10 @@ export class Node3D
 
 	scaleWithReferencePoint(ref: ReadonlyVec, scale: ReadonlyVec | number) {
 		if (this.enabled) {
-			const currScale = isNumber(this.scale)
-				? setN3([], this.scale)
-				: this.scale;
+			const currScale = this._scale;
 			const newScale = isNumber(scale) ? setN3([], scale) : scale;
 			const delta = sub3([], currScale, newScale);
-			this.scale = newScale;
+			this._scale = newScale;
 			this.translate = madd3([], ref, delta, this.translate);
 			this.update();
 		}
