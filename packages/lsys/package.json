@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/lsys",
-	"version": "2.3.72",
+	"version": "2.3.73",
 	"description": "Functional, extensible L-System architecture w/ support for probabilistic rules",
 	"type": "module",
 	"module": "./index.js",
@@ -41,13 +41,13 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.29",
-		"@thi.ng/checks": "^3.11.3",
-		"@thi.ng/compose": "^3.0.67",
-		"@thi.ng/errors": "^2.6.19",
-		"@thi.ng/math": "^5.15.18",
-		"@thi.ng/random": "^4.1.56",
-		"@thi.ng/transducers": "^9.7.2",
-		"@thi.ng/vectors": "^8.7.3"
+		"@thi.ng/checks": "^3.11.4",
+		"@thi.ng/compose": "^3.0.68",
+		"@thi.ng/errors": "^2.6.20",
+		"@thi.ng/math": "^5.15.19",
+		"@thi.ng/random": "^4.1.57",
+		"@thi.ng/transducers": "^9.7.3",
+		"@thi.ng/vectors": "^8.8.0"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

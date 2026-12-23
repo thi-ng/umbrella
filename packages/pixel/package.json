@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/pixel",
-	"version": "7.7.1",
+	"version": "7.7.2",
 	"description": "Typedarray integer & float pixel buffers w/ customizable formats, blitting, drawing, convolution",
 	"type": "module",
 	"module": "./index.js",
@@ -45,9 +45,9 @@
 	"dependencies": {
 		"@thi.ng/api": "^8.12.29",
 		"@thi.ng/canvas": "^1.1.21",
-		"@thi.ng/checks": "^3.11.3",
-		"@thi.ng/errors": "^2.6.19",
-		"@thi.ng/math": "^5.15.18",
+		"@thi.ng/checks": "^3.11.4",
+		"@thi.ng/errors": "^2.6.20",
+		"@thi.ng/math": "^5.15.19",
 		"@thi.ng/porter-duff": "^2.1.141"
 	},
 	"devDependencies": {

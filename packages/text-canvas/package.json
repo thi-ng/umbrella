@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/text-canvas",
-	"version": "3.0.132",
+	"version": "3.0.133",
 	"description": "Text based canvas, drawing, plotting, tables with arbitrary formatting (incl. ANSI/HTML)",
 	"type": "module",
 	"module": "./index.js",
@@ -41,14 +41,14 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.29",
-		"@thi.ng/arrays": "^2.14.28",
-		"@thi.ng/checks": "^3.11.3",
-		"@thi.ng/errors": "^2.6.19",
-		"@thi.ng/geom-clip-line": "^2.3.188",
-		"@thi.ng/math": "^5.15.18",
-		"@thi.ng/strings": "^3.12.12",
+		"@thi.ng/arrays": "^2.14.29",
+		"@thi.ng/checks": "^3.11.4",
+		"@thi.ng/errors": "^2.6.20",
+		"@thi.ng/geom-clip-line": "^2.3.189",
+		"@thi.ng/math": "^5.15.19",
+		"@thi.ng/strings": "^3.12.13",
 		"@thi.ng/text-format": "^2.2.69",
-		"@thi.ng/transducers": "^9.7.2"
+		"@thi.ng/transducers": "^9.7.3"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

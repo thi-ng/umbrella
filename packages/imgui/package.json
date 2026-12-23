@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/imgui",
-	"version": "3.2.88",
+	"version": "3.2.89",
 	"description": "Immediate mode GUI with flexible state handling & data only shape output",
 	"type": "module",
 	"module": "./index.js",
@@ -41,14 +41,14 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.29",
-		"@thi.ng/checks": "^3.11.3",
-		"@thi.ng/geom": "^8.3.41",
-		"@thi.ng/geom-isec": "^4.0.98",
-		"@thi.ng/layout": "^4.1.23",
-		"@thi.ng/math": "^5.15.18",
-		"@thi.ng/ramp": "^3.3.98",
-		"@thi.ng/transducers": "^9.7.2",
-		"@thi.ng/vectors": "^8.7.3"
+		"@thi.ng/checks": "^3.11.4",
+		"@thi.ng/geom": "^8.3.42",
+		"@thi.ng/geom-isec": "^4.0.99",
+		"@thi.ng/layout": "^4.1.24",
+		"@thi.ng/math": "^5.15.19",
+		"@thi.ng/ramp": "^3.3.99",
+		"@thi.ng/transducers": "^9.7.3",
+		"@thi.ng/vectors": "^8.8.0"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

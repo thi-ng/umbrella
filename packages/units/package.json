@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/units",
-	"version": "1.5.2",
+	"version": "1.5.3",
 	"description": "Extensible SI unit creation, conversions, quantities & calculations, CLI calculator (incl. Lisp-like DSL and ~170 predefined units & constants)",
 	"type": "module",
 	"module": "./index.js",
@@ -42,13 +42,13 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.29",
-		"@thi.ng/args": "^3.2.29",
-		"@thi.ng/checks": "^3.11.3",
+		"@thi.ng/args": "^3.2.30",
+		"@thi.ng/checks": "^3.11.4",
 		"@thi.ng/compare": "^2.5.17",
 		"@thi.ng/equiv": "^2.1.118",
-		"@thi.ng/errors": "^2.6.19",
-		"@thi.ng/sexpr": "^1.1.41",
-		"@thi.ng/strings": "^3.12.12"
+		"@thi.ng/errors": "^2.6.20",
+		"@thi.ng/sexpr": "^1.1.42",
+		"@thi.ng/strings": "^3.12.13"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

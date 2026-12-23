@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/column-store",
-	"version": "0.14.10",
+	"version": "0.14.11",
 	"description": "In-memory column store database with customizable column types, extensible query engine with support for nested queries, bitfield indexing for query acceleration, JSON serialization with optional RLE compression",
 	"type": "module",
 	"module": "./index.js",
@@ -41,11 +41,11 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.29",
-		"@thi.ng/bidir-index": "^1.5.17",
-		"@thi.ng/checks": "^3.11.3",
+		"@thi.ng/bidir-index": "^1.5.18",
+		"@thi.ng/checks": "^3.11.4",
 		"@thi.ng/compare": "^2.5.17",
-		"@thi.ng/errors": "^2.6.19",
-		"@thi.ng/rle-pack": "^3.2.17"
+		"@thi.ng/errors": "^2.6.20",
+		"@thi.ng/rle-pack": "^3.2.18"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

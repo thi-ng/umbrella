@@ -1,6 +1,6 @@
 # Change Log
 
-- **Last updated**: 2026-12-16T11:01:10Z
+- **Last updated**: 2026-12-23T16:50:29Z
 - **Generator**: [thi.ng/monopub](https://thi.ng/monopub)
 
 All notable changes to this project will be documented in this file.
@@ -10,6 +10,12 @@ See [Conventional Commits](https://conventionalcommits.org/) for commit guidelin
 
 **Note:** Unlisted _patch_ versions only involve non-code or otherwise excluded changes
 and/or version bumps of transitive dependencies.
+
+## [1.2.0](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/shader-ast@1.2.0/packages/shader-ast) (2026-12-23)
+
+#### 🚀 Features
+
+- enable webgl2 matrix types ([f792937](https://codeberg.org/thi.ng/umbrella/commit/f792937))
 
 ### [1.1.37](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/shader-ast@1.1.37/packages/shader-ast) (2026-02-07)
 

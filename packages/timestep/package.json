@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/timestep",
-	"version": "1.0.74",
+	"version": "1.0.75",
 	"description": "Deterministic fixed timestep simulation updates with state interpolation",
 	"type": "module",
 	"module": "./index.js",
@@ -41,8 +41,8 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.29",
-		"@thi.ng/math": "^5.15.18",
-		"@thi.ng/vectors": "^8.7.3"
+		"@thi.ng/math": "^5.15.19",
+		"@thi.ng/vectors": "^8.8.0"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

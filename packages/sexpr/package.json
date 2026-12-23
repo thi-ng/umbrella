@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/sexpr",
-	"version": "1.1.41",
+	"version": "1.1.42",
 	"description": "Extensible S-Expression parser & runtime infrastructure",
 	"type": "module",
 	"module": "./index.js",
@@ -41,9 +41,9 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.29",
-		"@thi.ng/checks": "^3.11.3",
-		"@thi.ng/defmulti": "^3.0.107",
-		"@thi.ng/strings": "^3.12.12"
+		"@thi.ng/checks": "^3.11.4",
+		"@thi.ng/defmulti": "^3.0.108",
+		"@thi.ng/strings": "^3.12.13"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

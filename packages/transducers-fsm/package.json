@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/transducers-fsm",
-	"version": "2.2.179",
+	"version": "2.2.180",
 	"description": "Transducer-based Finite State Machine transformer",
 	"type": "module",
 	"module": "./index.js",
@@ -41,7 +41,7 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.29",
-		"@thi.ng/transducers": "^9.7.2"
+		"@thi.ng/transducers": "^9.7.3"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

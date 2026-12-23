@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/arcball",
-	"version": "1.2.6",
+	"version": "1.2.7",
 	"description": "3D arcball controller for intuitive click & drag gesture-based camera view rotations. Quaternion-based.",
 	"type": "module",
 	"module": "./index.js",
@@ -41,9 +41,9 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.29",
-		"@thi.ng/matrices": "^3.0.57",
-		"@thi.ng/rstream-gestures": "^5.0.184",
-		"@thi.ng/vectors": "^8.7.3"
+		"@thi.ng/matrices": "^3.0.58",
+		"@thi.ng/rstream-gestures": "^5.0.185",
+		"@thi.ng/vectors": "^8.8.0"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

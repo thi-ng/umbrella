@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/ksuid",
-	"version": "3.2.129",
+	"version": "3.2.130",
 	"description": "Configurable K-sortable unique IDs, ULIDs, binary & base-N encoded, 32/48/64bit time resolutions",
 	"type": "module",
 	"module": "./index.js",
@@ -43,9 +43,9 @@
 	},
 	"dependencies": {
 		"@thi.ng/base-n": "^2.7.74",
-		"@thi.ng/errors": "^2.6.19",
-		"@thi.ng/random": "^4.1.56",
-		"@thi.ng/strings": "^3.12.12"
+		"@thi.ng/errors": "^2.6.20",
+		"@thi.ng/random": "^4.1.57",
+		"@thi.ng/strings": "^3.12.13"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

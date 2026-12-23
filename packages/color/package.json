@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/color",
-	"version": "5.8.36",
+	"version": "5.8.37",
 	"description": "Array-based color types, CSS parsing, conversions, transformations, declarative theme generation, gradients, presets",
 	"type": "module",
 	"module": "./index.js",
@@ -45,18 +45,18 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.29",
-		"@thi.ng/arrays": "^2.14.28",
+		"@thi.ng/arrays": "^2.14.29",
 		"@thi.ng/binary": "^3.7.1",
-		"@thi.ng/checks": "^3.11.3",
+		"@thi.ng/checks": "^3.11.4",
 		"@thi.ng/compare": "^2.5.17",
-		"@thi.ng/compose": "^3.0.67",
-		"@thi.ng/defmulti": "^3.0.107",
-		"@thi.ng/errors": "^2.6.19",
-		"@thi.ng/math": "^5.15.18",
-		"@thi.ng/random": "^4.1.56",
-		"@thi.ng/strings": "^3.12.12",
-		"@thi.ng/transducers": "^9.7.2",
-		"@thi.ng/vectors": "^8.7.3"
+		"@thi.ng/compose": "^3.0.68",
+		"@thi.ng/defmulti": "^3.0.108",
+		"@thi.ng/errors": "^2.6.20",
+		"@thi.ng/math": "^5.15.19",
+		"@thi.ng/random": "^4.1.57",
+		"@thi.ng/strings": "^3.12.13",
+		"@thi.ng/transducers": "^9.7.3",
+		"@thi.ng/vectors": "^8.8.0"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

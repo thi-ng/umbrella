@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/gp",
-	"version": "1.0.70",
+	"version": "1.0.71",
 	"description": "Genetic programming helpers & strategies (tree based & multi-expression programming)",
 	"type": "module",
 	"module": "./index.js",
@@ -41,11 +41,11 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.29",
-		"@thi.ng/errors": "^2.6.19",
-		"@thi.ng/math": "^5.15.18",
-		"@thi.ng/random": "^4.1.56",
-		"@thi.ng/transducers": "^9.7.2",
-		"@thi.ng/zipper": "^2.1.183"
+		"@thi.ng/errors": "^2.6.20",
+		"@thi.ng/math": "^5.15.19",
+		"@thi.ng/random": "^4.1.57",
+		"@thi.ng/transducers": "^9.7.3",
+		"@thi.ng/zipper": "^2.1.184"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

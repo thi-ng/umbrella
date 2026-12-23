@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/ramp",
-	"version": "3.3.98",
+	"version": "3.3.99",
 	"description": "Extensible keyframe interpolation/tweening of arbitrary, nested types",
 	"type": "module",
 	"module": "./index.js",
@@ -41,12 +41,12 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.29",
-		"@thi.ng/arrays": "^2.14.28",
+		"@thi.ng/arrays": "^2.14.29",
 		"@thi.ng/compare": "^2.5.17",
-		"@thi.ng/errors": "^2.6.19",
-		"@thi.ng/math": "^5.15.18",
-		"@thi.ng/transducers": "^9.7.2",
-		"@thi.ng/vectors": "^8.7.3"
+		"@thi.ng/errors": "^2.6.20",
+		"@thi.ng/math": "^5.15.19",
+		"@thi.ng/transducers": "^9.7.3",
+		"@thi.ng/vectors": "^8.8.0"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

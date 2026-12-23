@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/transducers",
-	"version": "9.7.2",
+	"version": "9.7.3",
 	"description": "Collection of ~170 lightweight, composable transducers, reducers, generators, iterators for functional data transformations",
 	"type": "module",
 	"module": "./index.js",
@@ -45,13 +45,13 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.29",
-		"@thi.ng/arrays": "^2.14.28",
-		"@thi.ng/checks": "^3.11.3",
+		"@thi.ng/arrays": "^2.14.29",
+		"@thi.ng/checks": "^3.11.4",
 		"@thi.ng/compare": "^2.5.17",
-		"@thi.ng/compose": "^3.0.67",
-		"@thi.ng/errors": "^2.6.19",
-		"@thi.ng/math": "^5.15.18",
-		"@thi.ng/random": "^4.1.56",
+		"@thi.ng/compose": "^3.0.68",
+		"@thi.ng/errors": "^2.6.20",
+		"@thi.ng/math": "^5.15.19",
+		"@thi.ng/random": "^4.1.57",
 		"@thi.ng/timestamp": "^1.1.48"
 	},
 	"devDependencies": {

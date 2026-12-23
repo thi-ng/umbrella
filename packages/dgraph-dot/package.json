@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/dgraph-dot",
-	"version": "2.1.217",
+	"version": "2.1.218",
 	"description": "Customizable Graphviz DOT serialization for @thi.ng/dgraph",
 	"type": "module",
 	"module": "./index.js",
@@ -41,8 +41,8 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.29",
-		"@thi.ng/dgraph": "^2.1.216",
-		"@thi.ng/dot": "^2.1.144"
+		"@thi.ng/dgraph": "^2.1.217",
+		"@thi.ng/dot": "^2.1.145"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/buffers",
-	"version": "1.0.49",
+	"version": "1.0.50",
 	"description": "General purpose and generic read/write buffer implementations with different behaviors/orderings",
 	"type": "module",
 	"module": "./index.js",
@@ -41,7 +41,7 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.29",
-		"@thi.ng/errors": "^2.6.19"
+		"@thi.ng/errors": "^2.6.20"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

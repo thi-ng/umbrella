@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/hdom-canvas",
-	"version": "4.2.34",
+	"version": "4.2.35",
 	"description": "@thi.ng/hdom component wrapper for declarative canvas scenegraphs",
 	"type": "module",
 	"module": "./index.js",
@@ -45,11 +45,11 @@
 	"dependencies": {
 		"@thi.ng/api": "^8.12.29",
 		"@thi.ng/canvas": "^1.1.21",
-		"@thi.ng/checks": "^3.11.3",
+		"@thi.ng/checks": "^3.11.4",
 		"@thi.ng/diff": "^5.1.130",
-		"@thi.ng/errors": "^2.6.19",
-		"@thi.ng/hdom": "^9.4.121",
-		"@thi.ng/hiccup-canvas": "^3.2.34"
+		"@thi.ng/errors": "^2.6.20",
+		"@thi.ng/hdom": "^9.4.122",
+		"@thi.ng/hiccup-canvas": "^3.2.35"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

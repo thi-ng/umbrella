@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/pixel-analysis",
-	"version": "2.0.51",
+	"version": "2.0.52",
 	"description": "Image color & feature analysis utilities",
 	"type": "module",
 	"module": "./index.js",
@@ -41,16 +41,16 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.29",
-		"@thi.ng/arrays": "^2.14.28",
-		"@thi.ng/color": "^5.8.36",
+		"@thi.ng/arrays": "^2.14.29",
+		"@thi.ng/color": "^5.8.37",
 		"@thi.ng/compare": "^2.5.17",
-		"@thi.ng/math": "^5.15.18",
-		"@thi.ng/metrics": "^0.2.41",
-		"@thi.ng/pixel": "^7.7.1",
-		"@thi.ng/pixel-convolve": "^1.1.41",
-		"@thi.ng/pixel-dominant-colors": "^2.0.53",
-		"@thi.ng/transducers": "^9.7.2",
-		"@thi.ng/vectors": "^8.7.3"
+		"@thi.ng/math": "^5.15.19",
+		"@thi.ng/metrics": "^0.2.42",
+		"@thi.ng/pixel": "^7.7.2",
+		"@thi.ng/pixel-convolve": "^1.1.42",
+		"@thi.ng/pixel-dominant-colors": "^2.0.54",
+		"@thi.ng/transducers": "^9.7.3",
+		"@thi.ng/vectors": "^8.8.0"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

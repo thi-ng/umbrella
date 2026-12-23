@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/pixel-flow",
-	"version": "1.0.40",
+	"version": "1.0.41",
 	"description": "Naive, lightweight CPU-based dense optical flow implementation",
 	"type": "module",
 	"module": "./index.js",
@@ -41,7 +41,7 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.29",
-		"@thi.ng/pixel": "^7.7.1"
+		"@thi.ng/pixel": "^7.7.2"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

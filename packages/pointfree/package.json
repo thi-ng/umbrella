@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/pointfree",
-	"version": "3.1.151",
+	"version": "3.1.152",
 	"description": "Pointfree functional composition / Forth style stack execution engine",
 	"type": "module",
 	"module": "./index.js",
@@ -41,10 +41,10 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.29",
-		"@thi.ng/checks": "^3.11.3",
-		"@thi.ng/compose": "^3.0.67",
+		"@thi.ng/checks": "^3.11.4",
+		"@thi.ng/compose": "^3.0.68",
 		"@thi.ng/equiv": "^2.1.118",
-		"@thi.ng/errors": "^2.6.19"
+		"@thi.ng/errors": "^2.6.20"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

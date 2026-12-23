@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/hdiff",
-	"version": "1.2.58",
+	"version": "1.2.59",
 	"description": "String diffing w/ hiccup output for further processing, e.g. with @thi.ng/hdom, @thi.ng/hiccup. Includes CLI util to generate HTML, with theme support and code folding",
 	"type": "module",
 	"module": "./index.js",
@@ -43,9 +43,9 @@
 	"dependencies": {
 		"@thi.ng/api": "^8.12.29",
 		"@thi.ng/diff": "^5.1.130",
-		"@thi.ng/hiccup": "^5.4.16",
-		"@thi.ng/hiccup-css": "^2.8.6",
-		"@thi.ng/strings": "^3.12.12"
+		"@thi.ng/hiccup": "^5.4.17",
+		"@thi.ng/hiccup-css": "^2.8.7",
+		"@thi.ng/strings": "^3.12.13"
 	},
 	"devDependencies": {
 		"@types/node": "^26.6.12",

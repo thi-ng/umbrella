@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/vectors",
-	"version": "8.7.3",
+	"version": "8.8.0",
 	"description": "Optimized 2d/3d/4d and arbitrary length vector operations, support for memory mapping/layouts",
 	"type": "module",
 	"module": "./index.js",
@@ -42,12 +42,12 @@
 	"dependencies": {
 		"@thi.ng/api": "^8.12.29",
 		"@thi.ng/binary": "^3.7.1",
-		"@thi.ng/checks": "^3.11.3",
-		"@thi.ng/errors": "^2.6.19",
-		"@thi.ng/math": "^5.15.18",
+		"@thi.ng/checks": "^3.11.4",
+		"@thi.ng/errors": "^2.6.20",
+		"@thi.ng/math": "^5.15.19",
 		"@thi.ng/memoize": "^4.0.53",
-		"@thi.ng/random": "^4.1.56",
-		"@thi.ng/strings": "^3.12.12"
+		"@thi.ng/random": "^4.1.57",
+		"@thi.ng/strings": "^3.12.13"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

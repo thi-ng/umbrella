@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/pixel-io-tiff",
-	"version": "0.1.21",
+	"version": "0.1.22",
 	"description": "Basic TIFF image format support for @thi.ng/pixel",
 	"type": "module",
 	"module": "./index.js",
@@ -42,8 +42,8 @@
 	"dependencies": {
 		"@thi.ng/api": "^8.12.29",
 		"@thi.ng/binary": "^3.7.1",
-		"@thi.ng/errors": "^2.6.19",
-		"@thi.ng/pixel": "^7.7.1"
+		"@thi.ng/errors": "^2.6.20",
+		"@thi.ng/pixel": "^7.7.2"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

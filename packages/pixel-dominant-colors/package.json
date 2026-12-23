@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/pixel-dominant-colors",
-	"version": "2.0.53",
+	"version": "2.0.54",
 	"description": "k-means based dominant color extraction from images/pixel buffers",
 	"type": "module",
 	"module": "./index.js",
@@ -41,9 +41,9 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.29",
-		"@thi.ng/k-means": "^2.0.52",
-		"@thi.ng/pixel": "^7.7.1",
-		"@thi.ng/vectors": "^8.7.3"
+		"@thi.ng/k-means": "^2.0.53",
+		"@thi.ng/pixel": "^7.7.2",
+		"@thi.ng/vectors": "^8.8.0"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

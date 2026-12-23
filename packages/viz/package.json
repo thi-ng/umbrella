@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/viz",
-	"version": "0.8.53",
+	"version": "0.8.54",
 	"description": "Declarative, functional & multi-format data visualization toolkit based around @thi.ng/hiccup",
 	"type": "module",
 	"module": "./index.js",
@@ -47,16 +47,16 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.29",
-		"@thi.ng/arrays": "^2.14.28",
-		"@thi.ng/checks": "^3.11.3",
-		"@thi.ng/math": "^5.15.18",
-		"@thi.ng/object-utils": "^1.3.23",
-		"@thi.ng/strings": "^3.12.12",
-		"@thi.ng/transducers": "^9.7.2",
-		"@thi.ng/vectors": "^8.7.3"
+		"@thi.ng/arrays": "^2.14.29",
+		"@thi.ng/checks": "^3.11.4",
+		"@thi.ng/math": "^5.15.19",
+		"@thi.ng/object-utils": "^1.3.24",
+		"@thi.ng/strings": "^3.12.13",
+		"@thi.ng/transducers": "^9.7.3",
+		"@thi.ng/vectors": "^8.8.0"
 	},
 	"devDependencies": {
-		"@thi.ng/date": "^3.0.4",
+		"@thi.ng/date": "^3.0.5",
 		"esbuild": "^0.28.2",
 		"typedoc": "^0.28.20",
 		"typescript": "^6.0.3"

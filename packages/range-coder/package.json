@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/range-coder",
-	"version": "2.1.135",
+	"version": "2.1.136",
 	"description": "Binary data range encoder / decoder",
 	"type": "module",
 	"module": "./index.js",
@@ -40,10 +40,10 @@
 		"tool:tangle": "../../node_modules/.bin/tangle src/**/*.ts"
 	},
 	"dependencies": {
-		"@thi.ng/bitstream": "^2.4.57"
+		"@thi.ng/bitstream": "^2.4.58"
 	},
 	"devDependencies": {
-		"@thi.ng/transducers": "^9.7.2",
+		"@thi.ng/transducers": "^9.7.3",
 		"esbuild": "^0.28.2",
 		"typedoc": "^0.28.20",
 		"typescript": "^6.0.3"

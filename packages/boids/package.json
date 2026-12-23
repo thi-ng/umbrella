@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/boids",
-	"version": "1.1.63",
+	"version": "1.1.64",
 	"description": "n-dimensional boids simulation with modular behavior system",
 	"type": "module",
 	"module": "./index.js",
@@ -41,13 +41,13 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.29",
-		"@thi.ng/checks": "^3.11.3",
-		"@thi.ng/distance": "^3.0.54",
-		"@thi.ng/geom-closest-point": "^2.1.226",
-		"@thi.ng/geom-resample": "^3.0.98",
-		"@thi.ng/math": "^5.15.18",
-		"@thi.ng/timestep": "^1.0.74",
-		"@thi.ng/vectors": "^8.7.3"
+		"@thi.ng/checks": "^3.11.4",
+		"@thi.ng/distance": "^3.0.55",
+		"@thi.ng/geom-closest-point": "^2.1.227",
+		"@thi.ng/geom-resample": "^3.0.99",
+		"@thi.ng/math": "^5.15.19",
+		"@thi.ng/timestep": "^1.0.75",
+		"@thi.ng/vectors": "^8.8.0"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

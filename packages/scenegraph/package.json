@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/scenegraph",
-	"version": "2.0.63",
+	"version": "2.1.0",
 	"description": "Extensible 2D/3D scene graph with @thi.ng/hiccup-canvas support",
 	"type": "module",
 	"module": "./index.js",
@@ -41,10 +41,10 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.29",
-		"@thi.ng/checks": "^3.11.3",
-		"@thi.ng/errors": "^2.6.19",
-		"@thi.ng/matrices": "^3.0.57",
-		"@thi.ng/vectors": "^8.7.3"
+		"@thi.ng/checks": "^3.11.4",
+		"@thi.ng/errors": "^2.6.20",
+		"@thi.ng/matrices": "^3.0.58",
+		"@thi.ng/vectors": "^8.8.0"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",
