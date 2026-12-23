@@ -20,15 +20,13 @@ export type GLMat3 = Tuple<number, 9> | Float32Array;
 export type GLMat4 = Tuple<number, 16> | Float32Array;
 export type GLMat23 = Tuple<number, 6> | Float32Array;
 export type GLMat24 = Tuple<number, 8> | Float32Array;
+export type GLMat32 = Tuple<number, 6> | Float32Array;
 export type GLMat34 = Tuple<number, 12> | Float32Array;
+export type GLMat42 = Tuple<number, 8> | Float32Array;
+export type GLMat43 = Tuple<number, 12> | Float32Array;
 
 export type GLSLScalarType =
-	| "bool"
-	| "float"
-	| "int"
-	| "uint"
-	| "sampler2D"
-	| "samplerCube";
+	"bool" | "float" | "int" | "uint" | "sampler2D" | "samplerCube";
 
 export type GLSLArrayType =
 	| "bool[]"
@@ -50,12 +48,12 @@ export type GLSLArrayType =
 	| "mat2[]"
 	| "mat3[]"
 	| "mat4[]"
-	// | "mat2x3[]"
-	// | "mat2x4[]"
-	// | "mat3x2[]"
-	// | "mat3x4[]"
-	// | "mat4x2[]"
-	// | "mat4x3[]"
+	| "mat2x3[]"
+	| "mat2x4[]"
+	| "mat3x2[]"
+	| "mat3x4[]"
+	| "mat4x2[]"
+	| "mat4x3[]"
 	| "sampler2D[]"
 	| "sampler3D[]"
 	| "samplerCube[]";

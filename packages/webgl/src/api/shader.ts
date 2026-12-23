@@ -23,8 +23,14 @@ import type {
 	GLIntVec3,
 	GLIntVec4,
 	GLMat2,
+	GLMat23,
+	GLMat24,
 	GLMat3,
+	GLMat32,
+	GLMat34,
 	GLMat4,
+	GLMat42,
+	GLMat43,
 	GLSL,
 	GLSLArrayType,
 	GLSLScalarType,
@@ -91,12 +97,12 @@ export type UniformDecl =
 	| ["mat2", UniformDefault<GLMat2>]
 	| ["mat3", UniformDefault<GLMat3>]
 	| ["mat4", UniformDefault<GLMat4>]
-	// | ["mat2x3", UniformDefault<GLMat23>]
-	// | ["mat2x4", UniformDefault<GLMat24>]
-	// | ["mat3x2", UniformDefault<GLMat23>]
-	// | ["mat3x4", UniformDefault<GLMat34>]
-	// | ["mat4x2", UniformDefault<GLMat24>]
-	// | ["mat4x3", UniformDefault<GLMat34>]
+	| ["mat2x3", UniformDefault<GLMat23>]
+	| ["mat2x4", UniformDefault<GLMat24>]
+	| ["mat3x2", UniformDefault<GLMat32>]
+	| ["mat3x4", UniformDefault<GLMat34>]
+	| ["mat4x2", UniformDefault<GLMat42>]
+	| ["mat4x3", UniformDefault<GLMat43>]
 	| ["bool[]", number, UniformDefault<GLIntVec>?]
 	| ["int[]", number, UniformDefault<GLIntVec>?]
 	| ["uint[]", number, UniformDefault<GLUintVec>?]
@@ -116,12 +122,12 @@ export type UniformDecl =
 	| ["mat2[]", number, UniformDefault<GLVec>?]
 	| ["mat3[]", number, UniformDefault<GLVec>?]
 	| ["mat4[]", number, UniformDefault<GLVec>?]
-	// | ["mat2x3[]", number, UniformDefault<GLVec>?]
-	// | ["mat2x4[]", number, UniformDefault<GLVec>?]
-	// | ["mat3x2[]", number, UniformDefault<GLVec>?]
-	// | ["mat3x4[]", number, UniformDefault<GLVec>?]
-	// | ["mat4x2[]", number, UniformDefault<GLVec>?]
-	// | ["mat4x3[]", number, UniformDefault<GLVec>?]
+	| ["mat2x3[]", number, UniformDefault<GLVec>?]
+	| ["mat2x4[]", number, UniformDefault<GLVec>?]
+	| ["mat3x2[]", number, UniformDefault<GLVec>?]
+	| ["mat3x4[]", number, UniformDefault<GLVec>?]
+	| ["mat4x2[]", number, UniformDefault<GLVec>?]
+	| ["mat4x3[]", number, UniformDefault<GLVec>?]
 	| ["sampler2D[]", number, UniformDefault<GLIntVec>?]
 	| ["sampler3D[]", number, UniformDefault<GLIntVec>?]
 	| ["samplerCube[]", number, UniformDefault<GLIntVec>?];

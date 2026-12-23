@@ -3,6 +3,7 @@ import type { Fn, Fn3, IObjectOf, Maybe, Nullable } from "@thi.ng/api";
 import { equivArrayLike } from "@thi.ng/equiv";
 import { IDENT22, IDENT33, IDENT44 } from "@thi.ng/matrices/constants";
 import { ZERO2, ZERO3, ZERO4, type ReadonlyVec } from "@thi.ng/vectors/api";
+import { zeroes } from "@thi.ng/vectors/setn";
 import type { GLVec } from "./api/glsl.js";
 import type { UniformValue } from "./api/shader.js";
 
@@ -22,7 +23,16 @@ type SetterV =
 	| "3uiv"
 	| "4uiv";
 
-type SetterM = "2fv" | "3fv" | "4fv";
+type SetterM =
+	| "2fv"
+	| "3fv"
+	| "4fv"
+	| "2x3fv"
+	| "2x4fv"
+	| "3x2fv"
+	| "3x4fv"
+	| "4x2fv"
+	| "4x3fv";
 
 /** @internal */
 const __uniformS =
@@ -75,6 +85,9 @@ const __uniformM =
 	};
 
 const Z1 = [0];
+const Z6 = zeroes(6);
+const Z8 = zeroes(8);
+const Z12 = zeroes(12);
 
 export const UNIFORM_SETTERS: IObjectOf<
 	Fn3<
@@ -100,6 +113,12 @@ export const UNIFORM_SETTERS: IObjectOf<
 	mat2: __uniformM("2fv", IDENT22),
 	mat3: __uniformM("3fv", IDENT33),
 	mat4: __uniformM("4fv", IDENT44),
+	mat2x3: __uniformM("2x3fv", Z6),
+	mat2x4: __uniformM("2x4fv", Z8),
+	mat3x2: __uniformM("3x2fv", Z6),
+	mat3x4: __uniformM("3x4fv", Z12),
+	mat4x2: __uniformM("4x2fv", Z8),
+	mat4x3: __uniformM("4x3fv", Z12),
 	sampler2D: __uniformS("i"),
 	sampler2DShadow: __uniformS("i"),
 	sampler3D: __uniformS("i"),
@@ -118,9 +137,15 @@ export const UNIFORM_SETTERS: IObjectOf<
 	"vec2[]": __uniformV("2fv", ZERO2),
 	"vec3[]": __uniformV("3fv", ZERO3),
 	"vec4[]": __uniformV("4fv", ZERO4),
-	"mat2[]": __uniformM("2fv", ZERO2),
-	"mat3[]": __uniformM("3fv", ZERO3),
-	"mat4[]": __uniformM("4fv", ZERO4),
+	"mat2[]": __uniformM("2fv", IDENT22),
+	"mat3[]": __uniformM("3fv", IDENT33),
+	"mat4[]": __uniformM("4fv", IDENT44),
+	"mat2x3[]": __uniformM("2x3fv", Z6),
+	"mat2x4[]": __uniformM("2x4fv", Z8),
+	"mat3x2[]": __uniformM("3x2fv", Z6),
+	"mat3x4[]": __uniformM("3x4fv", Z12),
+	"mat4x2[]": __uniformM("4x2fv", Z8),
+	"mat4x3[]": __uniformM("4x3fv", Z12),
 	"sampler2D[]": __uniformV("1iv", Z1),
 	"sampler2DShadow[]": __uniformV("1iv", Z1),
 	"sampler3D[]": __uniformV("1iv", Z1),
