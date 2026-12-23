@@ -4,6 +4,7 @@ import type { VecOpRoV, VecOpV, VecOpVN, VecOpVO } from "./api.js";
 import { magSq, magSq2, magSq3, magSq4 } from "./magsq.js";
 import { mulN, mulN2, mulN3, mulN4 } from "./muln.js";
 import { set, set2, set3, set4 } from "./set.js";
+import { sum } from "./sum.js";
 
 const $ =
 	(magSq: VecOpRoV<number>, mulN: VecOpVN, set: VecOpV): VecOpVO<number> =>
@@ -52,3 +53,16 @@ export const normalize3 = $(magSq3, mulN3, set3);
  * @param n
  */
 export const normalize4 = $(magSq4, mulN4, set4);
+
+/**
+ * Scales vector such that its component sum (not length!) will be `n` (default: 1).
+ *
+ * @param out
+ * @param a
+ * @param n
+ */
+export const normalizeSum: VecOpVO<number> = (out, a, n = 1) => {
+	!out && (out = a);
+	const m = sum(a);
+	return m >= EPS ? mulN(out, a, n / m) : out !== a ? set(out, a) : out;
+};
