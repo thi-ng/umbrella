@@ -63,7 +63,7 @@ Browser ESM import:
 
 [JSDelivr documentation](https://www.jsdelivr.com/)
 
-Package sizes (brotli'd, pre-treeshake): ESM: 821 bytes
+Package sizes (brotli'd, pre-treeshake): ESM: 788 bytes
 
 ## Dependencies
 

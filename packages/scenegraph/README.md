@@ -71,7 +71,7 @@ For Node.js REPL:
 const sg = await import("@thi.ng/scenegraph");
 ```
 
-Package sizes (brotli'd, pre-treeshake): ESM: 1.11 KB
+Package sizes (brotli'd, pre-treeshake): ESM: 1.13 KB
 
 ## Dependencies
 
