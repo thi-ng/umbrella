@@ -143,7 +143,9 @@ export type Vec = "vec2" | "vec3" | "vec4";
 export type IVec = "ivec2" | "ivec3" | "ivec4";
 export type UVec = "uvec2" | "uvec3" | "uvec4";
 export type BVec = "bvec2" | "bvec3" | "bvec4";
-export type Mat = "mat2" | "mat3" | "mat4";
+export type SquareMat = "mat2" | "mat3" | "mat4";
+export type Mat =
+	SquareMat | "mat2x3" | "mat2x4" | "mat3x2" | "mat3x4" | "mat4x2" | "mat4x3";
 export type Sampler =
 	| "sampler2D"
 	| "sampler3D"
@@ -178,8 +180,14 @@ export const V3 = "vec3";
 export const V4 = "vec4";
 
 export const M2 = "mat2";
+export const M23 = "mat2x3";
+export const M24 = "mat2x4";
 export const M3 = "mat3";
+export const M32 = "mat3x2";
+export const M34 = "mat3x4";
 export const M4 = "mat4";
+export const M42 = "mat4x2";
+export const M43 = "mat4x3";
 
 export const B = "bool";
 export const F = "float";

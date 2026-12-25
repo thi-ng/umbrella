@@ -30,12 +30,12 @@ const MAT_VEC: Record<Mat, Vec> = {
 	mat2: V2,
 	mat3: V3,
 	mat4: V4,
-	// mat23: "vec3",
-	// mat24: "vec4",
-	// mat32: "vec2",
-	// mat34: "vec4",
-	// mat42: "vec2",
-	// mat43: "vec3",
+	mat2x3: V3,
+	mat2x4: V4,
+	mat3x2: V2,
+	mat3x4: V4,
+	mat4x2: V2,
+	mat4x3: V3,
 };
 
 // prettier-ignore

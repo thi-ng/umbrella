@@ -8,8 +8,14 @@ import type {
 	FloatTerm,
 	IntTerm,
 	Mat2Term,
+	Mat2x3Term,
+	Mat2x4Term,
 	Mat3Term,
+	Mat3x2Term,
+	Mat3x4Term,
 	Mat4Term,
+	Mat4x2Term,
+	Mat4x3Term,
 	UintTerm,
 	Vec2Term,
 	Vec3Term,
@@ -24,6 +30,7 @@ import type {
 	NumericI,
 	NumericU,
 	Prim,
+	SquareMat,
 	Type,
 	UVec,
 	Vec,
@@ -188,7 +195,7 @@ export function subSelf(l: Sym<any>, r: Term<any> | number) {
 }
 
 // prettier-ignore
-export function mul<A extends Prim | Int | IVec | Mat, B extends A>(l: Term<A>, r: Term<B>): Op2<A>;
+export function mul<A extends Prim | Int | IVec | SquareMat, B extends A>(l: Term<A>, r: Term<B>): Op2<A>;
 export function mul<T extends Int | "float">(l: number, r: Term<T>): Op2<T>;
 export function mul<T extends Int | "float">(l: Term<T>, r: number): Op2<T>;
 // prettier-ignore
@@ -203,9 +210,21 @@ export function mul<T extends IVec>(l: Term<T>, r: IntTerm | number): Op2<T>;
 export function mul<T extends UVec>(l: UintTerm | number, r: Term<T>): Op2<T>;
 // prettier-ignore
 export function mul<T extends UVec>(l: Term<T>, r: UintTerm | number): Op2<T>;
+export function mul(l: Mat2x3Term, r: Mat3x2Term): Op2<"mat3">;
+export function mul(l: Mat3x2Term, r: Mat2x3Term): Op2<"mat2">;
+export function mul(l: Mat2x4Term, r: Mat4x2Term): Op2<"mat4">;
+export function mul(l: Mat4x2Term, r: Mat2x4Term): Op2<"mat2">;
+export function mul(l: Mat3x4Term, r: Mat4x3Term): Op2<"mat4">;
+export function mul(l: Mat4x3Term, r: Mat3x4Term): Op2<"mat3">;
 export function mul(l: Mat2Term, r: Vec2Term): Op2<"vec2">;
+export function mul(l: Mat2x3Term, r: Vec2Term): Op2<"vec3">;
+export function mul(l: Mat2x4Term, r: Vec2Term): Op2<"vec4">;
 export function mul(l: Mat3Term, r: Vec3Term): Op2<"vec3">;
+export function mul(l: Mat3x2Term, r: Vec3Term): Op2<"vec2">;
+export function mul(l: Mat3x4Term, r: Vec3Term): Op2<"vec4">;
 export function mul(l: Mat4Term, r: Vec4Term): Op2<"vec4">;
+export function mul(l: Mat4x2Term, r: Vec4Term): Op2<"vec2">;
+export function mul(l: Mat4x3Term, r: Vec4Term): Op2<"vec3">;
 export function mul(l: Vec2Term, r: Mat2Term): Op2<"vec2">;
 export function mul(l: Vec3Term, r: Mat3Term): Op2<"vec3">;
 export function mul(l: Vec4Term, r: Mat4Term): Op2<"vec4">;

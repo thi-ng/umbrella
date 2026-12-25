@@ -16,7 +16,7 @@ import {
 } from "../api/types.js";
 
 const RE_VEC = /^[iub]?vec[234]$/;
-const RE_MAT = /^mat[234]$/;
+const RE_MAT = /^mat([234]|2x[34]|3x[24]|4x[23])$/;
 
 /**
  * Returns true if given `t` is a {@link Term}-like object.
