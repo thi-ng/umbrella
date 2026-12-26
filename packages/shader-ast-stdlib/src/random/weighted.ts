@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
 import type { FloatSym, UintSym } from "@thi.ng/shader-ast/api/syms";
 import { F, U } from "@thi.ng/shader-ast/api/types";
 import { forLoop, ifThen } from "@thi.ng/shader-ast/ast/controlflow";

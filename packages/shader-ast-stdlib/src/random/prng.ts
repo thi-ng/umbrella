@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
 import type { TaggedFn1 } from "@thi.ng/shader-ast/api/nodes";
 import type { UintSym } from "@thi.ng/shader-ast/api/syms";
 import { F, U } from "@thi.ng/shader-ast/api/types";

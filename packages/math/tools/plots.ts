@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
 import type { FnN } from "@thi.ng/api";
 import { fit } from "@thi.ng/math";
 import * as EASE from "@thi.ng/math/easing";
