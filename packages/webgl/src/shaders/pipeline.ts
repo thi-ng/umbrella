@@ -26,6 +26,10 @@ export const PASSTHROUGH_FS_UV: ShaderFn = (_, unis, ins, outs) => [
 	defMain(() => [assign(outs.fragColor, texture(unis.tex, ins.v_uv))]),
 ];
 
+export const DUMMY_FS: ShaderFn = (_, __, ___, outs) => [
+	defMain(() => [assign(outs.fragColor, vec4(1))]),
+];
+
 export const FX_SHADER_SPEC: ShaderSpec = {
 	vs: PASSTHROUGH_VS,
 	fs: PASSTHROUGH_FS,
