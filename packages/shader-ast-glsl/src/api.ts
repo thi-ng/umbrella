@@ -1,6 +1,13 @@
 // SPDX-License-Identifier: Apache-2.0
 import type { Fn } from "@thi.ng/api";
-import type { FloatSym, Sym, Term, Vec2Sym, Vec4Sym } from "@thi.ng/shader-ast";
+import type {
+	FloatSym,
+	IntSym,
+	Sym,
+	Term,
+	Vec2Sym,
+	Vec4Sym,
+} from "@thi.ng/shader-ast";
 
 export enum GLSLVersion {
 	GLES_100 = "100",
@@ -38,4 +45,5 @@ export interface GLSLTarget extends Fn<Term<any>, string> {
 	gl_PointCoord: Vec2Sym;
 	gl_PointSize: FloatSym;
 	gl_Position: Vec4Sym;
+	gl_VertexID: IntSym;
 }

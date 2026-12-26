@@ -22,6 +22,7 @@ import { GLSLVersion, type GLSLOpts, type GLSLTarget } from "./api.js";
 
 const RE_SEMI = /[};]$/;
 
+const { round } = Math;
 /**
  * GLSL code gen, targets GLSL ES 3.00 (WebGL2) by default.
  *
@@ -50,8 +51,8 @@ export const targetGLSL = (opts?: Partial<GLSLOpts>) => {
 
 	const ff =
 		_opts.prec !== undefined
-			? (x: number) => (x === (x | 0) ? x + ".0" : x.toFixed(_opts.prec))
-			: (x: number) => (x === (x | 0) ? x + ".0" : String(x));
+			? (x: number) => (x === round(x) ? x + ".0" : x.toFixed(_opts.prec))
+			: (x: number) => (x === round(x) ? x + ".0" : String(x));
 
 	// TODO update once we have struct support
 	const $type = (t: Type) => t;

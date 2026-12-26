@@ -50,6 +50,7 @@ test("lit", () => {
 	expect(fs300(float(-1))).toBe("-1.0");
 	expect(fs300(float(uint(1)))).toBe("float(1u)");
 	expect(fs300(float(3.1415))).toBe("3.1415");
+	expect(fs300(float(4294967296))).toBe("4294967296.0");
 	expect(fs300(int(false))).toBe("0");
 	expect(fs300(int(true))).toBe("1");
 	expect(fs300(int(0))).toBe("0");
