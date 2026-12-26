@@ -17,6 +17,7 @@ import type { ExtensionBehaviors } from "./api/ext.js";
 import type { UncompiledModelSpec } from "./api/model.js";
 import type { Multipass, MultipassOpts, PassOpts } from "./api/multipass.js";
 import type {
+	DefShaderOpts,
 	ShaderOutputSpec,
 	ShaderSpec,
 	ShaderUniformSpecs,
@@ -113,7 +114,7 @@ const __initPasses = (opts: MultipassOpts, textures: IObjectOf<ITexture>) => {
 		<UncompiledModelSpec>defQuadModel({ uv: false })
 	);
 	return opts.passes.map((pass) => {
-		const shader = __initShader(gl, pass, textures);
+		const shader = __initShader(gl, pass, textures, opts.shaderOpts);
 		return compileModel(gl, {
 			...(pass.model ?? model),
 			shader,
@@ -136,7 +137,8 @@ const TEX_TYPE_MAP: Record<number, string> = {
 const __initShader = (
 	gl: WebGLRenderingContext,
 	pass: PassOpts,
-	textures: IObjectOf<ITexture>
+	textures: IObjectOf<ITexture>,
+	opts?: Partial<DefShaderOpts>
 ) => {
 	const isGL2 = isGL2Context(gl);
 	const numOuts = pass.outputs.length;
@@ -189,7 +191,7 @@ const __initShader = (
 			"require";
 		isGL2 && (ext["EXT_float_blend"] = "require");
 	}
-	return defShader(gl, spec);
+	return defShader(gl, spec, opts);
 };
 
 /** @internal */

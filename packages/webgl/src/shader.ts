@@ -399,7 +399,7 @@ export const shaderSourceFromAST = (
 	spec: ShaderSpec,
 	type: ShaderType,
 	version: GLSLVersion,
-	opts: Partial<DefShaderOpts> = {}
+	opts?: Partial<DefShaderOpts>
 ) => {
 	let prelude = __compilePrelude(spec, version);
 	const inputs: IObjectOf<Sym<any>> = {};
@@ -433,7 +433,7 @@ export const shaderSourceFromAST = (
 		type,
 		version,
 		prelude,
-		prec: opts.prec,
+		prec: opts?.prec,
 	});
 	return (
 		target(

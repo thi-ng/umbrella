@@ -12,6 +12,7 @@ import type {
 	UncompiledModelAttributeSpecs,
 } from "./model.js";
 import type {
+	DefShaderOpts,
 	ShaderAttribSpecs,
 	ShaderFeedbackSpec,
 	ShaderFn,
@@ -49,6 +50,7 @@ export interface MultipassOpts {
 	depth?: number;
 	uniforms?: Partial<PassUniforms>;
 	uniformVals?: UniformValues;
+	shaderOpts?: Partial<DefShaderOpts>;
 }
 
 export interface PassOpts {
