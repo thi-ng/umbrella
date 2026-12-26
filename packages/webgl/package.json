@@ -45,6 +45,7 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.29",
+		"@thi.ng/arrays": "^2.14.29",
 		"@thi.ng/canvas": "^1.1.21",
 		"@thi.ng/checks": "^3.11.4",
 		"@thi.ng/equiv": "^2.1.118",

@@ -7156,6 +7156,7 @@ __metadata:
   resolution: "@thi.ng/webgl@workspace:packages/webgl"
   dependencies:
     "@thi.ng/api": "npm:^8.12.29"
+    "@thi.ng/arrays": "npm:^2.14.29"
     "@thi.ng/canvas": "npm:^1.1.21"
     "@thi.ng/checks": "npm:^3.11.4"
     "@thi.ng/equiv": "npm:^2.1.118"
