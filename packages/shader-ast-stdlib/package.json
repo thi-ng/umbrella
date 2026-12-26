@@ -97,6 +97,7 @@
 		"math",
 		"matrix",
 		"noise",
+		"random",
 		"raymarch",
 		"screen",
 		"sdf",
@@ -250,6 +251,12 @@
 		},
 		"./noise/worley2": {
 			"default": "./noise/worley2.js"
+		},
+		"./random/prng": {
+			"default": "./random/prng.js"
+		},
+		"./random/weighted": {
+			"default": "./random/weighted.js"
 		},
 		"./raymarch/ao": {
 			"default": "./raymarch/ao.js"
