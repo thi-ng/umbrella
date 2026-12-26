@@ -2,7 +2,7 @@
 import { adaptDPI } from "@thi.ng/canvas";
 import { isNumber } from "@thi.ng/checks/is-number";
 import { isString } from "@thi.ng/checks/is-string";
-import type { ReadonlyVec } from "@thi.ng/vectors";
+import type { ReadonlyVec, Vec } from "@thi.ng/vectors";
 import type { WebGLCanvasOpts } from "./api/canvas.js";
 import type { WebGLExtensionMap } from "./api/ext.js";
 import { error } from "./error.js";
@@ -125,3 +125,36 @@ export const clearCanvas = (
  */
 export const defaultViewport = (gl: WebGLRenderingContext) =>
 	gl.viewport(0, 0, gl.drawingBufferWidth, gl.drawingBufferHeight);
+
+/**
+ * Converts screen space (mouse) coordinates to NDC (normalized device coords).
+ *
+ * @remarks
+ * Also see {@link screenToAspectCorrectedNDC}.
+ *
+ * @param p
+ * @param canvas
+ */
+export const screenToNDC = (p: ReadonlyVec, canvas: HTMLCanvasElement): Vec => {
+	const rect = canvas.getBoundingClientRect();
+	return [
+		(2 * (p[0] - rect.left)) / rect.width - 1,
+		1 - (2 * (p[1] - rect.top)) / rect.height,
+	];
+};
+
+/**
+ * Similar to {@link screenToNDC}, but applies aspect-ratio correction by
+ * post-scaling NDC result X-coord with canvas aspect.
+ *
+ * @param p
+ * @param canvas
+ */
+export const screenToAspectCorrectedNDC = (
+	p: ReadonlyVec,
+	canvas: HTMLCanvasElement
+) => {
+	const ndc = screenToNDC(p, canvas);
+	ndc[0] *= canvas.width / canvas.height;
+	return ndc;
+};
