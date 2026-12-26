@@ -146,7 +146,7 @@ const __initShader = (
 		fs: pass.fs,
 		attribs: pass.attribs || { position: V2 },
 		varying: pass.varying,
-		feedbackVaryings: pass.feedbackVaryings,
+		feedback: pass.feedback,
 		uniforms: <ShaderUniformSpecs>{
 			...pass.uniforms,
 			...transduce(

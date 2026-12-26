@@ -201,9 +201,9 @@ export interface ShaderSpec {
 	 */
 	uniforms?: ShaderUniformSpecs;
 	/**
-	 * WebGL2 only. Varying variables names to declare for WebGL transform feedback.
+	 * WebGL2 only. WebGL transform feedback config.
 	 */
-	feedbackVaryings?: string[];
+	feedback?: ShaderFeedbackSpec;
 	/**
 	 * WebGL2 only. Fragment shader output variable type declarations.
 	 * Default: `{ fragColor: GLSL.vec4 }`
@@ -249,6 +249,24 @@ export interface ShaderSpec {
 	 * "disable".
 	 */
 	ext?: ExtensionBehaviors;
+}
+
+export interface ShaderFeedbackSpec {
+	/**
+	 * Varying variables names to declare for transform feedback.
+	 */
+	varyings: string[];
+	/**
+	 * Attribute mode.
+	 *
+	 * @defaultValue `INTERLEAVED`
+	 */
+	mode?: FeedbackAttribMode;
+}
+
+export enum FeedbackAttribMode {
+	INTERLEAVED = WebGL2RenderingContext["INTERLEAVED_ATTRIBS"],
+	SEPARATE = WebGL2RenderingContext["SEPARATE_ATTRIBS"],
 }
 
 export interface ShaderState {

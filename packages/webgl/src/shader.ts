@@ -260,12 +260,12 @@ export const defShader = (
 		gl.createProgram() || error("error creating shader program");
 	gl.attachShader(program, vs);
 	gl.attachShader(program, fs);
-	if (spec.feedbackVaryings) {
+	if (spec.feedback) {
 		if (!isGL2) unsupportedFeature("transform feedback");
 		gl.transformFeedbackVaryings(
 			program,
-			spec.feedbackVaryings,
-			gl.INTERLEAVED_ATTRIBS
+			spec.feedback.varyings,
+			spec.feedback.mode ?? gl.INTERLEAVED_ATTRIBS
 		);
 	}
 	gl.linkProgram(program);

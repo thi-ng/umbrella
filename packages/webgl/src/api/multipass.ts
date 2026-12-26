@@ -13,6 +13,7 @@ import type {
 } from "./model.js";
 import type {
 	ShaderAttribSpecs,
+	ShaderFeedbackSpec,
 	ShaderFn,
 	ShaderState,
 	ShaderVaryingSpecs,
@@ -58,7 +59,7 @@ export interface PassOpts {
 	outputs: string[];
 	attribs?: ShaderAttribSpecs;
 	varying?: ShaderVaryingSpecs;
-	feedbackVaryings?: string[];
+	feedback?: ShaderFeedbackSpec;
 	uniforms?: Partial<PassUniforms>;
 	uniformVals?: UniformValues;
 	pre?: string;
