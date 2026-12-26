@@ -55,6 +55,9 @@ export * from "./noise/simplex3.js";
 export * from "./noise/voronoi2.js";
 export * from "./noise/worley2.js";
 
+export * from "./random/prng.js";
+export * from "./random/weighted.js";
+
 export * from "./raymarch/ao.js";
 export * from "./raymarch/direction.js";
 export * from "./raymarch/normal.js";
