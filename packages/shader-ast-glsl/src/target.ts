@@ -13,10 +13,10 @@ import type {
 	Term,
 	Type,
 } from "@thi.ng/shader-ast";
-import { F, V2, V4 } from "@thi.ng/shader-ast/api/types";
+import { B, F, I, V2, V4 } from "@thi.ng/shader-ast/api/types";
 import { isMat, isVec } from "@thi.ng/shader-ast/ast/checks";
 import { itemType } from "@thi.ng/shader-ast/ast/item";
-import { sym } from "@thi.ng/shader-ast/ast/sym";
+import { constSym, sym } from "@thi.ng/shader-ast/ast/sym";
 import { defTarget } from "@thi.ng/shader-ast/target";
 import { GLSLVersion, type GLSLOpts, type GLSLTarget } from "./api.js";
 
@@ -204,13 +204,32 @@ export const targetGLSL = (opts?: Partial<GLSLOpts>) => {
 
 	Object.assign(emit, <GLSLTarget>{
 		gl_FragColor: sym(V4, "gl_FragColor"),
-		gl_FragCoord: sym(V4, "gl_FragCoord", { const: true }),
+		gl_FragCoord: constSym(V4, "gl_FragCoord"),
 		gl_FragData: sym("vec4[]", "gl_FragData", { num: 1 }),
-		gl_FrontFacing: sym("bool", "gl_FrontFacing", { const: true }),
-		gl_PointCoord: sym(V2, "gl_PointCoord", { const: true }),
+		gl_FragDepth: sym(F, "gl_FragDepth"),
+		gl_FrontFacing: constSym(B, "gl_FrontFacing"),
+		gl_PointCoord: constSym(V2, "gl_PointCoord"),
 		gl_PointSize: sym(F, "gl_PointSize"),
 		gl_Position: sym(V4, "gl_Position"),
 	});
+
+	for (let id of [
+		"gl_VertexID",
+		"gl_InstanceID",
+		"gl_MaxVertexAttribs",
+		"gl_MaxVertexUniformVectors",
+		"gl_MaxVertexOutputVectors",
+		"gl_MaxFragmentInputVectors",
+		"gl_MaxVertexTextureImageUnits",
+		"gl_MaxCombinedTextureImageUnits",
+		"gl_MaxTextureImageUnits",
+		"gl_MaxFragmentUniformVectors",
+		"gl_MaxDrawBuffers",
+		"gl_MinProgramTexelOffset",
+		"gl_MaxProgramTexelOffset",
+	]) {
+		(<any>emit)[id] = constSym(I, id);
+	}
 
 	return <GLSLTarget>emit;
 };
