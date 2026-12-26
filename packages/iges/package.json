@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/iges",
-	"version": "2.1.242",
+	"version": "2.1.243",
 	"description": "IGES 5.3 serializer for (currently only) polygonal geometry, both open & closed",
 	"type": "module",
 	"module": "./index.js",
@@ -44,8 +44,8 @@
 		"@thi.ng/checks": "^3.11.4",
 		"@thi.ng/defmulti": "^3.0.108",
 		"@thi.ng/strings": "^3.12.13",
-		"@thi.ng/transducers": "^9.7.3",
-		"@thi.ng/vectors": "^8.8.0"
+		"@thi.ng/transducers": "^9.7.4",
+		"@thi.ng/vectors": "^8.8.1"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

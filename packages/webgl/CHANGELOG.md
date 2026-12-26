@@ -1,6 +1,6 @@
 # Change Log
 
-- **Last updated**: 2026-12-23T16:50:29Z
+- **Last updated**: 2026-12-26T21:42:25Z
 - **Generator**: [thi.ng/monopub](https://thi.ng/monopub)
 
 All notable changes to this project will be documented in this file.
@@ -10,6 +10,20 @@ See [Conventional Commits](https://conventionalcommits.org/) for commit guidelin
 
 **Note:** Unlisted _patch_ versions only involve non-code or otherwise excluded changes
 and/or version bumps of transitive dependencies.
+
+## [6.12.0](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/webgl@6.12.0/packages/webgl) (2026-12-26)
+
+#### 🚀 Features
+
+- add screen space coord conversion functions ([9eec2b7](https://codeberg.org/thi.ng/umbrella/commit/9eec2b7))
+  - add `screenToNDC()`
+  - add `screenToAspectCorrectedNDC()`
+- add/update [feedbac](https://codeberg.org/thi.ng/umbrella/commit/feedbac)k config in shader specs ([99e235b](https://codeberg.org/thi.ng/umbrella/commit/99e235b))
+  - replace `ShaderSpec.feedbackVaryings` with `ShaderFeedbackSpec`
+  - add `FeedbackAttribMode` enum
+  - update `PassOpts`
+- add `DUMMY_FS` preset ([55af562](https://codeberg.org/thi.ng/umbrella/commit/55af562))
+- add `swap()` helper function, update deps ([45a1774](https://codeberg.org/thi.ng/umbrella/commit/45a1774))
 
 ## [6.11.0](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/webgl@6.11.0/packages/webgl) (2026-12-23)
 
@@ -128,43 +142,6 @@ and/or version bumps of transitive dependencies.
 
 - use shader type consts ([e9f8c4c](https://codeberg.org/thi.ng/umbrella/commit/e9f8c4c))
 
-### [6.6.6](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/webgl@6.6.6/packages/webgl) (2023-11-09)
-
-#### ♻️ Refactoring
-
-- update all tests (packages A-S) ([e3085e4](https://codeberg.org/thi.ng/umbrella/commit/e3085e4))
-
-#### 🧪 Tests
-
-- update/refactor tests to use bun test runner ([8f6edb1](https://codeberg.org/thi.ng/umbrella/commit/8f6edb1))
-- update/rename test files/imports (still many broken) ([1cb3c49](https://codeberg.org/thi.ng/umbrella/commit/1cb3c49))
-
-## [6.6.0](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/webgl@6.6.0/packages/webgl) (2023-10-25)
-
-#### 🚀 Features
-
-- update DefShaderOpts & defShader() ([800318f](https://codeberg.org/thi.ng/umbrella/commit/800318f))
-  - add `logger` option to use temp. logger for compiled GLSL output
-
-## [6.5.0](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/webgl@6.5.0/packages/webgl) (2023-09-19)
-
-#### 🚀 Features
-
-- update clearCanvas(), add defaultViewport() ([a7b47a2](https://codeberg.org/thi.ng/umbrella/commit/a7b47a2))
-
-### [6.4.20](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/webgl@6.4.20/packages/webgl) (2023-08-31)
-
-#### ♻️ Refactoring
-
-- update PassUniforms ([e79ae16](https://codeberg.org/thi.ng/umbrella/commit/e79ae16))
-  - allow `resolution` uniform to also be ivec2/uvec2
-
-### [6.4.6](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/webgl@6.4.6/packages/webgl) (2023-06-09)
-
-#### 🩹 Bug fixes
-
-- fix arg types for defBuffer()/compileAttribPool() ([71a9e16](https://codeberg.org/thi.ng/umbrella/commit/71a9e16))
-
 ## [6.4.0](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/webgl@6.4.0/packages/webgl) (2023-04-19)
 
 #### 🚀 Features
@@ -175,13 +152,3 @@ and/or version bumps of transitive dependencies.
 - update glCanvas() return type ([4af5e04](https://codeberg.org/thi.ng/umbrella/commit/4af5e04))
   - add `resize` handler to result which can later be called to
     resize the canvas (with DPR) and update the GL viewport
-
-## [6.3.0](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/webgl@6.3.0/packages/webgl) (2023-02-05)
-
-#### 🚀 Features
-
-- add Shader.withState() ([8a7a427](https://codeberg.org/thi.ng/umbrella/commit/8a7a427))
-- update WebGLArrayBuffer/IWebGLBuffer ([c1890ce](https://codeberg.org/thi.ng/umbrella/commit/c1890ce))
-  - add optional `retain` ctor arg to retain handle to
-  - add .update() method
-  - update IWebGLBuffer interface

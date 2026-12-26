@@ -1,6 +1,6 @@
 # Change Log
 
-- **Last updated**: 2026-12-23T16:50:29Z
+- **Last updated**: 2026-12-26T21:42:25Z
 - **Generator**: [thi.ng/monopub](https://thi.ng/monopub)
 
 All notable changes to this project will be documented in this file.
@@ -10,6 +10,13 @@ See [Conventional Commits](https://conventionalcommits.org/) for commit guidelin
 
 **Note:** Unlisted _patch_ versions only involve non-code or otherwise excluded changes
 and/or version bumps of transitive dependencies.
+
+## [1.3.0](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/shader-ast@1.3.0/packages/shader-ast) (2026-12-26)
+
+#### 🚀 Features
+
+- add support for rectangular matrix types ([7d40547](https://codeberg.org/thi.ng/umbrella/commit/7d40547))
+- add/update types for array/matrix/vector indexing ([a60dd74](https://codeberg.org/thi.ng/umbrella/commit/a60dd74))
 
 ## [1.2.0](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/shader-ast@1.2.0/packages/shader-ast) (2026-12-23)
 
@@ -94,47 +101,3 @@ and/or version bumps of transitive dependencies.
 #### ♻️ Refactoring
 
 - use shader type consts ([ace18a4](https://codeberg.org/thi.ng/umbrella/commit/ace18a4))
-
-## [0.13.0](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/shader-ast@0.13.0/packages/shader-ast) (2023-12-31)
-
-#### 🚀 Features
-
-- add uvec support for basic math ops ([#435](https://codeberg.org/thi.ng/umbrella/issues/435)) ([c21e975](https://codeberg.org/thi.ng/umbrella/commit/c21e975))
-  - update function signatures for basic math ops: add, sub, mul, div
-- fix [#435](https://codeberg.org/thi.ng/umbrella/issues/435), add lshift/rshift ops ([a986766](https://codeberg.org/thi.ng/umbrella/commit/a986766))
-
-#### 🩹 Bug fixes
-
-- fix [#436](https://codeberg.org/thi.ng/umbrella/issues/436), update scope traversal ([4c082d7](https://codeberg.org/thi.ng/umbrella/commit/4c082d7))
-  - update scopedChildren() & allChildren()
-
-### [0.12.79](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/shader-ast@0.12.79/packages/shader-ast) (2023-11-09)
-
-#### ♻️ Refactoring
-
-- update all tests (packages A-S) ([e3085e4](https://codeberg.org/thi.ng/umbrella/commit/e3085e4))
-
-#### 🧪 Tests
-
-- update/refactor tests to use bun test runner ([8f6edb1](https://codeberg.org/thi.ng/umbrella/commit/8f6edb1))
-- update/rename test files/imports (still many broken) ([1cb3c49](https://codeberg.org/thi.ng/umbrella/commit/1cb3c49))
-
-### [0.12.75](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/shader-ast@0.12.75/packages/shader-ast) (2023-10-25)
-
-#### 🩹 Bug fixes
-
-- fix if() handling in scopedChildren() ([64d23c0](https://codeberg.org/thi.ng/umbrella/commit/64d23c0))
-  - include test in returned children otherwise any referenced functions
-    there will not be captured in dependencies
-
-### [0.12.52](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/shader-ast@0.12.52/packages/shader-ast) (2023-05-11)
-
-#### ♻️ Refactoring
-
-- intern common type constants ([b22891c](https://codeberg.org/thi.ng/umbrella/commit/b22891c))
-
-### [0.12.47](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/shader-ast@0.12.47/packages/shader-ast) (2023-03-27)
-
-#### 🧪 Tests
-
-- update all tests (mainly imports) ([63a85f9](https://codeberg.org/thi.ng/umbrella/commit/63a85f9))

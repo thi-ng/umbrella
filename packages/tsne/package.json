@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/tsne",
-	"version": "0.1.79",
+	"version": "0.1.80",
 	"description": "Highly configurable t-SNE implementation for arbitrary dimensions",
 	"type": "module",
 	"module": "./index.js",
@@ -41,10 +41,10 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.29",
-		"@thi.ng/math": "^5.15.19",
+		"@thi.ng/math": "^5.15.20",
 		"@thi.ng/random": "^4.1.57",
-		"@thi.ng/transducers": "^9.7.3",
-		"@thi.ng/vectors": "^8.8.0"
+		"@thi.ng/transducers": "^9.7.4",
+		"@thi.ng/vectors": "^8.8.1"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

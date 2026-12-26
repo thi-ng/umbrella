@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/pixel-convolve",
-	"version": "1.1.42",
+	"version": "1.1.43",
 	"description": "Extensible bitmap image convolution, kernel presets, normal map & image pyramid generation",
 	"type": "module",
 	"module": "./index.js",
@@ -43,8 +43,8 @@
 		"@thi.ng/api": "^8.12.29",
 		"@thi.ng/checks": "^3.11.4",
 		"@thi.ng/errors": "^2.6.20",
-		"@thi.ng/math": "^5.15.19",
-		"@thi.ng/pixel": "^7.7.2"
+		"@thi.ng/math": "^5.15.20",
+		"@thi.ng/pixel": "^7.7.3"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

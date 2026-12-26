@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/server",
-	"version": "0.13.3",
+	"version": "0.13.4",
 	"description": "Minimal HTTP server with declarative routing, static file serving and freely extensible via pre/post interceptors",
 	"type": "module",
 	"module": "./index.js",
@@ -42,7 +42,7 @@
 	"dependencies": {
 		"@thi.ng/api": "^8.12.29",
 		"@thi.ng/arrays": "^2.14.29",
-		"@thi.ng/cache": "^2.3.87",
+		"@thi.ng/cache": "^2.3.88",
 		"@thi.ng/checks": "^3.11.4",
 		"@thi.ng/errors": "^2.6.20",
 		"@thi.ng/file-io": "^2.3.6",

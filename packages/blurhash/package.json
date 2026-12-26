@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/blurhash",
-	"version": "1.0.53",
+	"version": "1.0.54",
 	"description": "Fast, optimized TS implementation of the Wolt Blurhash algorithm",
 	"type": "module",
 	"module": "./index.js",
@@ -44,7 +44,7 @@
 		"@thi.ng/base-n": "^2.7.74",
 		"@thi.ng/canvas": "^1.1.21",
 		"@thi.ng/errors": "^2.6.20",
-		"@thi.ng/math": "^5.15.19"
+		"@thi.ng/math": "^5.15.20"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

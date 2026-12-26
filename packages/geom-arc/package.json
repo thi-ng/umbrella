@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/geom-arc",
-	"version": "2.1.232",
+	"version": "2.1.233",
 	"description": "2D circular / elliptic arc operations",
 	"type": "module",
 	"module": "./index.js",
@@ -41,9 +41,9 @@
 	},
 	"dependencies": {
 		"@thi.ng/checks": "^3.11.4",
-		"@thi.ng/geom-resample": "^3.0.99",
-		"@thi.ng/math": "^5.15.19",
-		"@thi.ng/vectors": "^8.8.0"
+		"@thi.ng/geom-resample": "^3.0.100",
+		"@thi.ng/math": "^5.15.20",
+		"@thi.ng/vectors": "^8.8.1"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

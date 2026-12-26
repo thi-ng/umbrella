@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/pixel-dither",
-	"version": "1.1.210",
+	"version": "1.1.211",
 	"description": "Extensible image dithering w/ various algorithm presets",
 	"type": "module",
 	"module": "./index.js",
@@ -41,8 +41,8 @@
 	},
 	"dependencies": {
 		"@thi.ng/checks": "^3.11.4",
-		"@thi.ng/math": "^5.15.19",
-		"@thi.ng/pixel": "^7.7.2"
+		"@thi.ng/math": "^5.15.20",
+		"@thi.ng/pixel": "^7.7.3"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

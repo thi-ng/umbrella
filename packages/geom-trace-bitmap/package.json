@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/geom-trace-bitmap",
-	"version": "0.3.198",
+	"version": "0.3.199",
 	"description": "Bitmap image to hairline vector and point cloud conversions",
 	"type": "module",
 	"module": "./index.js",
@@ -42,10 +42,10 @@
 	"dependencies": {
 		"@thi.ng/api": "^8.12.29",
 		"@thi.ng/errors": "^2.6.20",
-		"@thi.ng/grid-iterators": "^4.0.176",
-		"@thi.ng/matrices": "^3.0.58",
-		"@thi.ng/pixel": "^7.7.2",
-		"@thi.ng/vectors": "^8.8.0"
+		"@thi.ng/grid-iterators": "^4.0.177",
+		"@thi.ng/matrices": "^3.0.59",
+		"@thi.ng/pixel": "^7.7.3",
+		"@thi.ng/vectors": "^8.8.1"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",
