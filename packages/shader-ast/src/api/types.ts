@@ -110,7 +110,10 @@ export interface ArrayTypeMap {
 	usamplerCube: "usamplerCube[]";
 }
 
-export interface IndexTypeMap {
+export interface IndexTypeMap
+	extends ArrayIndexTypeMap, MatIndexTypeMap, VecIndexTypeMap {}
+
+export interface ArrayIndexTypeMap {
 	"bool[]": "bool";
 	"float[]": "float";
 	"int[]": "int";
@@ -127,12 +130,53 @@ export interface IndexTypeMap {
 	"bvec2[]": "bvec2";
 	"bvec3[]": "bvec3";
 	"bvec4[]": "bvec4";
+	"mat2[]": "mat2";
+	"mat2x3[]": "mat2x3";
+	"mat2x4[]": "mat2x4";
+	"mat3[]": "mat3";
+	"mat3x2[]": "mat3x2";
+	"mat3x4[]": "mat3x4";
+	"mat4[]": "mat4";
+	"mat4x2[]": "mat4x2";
+	"mat4x3[]": "mat4x3";
+	"sampler2D[]": "sampler2D";
+	"sampler3D[]": "sampler3D";
+	"samplerCube[]": "samplerCube";
+	"sampler2DShadow[]": "sampler2DShadow";
+	"samplerCubeShadow[]": "samplerCubeShadow";
+	"isampler2D[]": "isampler2D";
+	"isampler3D[]": "isampler3D";
+	"isamplerCube[]": "isamplerCube";
+	"usampler2D[]": "usampler2D";
+	"usampler3D[]": "usampler3D";
+	"usamplerCube[]": "usamplerCube";
+}
+
+export interface VecIndexTypeMap {
+	vec2: "float";
+	vec3: "float";
+	vec4: "float";
+	ivec2: "int";
+	ivec3: "int";
+	ivec4: "int";
+	uvec2: "uint";
+	uvec3: "uint";
+	uvec4: "uint";
+	bvec2: "bool";
+	bvec3: "bool";
+	bvec4: "bool";
 }
 
 export interface MatIndexTypeMap {
 	mat2: "vec2";
 	mat3: "vec3";
 	mat4: "vec4";
+	mat2x3: "vec3";
+	mat2x4: "vec4";
+	mat3x2: "vec2";
+	mat3x4: "vec4";
+	mat4x2: "vec2";
+	mat4x3: "vec3";
 }
 
 export type Indexable = keyof IndexTypeMap;
@@ -196,3 +240,4 @@ export const U = "uint";
 
 export const S2D = "sampler2D";
 export const S3D = "sampler3D";
+export const SC = "samplerCube";
