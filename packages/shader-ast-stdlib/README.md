@@ -118,7 +118,7 @@ For Node.js REPL:
 const std = await import("@thi.ng/shader-ast-stdlib");
 ```
 
-Package sizes (brotli'd, pre-treeshake): ESM: 14.02 KB
+Package sizes (brotli'd, pre-treeshake): ESM: 14.36 KB
 
 ## Dependencies
 
@@ -474,6 +474,12 @@ Related:
 - `snoise3` / `snoiseVec32` / `snoiseVec3`
 - `voronoise2`
 - `worley2` / `worleyDist` / `worleyDistManhattan`
+
+uint based PRNGs:
+
+- `prngLowBias32`
+- `prngTriple32`
+- `randomFloat`
 
 ### Raymarching
 

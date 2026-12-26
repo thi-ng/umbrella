@@ -377,6 +377,12 @@ Related:
 - `voronoise2`
 - `worley2` / `worleyDist` / `worleyDistManhattan`
 
+uint based PRNGs:
+
+- `prngLowBias32`
+- `prngTriple32`
+- `randomFloat`
+
 ### Raymarching
 
 [/src/raymarch](https://codeberg.org/thi.ng/umbrella/src/branch/develop/packages/shader-ast-stdlib/src/raymarch/)
