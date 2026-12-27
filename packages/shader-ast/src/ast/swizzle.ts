@@ -89,10 +89,16 @@ export const $x = <T extends Vec | IVec | UVec | BVec>(
 ): Swizzle<Select4<T, Vec, IVec, UVec, "float", "int", "uint", "bool">> =>
 	<any>$(<any>val, "x");
 
+export const $r = $x;
+export const $s = $x;
+
 export const $y = <T extends Vec | IVec | UVec | BVec>(
 	val: Term<T>
 ): Swizzle<Select4<T, Vec, IVec, UVec, "float", "int", "uint", "bool">> =>
 	<any>$(<any>val, "y");
+
+export const $g = $y;
+export const $t = $y;
 
 export const $z = <
 	T extends
@@ -109,10 +115,16 @@ export const $z = <
 ): Swizzle<Select4<T, Vec, IVec, UVec, "float", "int", "uint", "bool">> =>
 	<any>$(<any>val, "z");
 
+export const $b = $z;
+export const $p = $z;
+
 export const $w = <T extends "vec4" | "ivec4" | "uvec4" | "bvec4">(
 	val: Term<T>
 ): Swizzle<Select4<T, Vec, IVec, UVec, "float", "int", "uint", "bool">> =>
 	<any>$(<any>val, "w");
+
+export const $a = $w;
+export const $q = $w;
 
 export function $xy(val: Term<Vec>): Swizzle<"vec2">;
 export function $xy(val: Term<IVec>): Swizzle<"ivec2">;
@@ -122,6 +134,9 @@ export function $xy(val: any): Swizzle<any> {
 	return $(val, "xy");
 }
 
+export const $rg = $xy;
+export const $st = $xy;
+
 export function $xyz(val: Term<"vec3" | "vec4">): Swizzle<"vec3">;
 export function $xyz(val: Term<"ivec3" | "ivec4">): Swizzle<"ivec3">;
 export function $xyz(val: Term<"uvec3" | "uvec4">): Swizzle<"uvec3">;
@@ -129,3 +144,6 @@ export function $xyz(val: Term<"bvec3" | "bvec4">): Swizzle<"bvec3">;
 export function $xyz(val: any): Swizzle<any> {
 	return $(val, "xyz");
 }
+
+export const $rgb = $xyz;
+export const $stp = $xyz;
