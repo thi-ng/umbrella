@@ -21,19 +21,31 @@ import type {
 	Vec3Term,
 	Vec4Term,
 } from "../api/terms.js";
-import type {
-	Comparable,
-	IVec,
-	Int,
-	Mat,
-	NumericF,
-	NumericI,
-	NumericU,
-	Prim,
-	SquareMat,
-	Type,
-	UVec,
-	Vec,
+import {
+	M2,
+	M23,
+	M24,
+	M3,
+	M32,
+	M34,
+	M4,
+	M42,
+	M43,
+	V2,
+	V3,
+	V4,
+	type Comparable,
+	type IVec,
+	type Int,
+	type Mat,
+	type NumericF,
+	type NumericI,
+	type NumericU,
+	type Prim,
+	type SquareMat,
+	type Type,
+	type UVec,
+	type Vec,
 } from "../api/types.js";
 import { assign } from "./assign.js";
 import { isMat, isVec } from "./checks.js";
@@ -194,6 +206,40 @@ export function subSelf(l: Sym<any>, r: Term<any> | number) {
 	return assign(l, sub(l, r));
 }
 
+/**
+ * Result types for matrix-vector multiplication
+ *
+ * @internal
+ */
+const MULMV_TypeMap: Record<Mat, Partial<Record<Vec, Vec>>> = {
+	[M2]: { [V2]: V2 },
+	[M3]: { [V3]: V3 },
+	[M4]: { [V4]: V4 },
+	[M23]: { [V2]: V3 },
+	[M24]: { [V2]: V4 },
+	[M32]: { [V3]: V2 },
+	[M34]: { [V3]: V4 },
+	[M42]: { [V4]: V2 },
+	[M43]: { [V4]: V3 },
+};
+
+/**
+ * Result types for matrix-matrix multiplication
+ *
+ * @internal
+ */
+const MULMM_TypeMap: Record<Mat, Partial<Record<Mat, Mat>>> = {
+	[M2]: { [M2]: M2 },
+	[M3]: { [M3]: M3 },
+	[M4]: { [M4]: M4 },
+	[M23]: { [M32]: M3 },
+	[M32]: { [M23]: M2 },
+	[M24]: { [M42]: M4 },
+	[M42]: { [M24]: M2 },
+	[M34]: { [M43]: M4 },
+	[M43]: { [M34]: M3 },
+};
+
 // prettier-ignore
 export function mul<A extends Prim | Int | IVec | SquareMat, B extends A>(l: Term<A>, r: Term<B>): Op2<A>;
 export function mul<T extends Int | "float">(l: number, r: Term<T>): Op2<T>;
@@ -233,8 +279,12 @@ export function mul(l: Term<any> | number, r: Term<any> | number): Op2<any> {
 		"*",
 		l,
 		r,
-		!isNumber(l) && !isNumber(r) && isMat(l) && isVec(r)
-			? r.type
+		!isNumber(l) && !isNumber(r) && isMat(l)
+			? isMat(r)
+				? MULMM_TypeMap[<Mat>l.type][<Mat>r.type]
+				: isVec(r)
+					? MULMV_TypeMap[<Mat>l.type][<Vec>r.type]
+					: undefined
 			: undefined
 	);
 }
