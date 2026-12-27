@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/geom-webgl",
-	"version": "0.1.131",
+	"version": "0.1.132",
 	"description": "WebGL geometry/shape conversion & interop",
 	"type": "module",
 	"module": "./index.js",
@@ -49,7 +49,7 @@
 		"@thi.ng/transducers": "^9.7.4",
 		"@thi.ng/vector-pools": "^3.2.113",
 		"@thi.ng/vectors": "^8.8.1",
-		"@thi.ng/webgl": "^6.12.0"
+		"@thi.ng/webgl": "^6.13.0"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

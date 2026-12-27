@@ -1,6 +1,6 @@
 # Change Log
 
-- **Last updated**: 2026-12-26T21:42:25Z
+- **Last updated**: 2026-12-27T00:19:43Z
 - **Generator**: [thi.ng/monopub](https://thi.ng/monopub)
 
 All notable changes to this project will be documented in this file.
@@ -10,6 +10,13 @@ See [Conventional Commits](https://conventionalcommits.org/) for commit guidelin
 
 **Note:** Unlisted _patch_ versions only involve non-code or otherwise excluded changes
 and/or version bumps of transitive dependencies.
+
+### [1.3.1](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/shader-ast@1.3.1/packages/shader-ast) (2026-12-27)
+
+#### 🩹 Bug fixes
+
+- fix `mul()` return types for matrix-matrix and matrix-vec forms ([359b51a](https://codeberg.org/thi.ng/umbrella/commit/359b51a))
+  - add internal type inference maps for MM/MV forms
 
 ## [1.3.0](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/shader-ast@1.3.0/packages/shader-ast) (2026-12-26)
 

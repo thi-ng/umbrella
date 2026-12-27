@@ -1,6 +1,6 @@
 # Change Log
 
-- **Last updated**: 2026-12-26T21:42:25Z
+- **Last updated**: 2026-12-27T00:19:43Z
 - **Generator**: [thi.ng/monopub](https://thi.ng/monopub)
 
 All notable changes to this project will be documented in this file.
@@ -10,6 +10,13 @@ See [Conventional Commits](https://conventionalcommits.org/) for commit guidelin
 
 **Note:** Unlisted _patch_ versions only involve non-code or otherwise excluded changes
 and/or version bumps of transitive dependencies.
+
+## [6.13.0](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/webgl@6.13.0/packages/webgl) (2026-12-27)
+
+#### 🚀 Features
+
+- add `MultipassOpts.shaderOpts` ([d254b5e](https://codeberg.org/thi.ng/umbrella/commit/d254b5e))
+  - add `shaderOpts` to control GLSL generation/formatting of shader-ast code
 
 ## [6.12.0](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/webgl@6.12.0/packages/webgl) (2026-12-26)
 
