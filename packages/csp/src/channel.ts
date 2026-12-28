@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
-import type { Fn, Maybe } from "@thi.ng/api";
+import type { Fn, Fn0, Maybe } from "@thi.ng/api";
 import { fifo } from "@thi.ng/buffers/fifo";
 import { isNumber } from "@thi.ng/checks/is-number";
 import { isPlainObject } from "@thi.ng/checks/is-plain-object";
@@ -224,16 +224,41 @@ export class Channel<T> implements IChannel<T> {
 	 * from next.
 	 */
 	race() {
-		return new Promise<Channel<T>>((resolve) => {
+		return this.raceOp()[0];
+	}
+
+	/**
+	 * Same as {@link Channel.race}, but returns a tuple of the race promise
+	 * and a cancel function which removes only this race from the channel's
+	 * queue (if still pending).
+	 *
+	 * @internal
+	 */
+	raceOp(): [Promise<Channel<T>>, Fn0<void>] {
+		let entry: Fn<Channel<T>, void> | undefined;
+		let settled = false;
+		const cancel = () => {
+			if (settled) return;
+			settled = true;
+			const idx = entry ? this.races.indexOf(entry) : -1;
+			if (idx >= 0) this.races.splice(idx, 1);
+		};
+		const promise = new Promise<Channel<T>>((resolve) => {
 			if (!this.readable()) {
+				settled = true;
 				resolve(this);
 				return;
 			}
-			this.races.push(resolve);
+			entry = (chan) => {
+				settled = true;
+				resolve(chan);
+			};
+			this.races.push(entry);
 			if (this.writes.readable()) {
 				this.races.shift()!(this);
 			}
 		});
+		return [promise, cancel];
 	}
 
 	/**

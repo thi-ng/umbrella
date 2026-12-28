@@ -150,6 +150,18 @@ test("select", async (done) => {
 	done();
 });
 
+test("select concurrent shared channel", async () => {
+	const a = channel<number>(1);
+	const b = channel<number>(1);
+	const c = channel<number>(1);
+	const s1 = select(a, b);
+	const s2 = select(a, c);
+	await c.write(1);
+	expect(await s2).toEqual([1, c]);
+	await a.write(1);
+	expect(await s1).toEqual([1, a]);
+});
+
 test("timeout", async (done) => {
 	expect(await timeout(10).read()).toBeUndefined();
 	const ch = channel();

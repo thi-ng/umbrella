@@ -190,10 +190,9 @@ export const select = async <T>(
 	...rest: Channel<T>[]
 ): Promise<[Maybe<T>, Channel<T>]> => {
 	const inputs = shuffle([input, ...rest]);
-	const sel = await Promise.race(inputs.map((x) => x.race()));
-	for (const chan of inputs) {
-		if (chan !== sel) chan.races.shift();
-	}
+	const races = inputs.map((x) => x.raceOp());
+	const sel = await Promise.race(races.map((x) => x[0]));
+	for (const r of races) r[1]();
 	if (sel.writes.readable()) {
 		const [msg, write] = sel.writes.read();
 		write(true);
