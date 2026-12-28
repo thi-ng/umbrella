@@ -11,7 +11,7 @@ import { assign } from "@thi.ng/shader-ast/ast/assign";
 import { defMain } from "@thi.ng/shader-ast/ast/function";
 import { vec4 } from "@thi.ng/shader-ast/ast/lit";
 import { mul } from "@thi.ng/shader-ast/ast/ops";
-import { $ } from "@thi.ng/shader-ast/ast/swizzle";
+import { $xyz } from "@thi.ng/shader-ast/ast/swizzle";
 import { normalize } from "@thi.ng/shader-ast/builtin/math";
 import { texture } from "@thi.ng/shader-ast/builtin/texture";
 import type { Material } from "../api/material.js";
@@ -54,10 +54,7 @@ export const LAMBERT = (opts: Partial<LambertOpts> = {}): ShaderSpec => ({
 							unis.lightDir
 						),
 						opts.uv
-							? mul(
-									$(texture(unis.tex, ins.vuv), "xyz"),
-									ins.vcolor
-								)
+							? mul($xyz(texture(unis.tex, ins.vuv)), ins.vcolor)
 							: ins.vcolor,
 						unis.lightCol,
 						unis.ambientCol
