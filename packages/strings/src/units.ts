@@ -28,7 +28,13 @@ export const units: (
 			for (let i = groups.length; i-- > 0; ) {
 				const g = groups[i];
 				if (absX >= g[0] || i === 0) {
-					return (x / g[0]).toFixed(g[1]) + g[2];
+					const res = (x / g[0]).toFixed(g[1]);
+					// if rounding reaches the next unit (e.g. 1048575 bytes =>
+					// "1024.00 KB"), format using that unit instead
+					const next = groups[i + 1];
+					return next && Math.abs(+res) * g[0] >= next[0]
+						? (x / next[0]).toFixed(next[1]) + next[2]
+						: res + g[2];
 				}
 			}
 			return "";
