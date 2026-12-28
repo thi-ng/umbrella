@@ -4,6 +4,12 @@ import type { Stringer } from "./api.js";
 
 export type UnitDefs = [number, string, number?][];
 
+/** @internal */
+const __roundTo = (x: number, prec = 0) => {
+	const base = 10 ** prec;
+	return Math.round((x + Number.EPSILON) * base) / base;
+};
+
 export const units: (
 	exp: UnitDefs,
 	base: string,
@@ -25,16 +31,17 @@ export const units: (
 				return `0${base}`;
 			}
 			const absX = Math.abs(x);
-			for (let i = groups.length; i-- > 0; ) {
+			for (let i = groups.length; i-- > 0;) {
 				const g = groups[i];
 				if (absX >= g[0] || i === 0) {
-					const res = (x / g[0]).toFixed(g[1]);
+					const scaled = x / g[0];
+					const rounded = __roundTo(scaled, g[1]);
+					const next = groups[i + 1];
 					// if rounding reaches the next unit (e.g. 1048575 bytes =>
 					// "1024.00 KB"), format using that unit instead
-					const next = groups[i + 1];
-					return next && Math.abs(+res) * g[0] >= next[0]
+					return next && Math.abs(rounded) * g[0] >= next[0]
 						? (x / next[0]).toFixed(next[1]) + next[2]
-						: res + g[2];
+						: scaled.toFixed(g[1]) + g[2];
 				}
 			}
 			return "";
