@@ -164,7 +164,7 @@ const copyCurrentFrame = () => {
 	const idata = ctx.getImageData(0, 0, width, height);
 
 	// bind the WebGL frame buffer of the 1st shader pass
-	app.fbos[0].bind();
+	app.fbos[0]!.bind();
 	// read that shader pass' output texture (aka the "curr" texture)
 	// (readPixels always reads from the currently bound frame buffer)
 	readPixels(
@@ -179,7 +179,7 @@ const copyCurrentFrame = () => {
 		idata.data
 	);
 	// unbind the frame buffer
-	app.fbos[0].unbind();
+	app.fbos[0]!.unbind();
 
 	// WebGL textures are stored "upside down"
 	// depending on intended use we might need to manually flip the texture

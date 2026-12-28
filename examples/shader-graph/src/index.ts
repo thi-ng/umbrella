@@ -40,6 +40,7 @@ import {
 	glCanvas,
 	LOGGER,
 	type GLMat4,
+	type UncompiledModelSpec,
 } from "@thi.ng/webgl";
 import type { AppCtx } from "./api.js";
 import { OpNode } from "./opnode.js";
@@ -65,11 +66,11 @@ const CTX: AppCtx = {
 	texSize: 256,
 
 	// geometry for offscreen rendering (shader nodes)
-	opQuad: compileModel(gl, defQuadModel()),
+	opQuad: compileModel(gl, <UncompiledModelSpec>defQuadModel()),
 
 	// geometry + shader for drawing to main window
-	mainQuad: {
-		...compileModel(gl, defQuadModel({ size: 1 })),
+	mainQuad: compileModel(gl, {
+		...defQuadModel({ size: 1 }),
 		shader: defShader(gl, {
 			// vertex shader
 			// (will be transpiled to GLSL)
@@ -109,7 +110,7 @@ const CTX: AppCtx = {
 				],
 			},
 		}),
-	},
+	}),
 };
 
 // scenegraph root node (no spatial transformation, purely used as reference frame)

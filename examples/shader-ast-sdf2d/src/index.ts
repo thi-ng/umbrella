@@ -131,32 +131,33 @@ if (JS_MODE) {
 	//
 	const ctx: WebGLRenderingContext = canvas.getContext("webgl")!;
 	// build fullscreen quad
-	const model = defQuadModel({ uv: false });
-	// set shader
-	model.shader = defShader(ctx, {
-		vs: (gl, _, attribs) => [
-			defMain(() => [
-				assign(gl.gl_Position, vec4(attribs.position, 0, 1)),
-			]),
-		],
-		fs: (gl, unis, _, outs) => [
-			mainImage,
-			defMain(() => [
-				assign(
-					outs.fragColor,
-					mainImage($xy(gl.gl_FragCoord), unis.resolution)
-				),
-			]),
-		],
-		attribs: {
-			position: V2,
-		},
-		uniforms: {
-			resolution: [V2, [W, H]],
-		},
-	});
+	const modelSpec = {
+		...defQuadModel({ uv: false }),
+		shader: defShader(ctx, {
+			vs: (gl, _, attribs) => [
+				defMain(() => [
+					assign(gl.gl_Position, vec4(attribs.position, 0, 1)),
+				]),
+			],
+			fs: (gl, unis, _, outs) => [
+				mainImage,
+				defMain(() => [
+					assign(
+						outs.fragColor,
+						mainImage($xy(gl.gl_FragCoord), unis.resolution)
+					),
+				]),
+			],
+			attribs: {
+				position: V2,
+			},
+			uniforms: {
+				resolution: [V2, [W, H]],
+			},
+		}),
+	};
 	// compile model (attrib buffers)
-	compileModel(ctx, model);
+	const model = compileModel(ctx, modelSpec);
 
 	// render loop
 	setInterval(() => {

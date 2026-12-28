@@ -26,7 +26,13 @@ import {
 	fit1101,
 	snoise2,
 } from "@thi.ng/shader-ast-stdlib";
-import { compileModel, defQuadModel, defShader, draw } from "@thi.ng/webgl";
+import {
+	compileModel,
+	defQuadModel,
+	defShader,
+	draw,
+	type UncompiledModelSpec,
+} from "@thi.ng/webgl";
 
 // set URL hash to "#2d" to enable JS Canvas2D version
 const JS_MODE = location.hash.indexOf("2d") >= 0;
@@ -96,33 +102,38 @@ if (JS_MODE) {
 	//
 	const ctx: WebGLRenderingContext = canvas.getContext("webgl")!;
 	// build fullscreen quad
-	const model = defQuadModel({ uv: false });
-	// set shader
-	model.shader = defShader(ctx, {
-		vs: (gl, _, attribs) => [
-			defMain(() => [
-				assign(gl.gl_Position, vec4(attribs.position, 0, 1)),
-			]),
-		],
-		fs: (gl, unis, _, outs) => [
-			mainImage,
-			defMain(() => [
-				assign(
-					outs.fragColor,
-					mainImage($xy(gl.gl_FragCoord), unis.resolution, unis.time)
-				),
-			]),
-		],
-		attribs: {
-			position: V2,
-		},
-		uniforms: {
-			resolution: [V2, [W, H]],
-			time: F,
-		},
-	});
+	const modelSpec = {
+		...defQuadModel({ uv: false }),
+		shader: defShader(ctx, {
+			vs: (gl, _, attribs) => [
+				defMain(() => [
+					assign(gl.gl_Position, vec4(attribs.position, 0, 1)),
+				]),
+			],
+			fs: (gl, unis, _, outs) => [
+				mainImage,
+				defMain(() => [
+					assign(
+						outs.fragColor,
+						mainImage(
+							$xy(gl.gl_FragCoord),
+							unis.resolution,
+							unis.time
+						)
+					),
+				]),
+			],
+			attribs: {
+				position: V2,
+			},
+			uniforms: {
+				resolution: [V2, [W, H]],
+				time: F,
+			},
+		}),
+	};
 	// compile model (attrib buffers)
-	compileModel(ctx, model);
+	const model = compileModel(ctx, modelSpec);
 
 	const t0 = Date.now();
 	// render loop

@@ -106,9 +106,9 @@ const pipeline = defMultiPass({
 });
 
 // pre-fill the offscreen texture with background color
-pipeline.fbos[0].bind();
+pipeline.fbos[0]!.bind();
 clearCanvas(gl, BG_COL);
-pipeline.fbos[0].unbind();
+pipeline.fbos[0]!.unbind();
 
 const update = () => {
 	// update y-position of vertices using their noise generators

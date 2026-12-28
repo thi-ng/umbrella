@@ -212,39 +212,40 @@ if (JS_MODE) {
 	//
 	const ctx: WebGLRenderingContext = canvas.getContext("webgl")!;
 	// build fullscreen quad
-	const model = defQuadModel({ uv: false });
-	// set shader
-	model.shader = defShader(ctx, {
-		vs: (_, __, attribs) => [
-			defMain(() => [
-				assign(GL.gl_Position, vec4(attribs.position, 0, 1)),
-			]),
-		],
-		fs: (gl, unis, _, outputs) => [
-			mainImage,
-			defMain(() => [
-				assign(
-					outputs.fragColor,
-					mainImage(
-						$xy(gl.gl_FragCoord),
-						unis.resolution,
-						unis.eyePos,
-						unis.lightDir
-					)
-				),
-			]),
-		],
-		attribs: {
-			position: V2,
-		},
-		uniforms: {
-			eyePos: V3,
-			lightDir: [V3, <GLVec3>lightDir],
-			resolution: [V2, [W, H]],
-		},
-	});
+	const modelSpec = {
+		...defQuadModel({ uv: false }),
+		shader: defShader(ctx, {
+			vs: (_, __, attribs) => [
+				defMain(() => [
+					assign(GL.gl_Position, vec4(attribs.position, 0, 1)),
+				]),
+			],
+			fs: (gl, unis, _, outputs) => [
+				mainImage,
+				defMain(() => [
+					assign(
+						outputs.fragColor,
+						mainImage(
+							$xy(gl.gl_FragCoord),
+							unis.resolution,
+							unis.eyePos,
+							unis.lightDir
+						)
+					),
+				]),
+			],
+			attribs: {
+				position: V2,
+			},
+			uniforms: {
+				eyePos: V3,
+				lightDir: [V3, <GLVec3>lightDir],
+				resolution: [V2, [W, H]],
+			},
+		}),
+	};
 	// compile model (attrib buffers)
-	compileModel(ctx, model);
+	const model = compileModel(ctx, modelSpec);
 
 	const t0 = Date.now();
 	// render loop

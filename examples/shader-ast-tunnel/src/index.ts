@@ -167,7 +167,7 @@ if (JS_MODE) {
 	preload.then(() => {
 		const ctx: WebGLRenderingContext = canvas.getContext("webgl")!;
 		// build fullscreen quad
-		const model = {
+		const modelSpec = {
 			...defQuadModel({ uv: false }),
 			shader: defShader(ctx, {
 				...FX_SHADER_SPEC,
@@ -201,7 +201,7 @@ if (JS_MODE) {
 		};
 
 		// compile model (attrib buffers)
-		compileModel(ctx, model);
+		const model = compileModel(ctx, modelSpec);
 
 		const t0 = Date.now();
 		// render loop
