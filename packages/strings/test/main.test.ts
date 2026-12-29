@@ -26,6 +26,7 @@ test("padRight", () => {
 
 test("units round up to the next unit", () => {
 	expect(str.bytes(1023)).toBe("1023 bytes");
+	expect(str.bytes(1030)).toBe("1.01 KB");
 	expect(str.bytes(1536)).toBe("1.50 KB");
 	expect(str.bytes(1048575)).toBe("1.00 MB");
 	expect(str.bytes(-1048575)).toBe("-1.00 MB");
