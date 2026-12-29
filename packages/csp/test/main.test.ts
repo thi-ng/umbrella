@@ -2,6 +2,7 @@
 import { repeatedly } from "@thi.ng/transducers-async";
 import { expect, test } from "bun:test";
 import {
+	Channel,
 	broadcast,
 	channel,
 	consume,
@@ -148,6 +149,47 @@ test("select", async (done) => {
 		]);
 	}
 	done();
+});
+
+test("select concurrent shared channel", async () => {
+	const a = channel<number>(1);
+	const b = channel<number>(1);
+	const c = channel<number>(1);
+	const s1 = select(a, b);
+	const s2 = select(a, c);
+	await c.write(1);
+	expect(await s2).toEqual([1, c]);
+	await a.write(1);
+	expect(await s1).toEqual([1, a]);
+});
+
+test("select calls Channel.race override", async () => {
+	class LazyChannel<T> extends Channel<T> {
+		calls = 0;
+		race() {
+			this.calls++;
+			return super.race();
+		}
+	}
+	const a = new LazyChannel<number>(1);
+	const b = new LazyChannel<number>(1);
+	const s = select(a, b);
+	expect(a.calls).toBe(1);
+	expect(b.calls).toBe(1);
+	a.write(1);
+	expect(await s).toEqual([1, a]);
+});
+
+test("select sync writes do not starve concurrent select", async () => {
+	const a = channel<number>(1);
+	const b = channel<number>(1);
+	const c = channel<number>(1);
+	const s1 = select(a, b);
+	const s2 = select(a, c);
+	b.write(1);
+	a.write(2);
+	expect(await s1).toEqual([1, b]);
+	expect(await s2).toEqual([2, a]);
 });
 
 test("timeout", async (done) => {

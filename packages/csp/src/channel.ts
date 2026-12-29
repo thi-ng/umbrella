@@ -4,7 +4,14 @@ import { fifo } from "@thi.ng/buffers/fifo";
 import { isNumber } from "@thi.ng/checks/is-number";
 import { isPlainObject } from "@thi.ng/checks/is-plain-object";
 import { illegalState } from "@thi.ng/errors/illegal-state";
-import type { ChannelBuffer, ChannelValue, IChannel } from "./api.js";
+import { RACE_HANDLE } from "./api.js";
+import type {
+	ChannelBuffer,
+	ChannelValue,
+	IChannel,
+	RaceHandle,
+	RacePromise,
+} from "./api.js";
 import { __nextID } from "./idgen.js";
 
 export const MAX_READS = 1024;
@@ -223,17 +230,38 @@ export class Channel<T> implements IChannel<T> {
 	 * This op is used internally by {@link select} to choose a channel to read
 	 * from next.
 	 */
-	race() {
-		return new Promise<Channel<T>>((resolve) => {
+	race(): RacePromise<T> {
+		let handle!: RaceHandle;
+		const promise: RacePromise<T> = new Promise<Channel<T>>((resolve) => {
+			let entry: Maybe<Fn<Channel<T>, void>>;
+			let settled = false;
+			const cancel = () => {
+				if (settled) return;
+				settled = true;
+				handle.settled = true;
+				const idx = entry ? this.races.indexOf(entry) : -1;
+				if (idx >= 0) this.races.splice(idx, 1);
+			};
+			handle = { cancel, settled: false };
 			if (!this.readable()) {
+				settled = true;
+				handle.settled = true;
 				resolve(this);
 				return;
 			}
-			this.races.push(resolve);
+			entry = (chan) => {
+				settled = true;
+				handle.settled = true;
+				handle.onWin?.();
+				resolve(chan);
+			};
+			this.races.push(entry);
 			if (this.writes.readable()) {
 				this.races.shift()!(this);
 			}
 		});
+		promise[RACE_HANDLE] = handle;
+		return promise;
 	}
 
 	/**

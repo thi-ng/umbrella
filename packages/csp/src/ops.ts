@@ -2,6 +2,7 @@
 import type { Fn2, Maybe } from "@thi.ng/api";
 import { shuffle } from "@thi.ng/arrays/shuffle";
 import { assert } from "@thi.ng/errors/assert";
+import { RACE_HANDLE } from "./api.js";
 import type { IClosable, IWriteable } from "./api.js";
 import { Channel } from "./channel.js";
 
@@ -190,10 +191,24 @@ export const select = async <T>(
 	...rest: Channel<T>[]
 ): Promise<[Maybe<T>, Channel<T>]> => {
 	const inputs = shuffle([input, ...rest]);
-	const sel = await Promise.race(inputs.map((x) => x.race()));
-	for (const chan of inputs) {
-		if (chan !== sel) chan.races.shift();
+	const races = inputs.map((x) => x.race());
+	let won = false;
+	const win = (idx: number) => {
+		if (won) return;
+		won = true;
+		for (let i = 0; i < races.length; i++) {
+			if (i !== idx) races[i][RACE_HANDLE]?.cancel();
+		}
+	};
+	for (let i = 0; i < races.length; i++) {
+		const handle = races[i][RACE_HANDLE];
+		if (handle) {
+			handle.onWin = () => win(i);
+			if (handle.settled) win(i);
+		}
 	}
+	const sel = await Promise.race(races);
+	for (const r of races) r[RACE_HANDLE]?.cancel();
 	if (sel.writes.readable()) {
 		const [msg, write] = sel.writes.read();
 		write(true);
