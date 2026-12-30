@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/parse",
-	"version": "2.6.64",
+	"version": "2.6.65",
 	"description": "Purely functional parser combinators & AST generation for generic inputs",
 	"type": "module",
 	"module": "./index.js",
@@ -44,7 +44,7 @@
 		"@thi.ng/checks": "^3.11.4",
 		"@thi.ng/defmulti": "^3.0.108",
 		"@thi.ng/errors": "^2.6.20",
-		"@thi.ng/strings": "^3.12.13"
+		"@thi.ng/strings": "^3.12.14"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

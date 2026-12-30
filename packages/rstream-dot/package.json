@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/rstream-dot",
-	"version": "3.0.193",
+	"version": "3.0.194",
 	"description": "Graphviz DOT conversion of @thi.ng/rstream dataflow graph topologies",
 	"type": "module",
 	"module": "./index.js",
@@ -40,9 +40,9 @@
 		"tool:tangle": "../../node_modules/.bin/tangle src/**/*.ts"
 	},
 	"dependencies": {
-		"@thi.ng/rstream": "^9.5.19",
-		"@thi.ng/strings": "^3.12.13",
-		"@thi.ng/transducers": "^9.7.4"
+		"@thi.ng/rstream": "^9.5.20",
+		"@thi.ng/strings": "^3.12.14",
+		"@thi.ng/transducers": "^9.7.5"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

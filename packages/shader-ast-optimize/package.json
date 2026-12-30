@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/shader-ast-optimize",
-	"version": "1.0.83",
+	"version": "1.0.84",
 	"description": "Shader AST code/tree optimization passes/strategies",
 	"type": "module",
 	"module": "./index.js",
@@ -44,8 +44,8 @@
 		"@thi.ng/defmulti": "^3.0.108",
 		"@thi.ng/errors": "^2.6.20",
 		"@thi.ng/logger": "^3.3.12",
-		"@thi.ng/math": "^5.15.20",
-		"@thi.ng/shader-ast": "^1.3.1"
+		"@thi.ng/math": "^5.16.0",
+		"@thi.ng/shader-ast": "^1.4.0"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

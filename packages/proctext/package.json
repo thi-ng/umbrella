@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/proctext",
-	"version": "1.0.76",
+	"version": "1.0.77",
 	"description": "Extensible procedural text generation engine with dynamic, mutable state, indirection, randomizable & recursive variable expansions",
 	"type": "module",
 	"module": "./index.js",
@@ -46,9 +46,9 @@
 		"@thi.ng/defmulti": "^3.0.108",
 		"@thi.ng/errors": "^2.6.20",
 		"@thi.ng/object-utils": "^1.3.24",
-		"@thi.ng/parse": "^2.6.64",
+		"@thi.ng/parse": "^2.6.65",
 		"@thi.ng/random": "^4.1.57",
-		"@thi.ng/strings": "^3.12.13"
+		"@thi.ng/strings": "^3.12.14"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

@@ -1,6 +1,6 @@
 # Change Log
 
-- **Last updated**: 2026-12-16T11:01:10Z
+- **Last updated**: 2026-12-30T12:25:42Z
 - **Generator**: [thi.ng/monopub](https://thi.ng/monopub)
 
 All notable changes to this project will be documented in this file.
@@ -10,6 +10,17 @@ See [Conventional Commits](https://conventionalcommits.org/) for commit guidelin
 
 **Note:** Unlisted _patch_ versions only involve non-code or otherwise excluded changes
 and/or version bumps of transitive dependencies.
+
+### [3.12.14](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/strings@3.12.14/packages/strings) (2026-12-30)
+
+#### ⏱ Performance improvements
+
+- internal update `units()` ([9d5306b](https://codeberg.org/thi.ng/umbrella/commit/9d5306b))
+  - update unit promotion handling to avoid extraneous string conversions (1.8x faster)
+
+#### ♻️ Refactoring
+
+- internal update units() ([5c709aa](https://codeberg.org/thi.ng/umbrella/commit/5c709aa))
 
 ## [3.12.0](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/strings@3.12.0/packages/strings) (2026-04-09)
 
@@ -89,60 +100,3 @@ and/or version bumps of transitive dependencies.
 #### ♻️ Refactoring
 
 - minor update slugify()/slugifyGH() regexps ([03b77d1](https://codeberg.org/thi.ng/umbrella/commit/03b77d1))
-
-### [3.7.4](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/strings@3.7.4/packages/strings) (2023-12-18)
-
-#### 🩹 Bug fixes
-
-- improve split() regexp handling ([65fe14b](https://codeberg.org/thi.ng/umbrella/commit/65fe14b))
-  - ensure given regexp has global flag enabled
-
-## [3.7.0](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/strings@3.7.0/packages/strings) (2023-11-24)
-
-#### 🚀 Features
-
-- add/migrate utf8 encode/decode/length fns ([a8955f2](https://codeberg.org/thi.ng/umbrella/commit/a8955f2))
-  - migrate & update from [@thi.ng/transducers-binary](https://codeberg.org/thi.ng/umbrella/src/branch/main/packages/transducers-binary)
-
-### [3.6.5](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/strings@3.6.5/packages/strings) (2023-11-09)
-
-#### ♻️ Refactoring
-
-- update all tests (packages A-S) ([e3085e4](https://codeberg.org/thi.ng/umbrella/commit/e3085e4))
-
-#### 🧪 Tests
-
-- update/refactor tests to use bun test runner ([8f6edb1](https://codeberg.org/thi.ng/umbrella/commit/8f6edb1))
-- update/rename test files/imports (still many broken) ([1cb3c49](https://codeberg.org/thi.ng/umbrella/commit/1cb3c49))
-
-## [3.6.0](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/strings@3.6.0/packages/strings) (2023-09-19)
-
-#### 🚀 Features
-
-- add escapeEntitiesNum() ([f921491](https://codeberg.org/thi.ng/umbrella/commit/f921491))
-
-## [3.5.0](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/strings@3.5.0/packages/strings) (2023-09-15)
-
-#### 🚀 Features
-
-- add more HTML entities ([9fa5d91](https://codeberg.org/thi.ng/umbrella/commit/9fa5d91))
-- add support for numeric HTML entities ([8d942ba](https://codeberg.org/thi.ng/umbrella/commit/8d942ba))
-  - add `RE_ENTITIES_NUM`
-  - update unescapeEntities() to also support numeric entities
-- add unitless() formatter ([d5025ce](https://codeberg.org/thi.ng/umbrella/commit/d5025ce))
-
-### [3.4.12](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/strings@3.4.12/packages/strings) (2023-08-22)
-
-#### 🩹 Bug fixes
-
-- empty string check for capitalize() ([f2dcee5](https://codeberg.org/thi.ng/umbrella/commit/f2dcee5))
-
-## [3.4.0](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/strings@3.4.0/packages/strings) (2023-02-27)
-
-#### 🚀 Features
-
-- add more HTML entities ([d617132](https://codeberg.org/thi.ng/umbrella/commit/d617132))
-
-#### 🩹 Bug fixes
-
-- add emoji ranges for slugify/slugifyGH() ([f5cb210](https://codeberg.org/thi.ng/umbrella/commit/f5cb210))

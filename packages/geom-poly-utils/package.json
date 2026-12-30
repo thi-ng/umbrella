@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/geom-poly-utils",
-	"version": "3.1.37",
+	"version": "3.1.38",
 	"description": "2D polygon/polyline analysis & processing utilities",
 	"type": "module",
 	"module": "./index.js",
@@ -42,8 +42,8 @@
 	"dependencies": {
 		"@thi.ng/api": "^8.12.29",
 		"@thi.ng/errors": "^2.6.20",
-		"@thi.ng/math": "^5.15.20",
-		"@thi.ng/vectors": "^8.8.1"
+		"@thi.ng/math": "^5.16.0",
+		"@thi.ng/vectors": "^8.8.2"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/pointfree-lang",
-	"version": "2.3.78",
+	"version": "2.3.79",
 	"description": "Forth style syntax layer/compiler & CLI for the @thi.ng/pointfree DSL",
 	"type": "module",
 	"module": "./index.js",
@@ -45,7 +45,7 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.29",
-		"@thi.ng/args": "^3.2.30",
+		"@thi.ng/args": "^3.2.31",
 		"@thi.ng/bench": "^3.7.4",
 		"@thi.ng/errors": "^2.6.20",
 		"@thi.ng/file-io": "^2.3.6",

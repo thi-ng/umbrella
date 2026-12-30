@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/rdom",
-	"version": "2.0.16",
+	"version": "2.0.17",
 	"description": "Lightweight, reactive, VDOM-less UI/DOM components with async lifecycle and @thi.ng/hiccup compatible",
 	"type": "module",
 	"module": "./index.js",
@@ -44,11 +44,11 @@
 		"@thi.ng/api": "^8.12.29",
 		"@thi.ng/checks": "^3.11.4",
 		"@thi.ng/errors": "^2.6.20",
-		"@thi.ng/hiccup": "^5.4.17",
+		"@thi.ng/hiccup": "^5.4.18",
 		"@thi.ng/paths": "^5.2.52",
 		"@thi.ng/prefixes": "^2.3.79",
-		"@thi.ng/rstream": "^9.5.19",
-		"@thi.ng/strings": "^3.12.13"
+		"@thi.ng/rstream": "^9.5.20",
+		"@thi.ng/strings": "^3.12.14"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

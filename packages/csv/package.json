@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/csv",
-	"version": "2.5.47",
+	"version": "2.5.48",
 	"description": "Customizable, transducer-based CSV parser/object mapper and transformer",
 	"type": "module",
 	"module": "./index.js",
@@ -43,8 +43,8 @@
 		"@thi.ng/api": "^8.12.29",
 		"@thi.ng/checks": "^3.11.4",
 		"@thi.ng/errors": "^2.6.20",
-		"@thi.ng/strings": "^3.12.13",
-		"@thi.ng/transducers": "^9.7.4"
+		"@thi.ng/strings": "^3.12.14",
+		"@thi.ng/transducers": "^9.7.5"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/bencode",
-	"version": "3.0.76",
+	"version": "3.0.77",
 	"description": "Bencode binary encoder / decoder with optional UTF8 encoding & floating point support",
 	"type": "module",
 	"module": "./index.js",
@@ -44,9 +44,9 @@
 		"@thi.ng/arrays": "^2.14.29",
 		"@thi.ng/checks": "^3.11.4",
 		"@thi.ng/errors": "^2.6.20",
-		"@thi.ng/strings": "^3.12.13",
-		"@thi.ng/transducers": "^9.7.4",
-		"@thi.ng/transducers-binary": "^2.1.223"
+		"@thi.ng/strings": "^3.12.14",
+		"@thi.ng/transducers": "^9.7.5",
+		"@thi.ng/transducers-binary": "^2.1.224"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

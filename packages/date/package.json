@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/date",
-	"version": "3.0.5",
+	"version": "3.0.6",
 	"description": "Datetime types, relative dates, math, iterators, composable formatters, locales",
 	"type": "module",
 	"module": "./index.js",
@@ -42,7 +42,7 @@
 	"dependencies": {
 		"@thi.ng/api": "^8.12.29",
 		"@thi.ng/checks": "^3.11.4",
-		"@thi.ng/strings": "^3.12.13"
+		"@thi.ng/strings": "^3.12.14"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/geom-tessellate",
-	"version": "3.0.111",
+	"version": "3.0.112",
 	"description": "2D/3D convex polygon tessellators",
 	"type": "module",
 	"module": "./index.js",
@@ -43,13 +43,13 @@
 	"dependencies": {
 		"@thi.ng/api": "^8.12.29",
 		"@thi.ng/checks": "^3.11.4",
-		"@thi.ng/geom-accel": "^4.2.6",
-		"@thi.ng/geom-isec": "^4.0.100",
-		"@thi.ng/geom-poly-utils": "^3.1.37",
-		"@thi.ng/math": "^5.15.20",
-		"@thi.ng/morton": "^3.1.156",
-		"@thi.ng/transducers": "^9.7.4",
-		"@thi.ng/vectors": "^8.8.1"
+		"@thi.ng/geom-accel": "^4.2.7",
+		"@thi.ng/geom-isec": "^4.0.101",
+		"@thi.ng/geom-poly-utils": "^3.1.38",
+		"@thi.ng/math": "^5.16.0",
+		"@thi.ng/morton": "^3.1.157",
+		"@thi.ng/transducers": "^9.7.5",
+		"@thi.ng/vectors": "^8.8.2"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

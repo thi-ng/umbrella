@@ -1,6 +1,6 @@
 # Change Log
 
-- **Last updated**: 2026-12-27T00:19:43Z
+- **Last updated**: 2026-12-30T12:25:42Z
 - **Generator**: [thi.ng/monopub](https://thi.ng/monopub)
 
 All notable changes to this project will be documented in this file.
@@ -10,6 +10,12 @@ See [Conventional Commits](https://conventionalcommits.org/) for commit guidelin
 
 **Note:** Unlisted _patch_ versions only involve non-code or otherwise excluded changes
 and/or version bumps of transitive dependencies.
+
+## [1.4.0](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/shader-ast@1.4.0/packages/shader-ast) (2026-12-30)
+
+#### 🚀 Features
+
+- add/update/simplify swizzles, add RGBA/STPQ-based aliases ([b8b20cb](https://codeberg.org/thi.ng/umbrella/commit/b8b20cb))
 
 ### [1.3.1](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/shader-ast@1.3.1/packages/shader-ast) (2026-12-27)
 

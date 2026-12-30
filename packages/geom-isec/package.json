@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/geom-isec",
-	"version": "4.0.100",
+	"version": "4.0.101",
 	"description": "2D/3D shape intersection checks",
 	"type": "module",
 	"module": "./index.js",
@@ -41,9 +41,9 @@
 	},
 	"dependencies": {
 		"@thi.ng/api": "^8.12.29",
-		"@thi.ng/geom-closest-point": "^2.1.228",
-		"@thi.ng/math": "^5.15.20",
-		"@thi.ng/vectors": "^8.8.1"
+		"@thi.ng/geom-closest-point": "^2.1.229",
+		"@thi.ng/math": "^5.16.0",
+		"@thi.ng/vectors": "^8.8.2"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",

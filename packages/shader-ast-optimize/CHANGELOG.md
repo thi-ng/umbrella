@@ -1,6 +1,6 @@
 # Change Log
 
-- **Last updated**: 2026-12-16T11:01:10Z
+- **Last updated**: 2026-12-30T12:25:42Z
 - **Generator**: [thi.ng/monopub](https://thi.ng/monopub)
 
 All notable changes to this project will be documented in this file.
@@ -10,6 +10,12 @@ See [Conventional Commits](https://conventionalcommits.org/) for commit guidelin
 
 **Note:** Unlisted _patch_ versions only involve non-code or otherwise excluded changes
 and/or version bumps of transitive dependencies.
+
+### [1.0.84](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/shader-ast-optimize@1.0.84/packages/shader-ast-optimize) (2026-12-30)
+
+#### ♻️ Refactoring
+
+- internal update swizzle handling ([de7ddf0](https://codeberg.org/thi.ng/umbrella/commit/de7ddf0))
 
 ### [1.0.51](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/shader-ast-optimize@1.0.51/packages/shader-ast-optimize) (2025-12-03)
 
@@ -43,21 +49,3 @@ and/or version bumps of transitive dependencies.
   - fix non-scalar mul & sub handling
   - add support for exp2(), pow()
   - add tests
-
-### [0.3.27](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/shader-ast-optimize@0.3.27/packages/shader-ast-optimize) (2023-11-09)
-
-#### ♻️ Refactoring
-
-- update all tests (packages A-S) ([e3085e4](https://codeberg.org/thi.ng/umbrella/commit/e3085e4))
-
-#### 🧪 Tests
-
-- update/refactor tests to use bun test runner ([8f6edb1](https://codeberg.org/thi.ng/umbrella/commit/8f6edb1))
-- update/rename test files/imports (still many broken) ([1cb3c49](https://codeberg.org/thi.ng/umbrella/commit/1cb3c49))
-
-## [0.3.0](https://codeberg.org/thi.ng/umbrella/src/tag/@thi.ng/shader-ast-optimize@0.3.0/packages/shader-ast-optimize) (2023-05-24)
-
-#### 🚀 Features
-
-- update constant folding ([1bd5fef](https://codeberg.org/thi.ng/umbrella/commit/1bd5fef))
-  - add simplifications for 0/1 cases

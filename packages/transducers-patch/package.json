@@ -1,6 +1,6 @@
 {
 	"name": "@thi.ng/transducers-patch",
-	"version": "0.4.212",
+	"version": "0.4.213",
 	"description": "Reducers for patch-based, immutable-by-default array & object editing",
 	"type": "module",
 	"module": "./index.js",
@@ -44,7 +44,7 @@
 		"@thi.ng/checks": "^3.11.4",
 		"@thi.ng/errors": "^2.6.20",
 		"@thi.ng/paths": "^5.2.52",
-		"@thi.ng/transducers": "^9.7.4"
+		"@thi.ng/transducers": "^9.7.5"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",
