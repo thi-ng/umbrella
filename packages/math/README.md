@@ -80,7 +80,7 @@ For Node.js REPL:
 const math = await import("@thi.ng/math");
 ```
 
-Package sizes (brotli'd, pre-treeshake): ESM: 5.49 KB
+Package sizes (brotli'd, pre-treeshake): ESM: 5.51 KB
 
 ## Dependencies
 

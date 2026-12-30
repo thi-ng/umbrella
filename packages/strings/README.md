@@ -156,7 +156,7 @@ For Node.js REPL:
 const str = await import("@thi.ng/strings");
 ```
 
-Package sizes (brotli'd, pre-treeshake): ESM: 5.76 KB
+Package sizes (brotli'd, pre-treeshake): ESM: 5.77 KB
 
 ## Dependencies
 
