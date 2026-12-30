@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: Apache-2.0
 import type { Fn2 } from "@thi.ng/api";
-import { Channel, consumeWith, into, pubsub } from "@thi.ng/csp";
+import { consumeWith, into, pubsub, type IChannel } from "@thi.ng/csp";
 import { FMT_HHmmss, FMT_yyyyMMdd } from "@thi.ng/date";
 import { concat, delayed, range } from "@thi.ng/transducers-async";
 import type {
@@ -48,7 +48,7 @@ export class EventBus {
 	 * @param id
 	 * @param fn
 	 */
-	addListener<T extends Event>(id: string, fn: Fn2<T, Channel<T>, void>) {
+	addListener<T extends Event>(id: string, fn: Fn2<T, IChannel<T>, void>) {
 		return consumeWith(this.bus.subscribeTopic<T>(id), fn);
 	}
 }
