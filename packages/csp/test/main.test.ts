@@ -127,40 +127,94 @@ test("poll", async (done) => {
 	done();
 });
 
-test("select", async (done) => {
-	const a = channel<any>();
-	const b = channel<any>();
-	const c = channel<any>();
-	a.close();
-	b.write(42);
-	expect(await select(a, b, c)).toBeOneOf([
-		[undefined, a],
-		[42, b],
-	]);
-	c.write(23);
-	expect(await select(c, b)).toBeOneOf([
-		[42, b],
-		[23, c],
-	]);
-	if (b.writes.length || c.writes.length) {
-		expect(await select(c, b)).toBeOneOf([
+test("select", async () => {
+	for (let i = 0; i < 1000; i++) {
+		const a = channel<any>({ id: "a" });
+		const b = channel<any>({ id: "b" });
+		const c = channel<any>({ id: "c" });
+		a.close();
+		b.write(42);
+
+		const s1 = await select(a, b, c);
+		let numReadsB = ~~(s1[1] === b);
+		expect(s1).toBeOneOf([
+			[undefined, a],
 			[42, b],
-			[23, c],
 		]);
+
+		const s2 = await select(a, b, c);
+		expect(s2).toBeOneOf(
+			numReadsB
+				? [[undefined, a]]
+				: [
+						[undefined, a],
+						[42, b],
+					]
+		);
+		numReadsB += ~~(s2[1] === b);
+
+		b.write(43);
+		c.write(23);
+
+		const s3 = await select(c, b);
+		expect(s3).toBeOneOf(
+			numReadsB
+				? [
+						[43, b],
+						[23, c],
+					]
+				: [
+						[42, b],
+						[43, b],
+						[23, c],
+					]
+		);
+		if (s3[1] === b) {
+			if (numReadsB) {
+				expect(s3[0]).toBe(43);
+				expect(b.writes.length).toBe(0);
+			} else {
+				expect(s3[0]).toBe(42);
+				expect(b.writes.length).toBe(1);
+			}
+			numReadsB++;
+		}
+		let numReadsC = ~~(s3[1] === c);
+		const s4 = await select(c, b);
+		expect(s4).toBeOneOf(
+			numReadsB === 0
+				? numReadsC
+					? [[42, b]]
+					: [
+							[42, b],
+							[23, c],
+						]
+				: numReadsB === 1
+					? numReadsC
+						? [[43, b]]
+						: [
+								[43, b],
+								[23, c],
+							]
+					: numReadsC
+						? [["never", c]]
+						: [[23, c]]
+		);
 	}
-	done();
 });
 
 test("select concurrent shared channel", async () => {
-	const a = channel<number>(1);
-	const b = channel<number>(1);
-	const c = channel<number>(1);
-	const s1 = select(a, b);
-	const s2 = select(a, c);
-	await c.write(1);
-	expect(await s2).toEqual([1, c]);
-	await a.write(1);
-	expect(await s1).toEqual([1, a]);
+	for (let i = 0; i < 1000; i++) {
+		const a = channel<number>(1);
+		const b = channel<number>(1);
+		const c = channel<number>(1);
+		const s1 = select(a, b);
+		const s2 = select(a, c);
+		await c.write(1);
+		expect(await s2).toEqual([1, c]);
+		await a.write(1);
+		expect(await s1).toEqual([1, a]);
+	}
 });
 
 test("select calls Channel.race override", async () => {
@@ -171,25 +225,29 @@ test("select calls Channel.race override", async () => {
 			return super.race();
 		}
 	}
-	const a = new LazyChannel<number>(1);
-	const b = new LazyChannel<number>(1);
-	const s = select(a, b);
-	expect(a.calls).toBe(1);
-	expect(b.calls).toBe(1);
-	a.write(1);
-	expect(await s).toEqual([1, a]);
+	for (let i = 0; i < 1000; i++) {
+		const a = new LazyChannel<number>(1);
+		const b = new LazyChannel<number>(1);
+		const s = select(a, b);
+		expect(a.calls).toBe(1);
+		expect(b.calls).toBe(1);
+		a.write(1);
+		expect(await s).toEqual([1, a]);
+	}
 });
 
 test("select sync writes do not starve concurrent select", async () => {
-	const a = channel<number>(1);
-	const b = channel<number>(1);
-	const c = channel<number>(1);
-	const s1 = select(a, b);
-	const s2 = select(a, c);
-	b.write(1);
-	a.write(2);
-	expect(await s1).toEqual([1, b]);
-	expect(await s2).toEqual([2, a]);
+	for (let i = 0; i < 1000; i++) {
+		const a = channel<number>(1);
+		const b = channel<number>(1);
+		const c = channel<number>(1);
+		const s1 = select(a, b);
+		const s2 = select(a, c);
+		b.write(1);
+		a.write(2);
+		expect(await s1).toEqual([1, b]);
+		expect(await s2).toEqual([2, a]);
+	}
 });
 
 test("timeout", async (done) => {

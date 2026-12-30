@@ -4,13 +4,13 @@ import { fifo } from "@thi.ng/buffers/fifo";
 import { isNumber } from "@thi.ng/checks/is-number";
 import { isPlainObject } from "@thi.ng/checks/is-plain-object";
 import { illegalState } from "@thi.ng/errors/illegal-state";
-import { RACE_HANDLE } from "./api.js";
-import type {
-	ChannelBuffer,
-	ChannelValue,
-	IChannel,
-	RaceHandle,
-	RacePromise,
+import {
+	RACE_HANDLE,
+	type ChannelBuffer,
+	type ChannelValue,
+	type IChannel,
+	type RaceHandle,
+	type RacePromise,
 } from "./api.js";
 import { __nextID } from "./idgen.js";
 
@@ -107,6 +107,10 @@ export class Channel<T> implements IChannel<T> {
 			const x = await this.read();
 			if (x !== undefined) yield x;
 		}
+	}
+
+	outstandingWrites(): number {
+		return this.writes.length + this.queue.length;
 	}
 
 	/**
@@ -232,7 +236,7 @@ export class Channel<T> implements IChannel<T> {
 	 */
 	race(): RacePromise<T> {
 		let handle!: RaceHandle;
-		const promise: RacePromise<T> = new Promise<Channel<T>>((resolve) => {
+		const promise: RacePromise<T> = new Promise((resolve) => {
 			let entry: Maybe<Fn<Channel<T>, void>>;
 			let settled = false;
 			const cancel = () => {
@@ -244,14 +248,12 @@ export class Channel<T> implements IChannel<T> {
 			};
 			handle = { cancel, settled: false };
 			if (!this.readable()) {
-				settled = true;
-				handle.settled = true;
+				handle.settled = settled = true;
 				resolve(this);
 				return;
 			}
 			entry = (chan) => {
-				settled = true;
-				handle.settled = true;
+				handle.settled = settled = true;
 				handle.onWin?.();
 				resolve(chan);
 			};

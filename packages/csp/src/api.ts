@@ -1,7 +1,6 @@
 // SPDX-License-Identifier: Apache-2.0
 import type { Fn, Fn0, Maybe } from "@thi.ng/api";
 import type { IReadWriteBuffer } from "@thi.ng/buffers";
-import type { Channel } from "./channel.js";
 
 export type ChannelValue<T> = [T, Fn<boolean, void>];
 
@@ -21,7 +20,12 @@ export interface IWriteable<T> {
 	writable(): boolean;
 }
 
-export interface IChannel<T> extends IReadable<T>, IWriteable<T>, IClosable {}
+export interface IChannel<T>
+	extends AsyncIterable<T>, IReadable<T>, IWriteable<T>, IClosable {
+	outstandingWrites(): number;
+	poll(): Maybe<T>;
+	race(): RacePromise<T>;
+}
 
 export type TopicFn<T> = Fn<T, string>;
 
@@ -29,10 +33,10 @@ export const RACE_HANDLE = Symbol("raceHandle");
 
 export interface RaceHandle {
 	cancel: Fn0<void>;
-	settled: boolean;
 	onWin?: Fn0<void>;
+	settled: boolean;
 }
 
-export type RacePromise<T> = Promise<Channel<T>> & {
+export type RacePromise<T> = Promise<IChannel<T>> & {
 	[RACE_HANDLE]?: RaceHandle;
 };

@@ -3,12 +3,12 @@ import type { Fn2, Maybe } from "@thi.ng/api";
 import { shuffle } from "@thi.ng/arrays/shuffle";
 import { assert } from "@thi.ng/errors/assert";
 import { RACE_HANDLE } from "./api.js";
-import type { IClosable, IWriteable } from "./api.js";
+import type { IChannel, IClosable, IWriteable } from "./api.js";
 import { Channel } from "./channel.js";
 
 export const broadcast = async <T>(
-	src: Channel<T>,
-	dest: Channel<T>[],
+	src: IChannel<T>,
+	dest: IChannel<T>[],
 	close = true
 ) => {
 	for await (let x of src) {
@@ -21,7 +21,7 @@ export const broadcast = async <T>(
 
 export const concat = async <T>(
 	dest: IWriteable<T> & IClosable,
-	chans: Iterable<Channel<T>>,
+	chans: Iterable<IChannel<T>>,
 	close = true
 ) => {
 	return (async () => {
@@ -42,7 +42,7 @@ export const concat = async <T>(
  * @param num
  */
 export const consume = async <T>(
-	chan: Channel<T>,
+	chan: IChannel<T>,
 	res: T[] = [],
 	num = Infinity
 ) => {
@@ -65,8 +65,8 @@ export const consume = async <T>(
  * @param num
  */
 export const consumeWith = async <T>(
-	chan: Channel<T>,
-	fn: Fn2<T, Channel<T>, void>,
+	chan: IChannel<T>,
+	fn: Fn2<T, IChannel<T>, void>,
 	num = Infinity
 ) => {
 	for (let n = 0; !chan.closed() && n < num; n++) {
@@ -82,14 +82,10 @@ export const consumeWith = async <T>(
  *
  * @param chan
  */
-export const drain = async <T>(chan: Channel<T>) =>
+export const drain = async <T>(chan: IChannel<T>) =>
 	await (async () => {
 		const ops: Promise<T>[] = [];
-		for (
-			let i = 0, n = chan.writes.length + chan.queue.length;
-			i < n;
-			i++
-		) {
+		for (let i = 0, n = chan.outstandingWrites(); i < n; i++) {
 			ops.push(<Promise<T>>chan.read());
 		}
 		return Promise.all(ops);
@@ -108,15 +104,15 @@ export const fromAsyncIterable = <T>(src: AsyncIterable<T>, close = true) =>
 	pipe(src, new Channel<T>(), close);
 
 export const merge = <T>(
-	src: Channel<T>[],
-	dest?: Channel<T>,
+	src: IChannel<T>[],
+	dest?: IChannel<T>,
 	close = true
 ) => {
 	assert(src.length > 0, "no inputs given");
 	dest = dest || new Channel<T>();
 	(async () => {
 		while (true) {
-			const [x, ch] = await select(...(<[Channel<T>]>src));
+			const [x, ch] = await select(...(<[IChannel<T>]>src));
 			if (x === undefined) {
 				src.splice(src.indexOf(ch), 1);
 				if (!src.length) {
@@ -187,9 +183,9 @@ export const pipe = <T, DEST extends IWriteable<T> & IClosable>(
  * @param rest - other inputs
  */
 export const select = async <T>(
-	input: Channel<T>,
-	...rest: Channel<T>[]
-): Promise<[Maybe<T>, Channel<T>]> => {
+	input: IChannel<T>,
+	...rest: IChannel<T>[]
+): Promise<[Maybe<T>, IChannel<T>]> => {
 	const inputs = shuffle([input, ...rest]);
 	const races = inputs.map((x) => x.race());
 	let won = false;
@@ -209,13 +205,7 @@ export const select = async <T>(
 	}
 	const sel = await Promise.race(races);
 	for (const r of races) r[RACE_HANDLE]?.cancel();
-	if (sel.writes.readable()) {
-		const [msg, write] = sel.writes.read();
-		write(true);
-		sel.updateQueue();
-		return [msg, sel];
-	}
-	return [undefined, sel];
+	return [sel.poll(), sel];
 };
 
 /**
