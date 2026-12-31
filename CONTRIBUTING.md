@@ -515,7 +515,7 @@ following methods:
 Preferred:
 
 - [Liberapay](https://liberapay.com/thi.ng)
-- [Stripe](https://donate.stripe.com/14A7sKfE7dzo3D7cz0a7C00)
+- [Stripe](https://donate.stripe.com/4gMdR8bnRbrg0qVcz0a7C01)
 
 Alternatives:
 
