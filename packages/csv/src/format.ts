@@ -29,6 +29,12 @@ export function formatCSV(
 				let { cols = [], delim = ",", quote = '"', header } = opts;
 				let colTx: Nullable<Stringer<any>>[];
 				const reQuote = new RegExp(quote, "g");
+				const quoteCell = (cell: string) =>
+					cell.includes(quote) ||
+					cell.includes(delim) ||
+					/[\r\n]/.test(cell)
+						? wrap(quote)(cell.replace(reQuote, `${quote}${quote}`))
+						: cell;
 				const reduce = rfn[2];
 				let headerDone = false;
 				return compR(rfn, (acc, row: CSVRow | CSVRecord) => {
@@ -53,25 +59,21 @@ export function formatCSV(
 					const line = (header || $row)
 						.map((_, i) => {
 							const val = $row[i];
-							const cell =
+							return quoteCell(
 								val != null
 									? colTx[i]
 										? colTx[i]!(val)
 										: String(val)
-									: "";
-							return cell.indexOf(quote) !== -1
-								? wrap(quote)(
-										cell.replace(
-											reQuote,
-											`${quote}${quote}`
-										)
-									)
-								: cell;
+									: ""
+							);
 						})
 						.join(delim);
 					if (!headerDone) {
 						if (header) {
-							acc = reduce(acc, header.join(delim));
+							acc = reduce(
+								acc,
+								header.map(quoteCell).join(delim)
+							);
 						} else {
 							header = $row;
 						}
