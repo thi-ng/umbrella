@@ -36,3 +36,12 @@ test("units round up to the next unit", () => {
 	expect(str.unitless(999.96)).toBe("1.0k");
 	expect(str.grams(999999)).toBe("1.00 t");
 });
+
+test("unitless promotes both signs at a rounding boundary", () => {
+	expect(str.unitless(999.4)).toBe("999");
+	expect(str.unitless(-999.4)).toBe("-999");
+	expect(str.unitless(999.5)).toBe("1.0k");
+	expect(str.unitless(-999.5)).toBe("-1.0k");
+	expect(str.unitless(999.6)).toBe("1.0k");
+	expect(str.unitless(-999.6)).toBe("-1.0k");
+});

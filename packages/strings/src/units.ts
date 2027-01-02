@@ -30,11 +30,11 @@ export const units: (
 				const g = groups[i];
 				if (absX >= g[0] || i === 0) {
 					const scaled = x / g[0];
-					const rounded = Math.round(scaled * g[2]) / g[2];
+					const rounded = Math.round(Math.abs(scaled) * g[2]) / g[2];
 					const next = groups[i + 1];
 					// if rounding reaches the next unit (e.g. 1048575 bytes =>
 					// "1024.00 KB"), format using that unit instead
-					return next && Math.abs(rounded) * g[0] >= next[0]
+					return next && rounded * g[0] >= next[0]
 						? (x / next[0]).toFixed(next[1]) + next[3]
 						: scaled.toFixed(g[1]) + g[3];
 				}
